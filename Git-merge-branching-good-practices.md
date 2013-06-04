@@ -12,7 +12,9 @@ Then you start committing and pushing to svbranch. At the same time, there are o
 
 ![git basic branching](http://img827.imageshack.us/img827/3718/gitgeonetwork.png)
 
-At some point, you can merge svbranch to master, so the features pushed to this branch are also available on master. You can do it as often as you want. But you should never merge from master to svbranch.
+At some point, you can merge svbranch to master, so the features pushed to this branch are also available on master. You can do it as often as you want. 
+
+You should never merge from master to svbranch, unless you are pretty sure no unstable features will be drag fro master to svbranch. (Which, if this guideline is correctly adopted, will not happen often). 
 
 ## Merge new feature/bug fix
 
