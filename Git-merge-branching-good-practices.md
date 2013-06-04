@@ -28,7 +28,9 @@ Picture it as a flux. Once you push something to a branch, it is dissolved in th
 
 You don't. If you want to cherry pick it's because someone (probably you) messed things up. 
 
-What does a normal pull request ask you to merge? You have to see only the commits you have done. If there are commits on your side that you don't want to merge, just create a new branch, cherry pick there and then pull request. 
+What does a normal pull request ask you to merge? You have to see only the commits you have done. If there are commits on your side that you don't want to merge, just create a new clean branch based on the version you want to merge to, cherry pick there, check everything is ok and then pull request. 
+
+**Never cherry pick directly to master or a specific version branch.**
 
 ## Merging to master and to some specific version branch
 
