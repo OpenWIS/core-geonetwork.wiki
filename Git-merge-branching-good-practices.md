@@ -2,12 +2,7 @@ The leading principal is that master branch (trunk in SVN) has all the commits a
 
 ## Basic Workflow 
 
-Acroynms:
-Master: master
-Specific Version Branch: svbranch
-Feature/BUx fix: feature
- 
-You start with the master. Then, you start a svbranch. In the beginning the master and svbranch are the same. 
+You start with the master. Then, you start a specific version branch: svbranch. In the beginning the master and svbranch are the same. 
 
 Then you start committing and pushing to svbranch. At the same time, there are other commits pushed to master. These commits are not for svbranch, but for a future version (maybe because they are unstable). 
 
