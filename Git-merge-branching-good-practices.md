@@ -30,9 +30,13 @@ You don't. If you want to cherry pick it's because someone (probably you) messed
 
 What does a normal pull request ask you to merge? You have to see only the commits you have done. If there are commits on your side that you don't want to merge, just create a new branch, cherry pick there and then pull request. 
 
-## Merging to master and specific version
+## Merging to master and to some specific version branch
 
-Just follow the guidelines described before. Work on the specific version branch and then, when the specific version has this commit pushed, merge with master.
+Just follow the guidelines described before. 
+
+Work on the specific version branch and then, when the specific version has this commit pushed, ask for merging this specific version branch to master.
+
+This way, commits will go first to the specific version branch and then directly to master.
 
 ## What about commits on the specific version that should not be on branch (like changing the version number)?
 
