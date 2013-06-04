@@ -4,7 +4,7 @@ Master will contain the main developments, holding possible unstable features. E
 
 ## Basic Workflow 
 
-You start with the master. Then, you start a specific version branch: svbranch. In the beginning the master and svbranch are the same. 
+You start with the master. Then, you start a release version branch: svbranch. In the beginning the master and svbranch are the same. 
 
 Then you start committing and pushing to svbranch. At the same time, there are other commits pushed to master. These commits are not for svbranch, but for a future version (maybe because they are unstable). 
 
@@ -30,15 +30,15 @@ You don't. If you want to cherry pick it's because someone (probably you) messed
 
 What does a normal pull request ask you to merge? You have to see only the commits you have done. If there are commits on your side that you don't want to merge, just create a new clean branch based on the version you want to merge to, cherry pick there, check everything is ok and then pull request. 
 
-**Never cherry pick directly to master or a specific version branch.**
+**Never cherry pick directly to master or a release version branch.**
 
-## Merging to master and to some specific version branch
+## Merging to master and to some release version branch
 
 Just follow the guidelines described before. 
 
-Work on the specific version branch and then, when the specific version has this commit pushed, ask for merging this specific version branch to master.
+Work on the release version branch and then, when the specific version has this commit pushed, ask for merging this release version branch to master.
 
-This way, commits will go first to the specific version branch and then directly to master.
+This way, commits will go first to the release version branch and then directly to master.
 
 ## What about commits on the specific version that should not be on branch (like changing the version number)?
 
