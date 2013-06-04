@@ -1,11 +1,14 @@
-The main idea is that master branch have all the commits 
-
+The main idea is that master branch have all the commits and the branches of the specific versions are a subset of commits. All commits on branches will end up, eventually, on master:
 
 ![git basic branching](http://img827.imageshack.us/img827/3718/gitgeonetwork.png)
 
 ## Merge new feature/bug fix
 
-When adding a new feature
+When adding a new feature you should branch from the master or the specific version you are developing for. If you want to include your feature on an existing specific branch version, you have to clone that specific branch version.
+
+Otherwise, if you merge your feature on master and then want to move that feature to a specific branch version, you will drag all the commits on master to the specific branch version.
+
+Picture it as a flux. Once you push something to a branch, it is dissolved on that branch and you cannot take it away again.
 
 ### I need to cherry pick something
 
@@ -13,6 +16,12 @@ You don't. If you want to cherry pick it's because someone (probably you) mess t
 
 What does a normal pull request ask you to merge? You have to see only the commits you have done. If there are commits on your side that you don't want to merge, just create a new branch, cherry pick there and then pull request. 
 
-## Working on specific version (not mater)
+## Merging to master and specific version
 
-Every time you make a pull request to a specific version, you also have to pull request to master. This way, you will always
+Just follow the guidelines described before. Work on the specific version branch and then, when the specific version have this commit pushed, merge with master.
+
+## What about commits on the specific version that should not be on branch (like changing the version number)?
+
+Just do it first on the specific version, commit, push, merge with master and change it again on master.
+
+A bit dirty, but better than breacking the flux.
