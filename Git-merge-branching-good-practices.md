@@ -1,4 +1,4 @@
-The main idea is that master branch have all the commits and the branches of the specific versions are a subset of commits. All commits on branches will end up, eventually, on master:
+The main idea is that master branch have all the commits and the branches of the specific versions are a subset of commits. All commits on branches will end up, eventually, on master.
 
 ## Basic Workflow 
  
