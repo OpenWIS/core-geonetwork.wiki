@@ -16,6 +16,8 @@ At some point, you can merge svbranch to master, so the features pushed to this 
 
 You should never merge from master to svbranch, unless you are pretty sure no unstable features will be drag fro master to svbranch. (Which, if this guideline is correctly adopted, will not happen often). 
 
+After a release version is frozen, svbranch will be merged back to master, so master gets all the latest changes.
+
 ## Merge new feature/bug fix
 
 When adding a new feature you should branch from the master or the specific version you are developing for. If you want to include your feature in an existing specific version, you have to clone that specific version.
