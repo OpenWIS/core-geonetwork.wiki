@@ -1,5 +1,15 @@
 The main idea is that master branch have all the commits and the branches of the specific versions are a subset of commits. All commits on branches will end up, eventually, on master:
 
+## Basic Workflow 
+ 
+Imagine you start with a master branch. Then, you start a specific version branch. On the beginning, master and specific version are the same. 
+
+Then you start committing and pushing to specific version. At the same time, there are other commits pushed on master. This commits are not for the specific version, but for a future version (maybe because they are unstable). 
+
+**This commits pushed to master will never be on the specific version already created.**
+
+At some point, you can merge the specific version to master, so the features pushed to this specific version are also available on master. You can do it as much as you want. But you will never merge from master to specific version.
+
 ![git basic branching](http://img827.imageshack.us/img827/3718/gitgeonetwork.png)
 
 ## Merge new feature/bug fix
