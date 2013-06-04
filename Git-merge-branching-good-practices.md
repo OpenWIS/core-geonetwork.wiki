@@ -1,16 +1,21 @@
 The leading principal is that master branch (trunk in SVN) has all the commits and the branches of the specific versions are a subset of commits. All commits on branches will eventually end up on master.
 
 ## Basic Workflow 
+
+Acroynms:
+Master: master
+Specific Version Branch: svbranch
+Feature/BUx fix: feature
  
-Imagine you start with the master. Then, you start a specific version on a branch. In the beginning the master and the branch are the same. 
+You start with the master. Then, you start a svbranch. In the beginning the master and svbranch are the same. 
 
-Then you start committing and pushing to the branch. At the same time, there are other commits pushed to master. These commits are not for the branch, but for a future version (maybe because they are unstable). 
+Then you start committing and pushing to svbranch. At the same time, there are other commits pushed to master. These commits are not for svbranch, but for a future version (maybe because they are unstable). 
 
-**These commits pushed to master will never be on the existing branch of a specific version.**
-
-At some point, you can merge the branch to master, so the features pushed to this branch are also available on master. You can do it as often as you want. But you will never merge from master to a branch of a specific version.
+**These commits pushed to master after creating svbranch will never be on svbranch.**
 
 ![git basic branching](http://img827.imageshack.us/img827/3718/gitgeonetwork.png)
+
+At some point, you can merge svbranch to master, so the features pushed to this branch are also available on master. You can do it as often as you want. But you should never merge from master to svbranch.
 
 ## Merge new feature/bug fix
 
