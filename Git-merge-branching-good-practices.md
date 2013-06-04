@@ -35,3 +35,7 @@ Just follow the guidelines described before. Work on the specific version branch
 Just do it first on the specific version, commit, push, merge with master and change it again on master.
 
 A bit dirty, but better than breaking the flux.
+
+## Still have questions
+
+Try here: http://nvie.com/posts/a-successful-git-branching-model/
