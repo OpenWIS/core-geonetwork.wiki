@@ -1,5 +1,7 @@
 The leading principal is that master branch (trunk in SVN) has all the commits and the branches of the specific versions are a subset of commits. All commits on branches will eventually end up on master.
 
+Master will contain the main developments, holding possible unstable features. Experimental (very very unstable) features should be placed on another branch.
+
 ## Basic Workflow 
 
 You start with the master. Then, you start a specific version branch: svbranch. In the beginning the master and svbranch are the same. 
