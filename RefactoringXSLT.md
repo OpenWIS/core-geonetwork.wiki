@@ -1,7 +1,7 @@
 Goal:
  * Review all services and check the one required
  * Classify UI services and other services
- * Classify admin, search and metadat UI
+ * Classify admin, search and metadata UI
  * Remove Styling, extra-HTML (eg. tables, divs, ...) and JS from XSLTs
  * Move translation to i18n.xml (and identify client side translation by @js)
  * Define a UI configuration (TODO: could start in XSL variable but could be nice to move that to Settings or even User Settings ?)
