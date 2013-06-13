@@ -6,6 +6,7 @@ Goal:
  * Move translation to i18n.xml (and identify client side translation by @js)
  * Define a UI configuration (TODO: could start in XSL variable but could be nice to move that to Settings or even User Settings ?)
 
+Note: That change should not affect legacy or widget apps and could be done in parallel
 
 After refactoring, we should be able to safely remove :
 * images/* (not harvesting, category, logo)
