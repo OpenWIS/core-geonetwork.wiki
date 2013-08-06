@@ -78,11 +78,11 @@ Dev branch: https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/we
 ### web-ui dev branch
 
 * Content statistics
-![Groups management](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWUXNLUUpzX0RGQXc)
+![Content statistics](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWbFR1dXlsdUlFWms)
 
 * Groups management
 
-![Groups management](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWUXNLUUpzX0RGQXc)
+![Groups management](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWZW00Q1FlUHkzUDQ)
 
 * Users management
 
