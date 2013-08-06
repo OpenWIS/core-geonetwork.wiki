@@ -6,6 +6,15 @@ Goal:
  * Move translation to i18n.xml (and identify client side translation by @js)
  * Define a UI configuration (TODO: could start in XSL variable but could be nice to move that to Settings or even User Settings ?)
 
+## Library use
+ * Bootstrap 3 http://getbootstrap.com/
+ * AngularJS http://angularjs.org
+ * Closure https://developers.google.com/closure/ for JS linter, dependencies
+ * Less http://lesscss.org/
+
+
+## Note
+
 Note: That change should not affect legacy or widget apps and could be done in parallel
 
 After refactoring, we should be able to safely remove :
@@ -45,4 +54,3 @@ During review all XSLTs are moved from the xsl folder to the xslt one (https://g
 * Icons should be stored in one file (for faster load)
 * Create global variables (https://github.com/fxprunayre/core-geonetwork/blob/refactoring/xslt-and-angularjs/web/src/main/webapp/xslt/common/base-variables.xsl), functions or template to make XSLT simpler. 
 * TODO: XML common formating
-
