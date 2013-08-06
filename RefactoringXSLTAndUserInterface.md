@@ -1,5 +1,7 @@
 -- **Draft proposal** --
 
+Due to different issues (eg. Ext.JS 4 update would require a major rewrite of the widgets, OpenLayers 3 and GeoExt future, legacy UI based on XSLT hard to customize), this proposal aims to propose a major cleaning and refactoring of the GeoNetwork user interface and services.
+
 ## Goal:
  * Provide one user interface easier to customize (HTML templating)
  * Provide basic functionnalities if no JS available
@@ -68,3 +70,30 @@ Dev branch: https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/we
 * Formatter: 
  * JS: All JS files are formatted by fixjsstyle 
  * XML common format ?
+
+
+
+## Current experiments screenshots
+
+### web-ui dev branch
+
+* Catalog status
+
+* Search statistics
+
+* Content statistics
+
+* Groups management
+
+* Users management
+
+
+### Bolsena codesprint
+
+* GeoNetwork prototype UI using AngularJS and Bootstrap
+http://www.youtube.com/watch?v=5R3XnMZFdug
+* Prototyped dashboard using AngularJS and d3.js
+http://www.youtube.com/watch?v=UJKrbUZCSVI
+* Add a no-javascript mode to GeoNetwork AngularJS prototype (some
+people are looking for pure HTML apps !)
+http://www.youtube.com/watch?v=2YfF24j7t4o
