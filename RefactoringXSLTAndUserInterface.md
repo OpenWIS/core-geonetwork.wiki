@@ -2,38 +2,63 @@
 
 Due to different issues (eg. Ext.JS 4 update would require a major rewrite of the widgets, OpenLayers 3 and GeoExt future, legacy UI based on XSLT hard to customize), this proposal aims to propose a major cleaning and refactoring of the GeoNetwork user interface and services.
 
-## Goal:
- * Provide one user interface easier to customize (HTML templating)
- * Provide basic functionnalities if no JS available
+Main goal:
+ * Provide one user interface easier to customize with HTML templating for most of the application (ie. not for the editing form)
+ * Reduce JS size and number of libraries used
+ * Clean configuration
+ * Simplify XSLT
+ * Provide basic functionnalities (search) if no JS available
 
 Tasks:
  * Review all services and check the one required
- * Classify UI services and other services
- * Classify admin, search and metadata UI
+ * Classify all services (ui, admin, search, metadata)
+ * Structure UI admin, search and metadata
  * Remove Styling, extra-HTML (eg. tables, divs, ...) and JS from XSLTs
  * Move translation to the client side (https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web-ui/src/main/resources/catalog/locales)
- * Define a UI configuration (TODO: could start in XSL variable but could be nice to move that to Settings or even User Settings ?)
-
+ * Easier UI configuration (it's now easier to add settings)
 
 
 ## Library use
  * Bootstrap 3 http://getbootstrap.com/
  * AngularJS http://angularjs.org
+ * d3.js http://d3js.org/ for data visualization
+ * nvd3.js http://nvd3.org/ for charts
  * Closure https://developers.google.com/closure/ for JS linter, dependencies
  * Less http://lesscss.org/
 
 ## Client side user interface
 
+### Demo
+
+Demo http://apps.titellus.net/geonetwork provides really simple search and focus more on the administration refactoring (currently working: users & groups management, statistics, tools > batch processing).
+
+Development branch: https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui
+
+### Javascript
+
+A new "web-ui" module is added.
+
+Closure utilities needs to be installed. See https://developers.google.com/closure/utilities/docs/linter_howto for installation
+
+Maven take care of checking JS
+ * jsfixstyle https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web-ui/pom.xml#L107
+ * gjslint https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web-ui/pom.xml#L124
+ * minify JS - TODO
+ * compile less - TODO
+
+### Build
+
+```
+mvn clean install
+cd web
+mvn jetty:run -Pui
+```
+
 ## Service refactoring
 
-### XSLT folder
+### Service configuration in WEB-INF
 
-During review all XSLTs are moved from the xsl folder to the xslt one (https://github.com/fxprunayre/core-geonetwork/tree/refactoring/xslt-and-angularjs/web/src/main/webapp/xslt).
-
-
-### WEB-INF / Service config
-
-Service configuration is defined in WEB-INF/config/config/*.xml.
+Service configuration is defined in WEB-INF/config/config/*.xml to reduce the number of config* files in WEB-INF that the end-user never change.
 
 WEB-INF/config.xml include service configuration using
  (https://github.com/fxprunayre/core-geonetwork/blob/refactoring/xslt-and-angularjs/web/src/main/webapp/WEB-INF/config.xml#L1539)
@@ -45,10 +70,43 @@ WEB-INF/config.xml include service configuration using
     <include>config/config-ui-admin.xml</include>
 ```
 
+The user interface use JSON service using the "@json" flag after service name.
+
+Service return JSON error using the following configuration:
+```
+        <service name="admin.user.remove">
+            <documentation>Remove a user.</documentation>
+            <class name=".services.user.Remove" />
+            <error sheet="../xslt/error/error-json.xsl"/>
+        </service>
+```
+
+During cleaning, a documentation tag could be added to the service in order to improve service documentation ?
+
+
+### XSLT folder
+
+During review all XSLTs are moved from the xsl folder to the xslt one (https://github.com/fxprunayre/core-geonetwork/tree/refactoring/xslt-and-angularjs/web/src/main/webapp/xslt).
+
+
+## XSLT refactoring
+
+### User Interface
+
+* xslt/base-layout.xsl: The main entry point for all user interface generated from XSLT
+* xslt/base-layout-cssjs-loader.xsl: Template to load CSS and Javascript
+* xslt/layout-core.xsl: Rendering templates for creating HTML elements.
+* xslt/common/base-variables.xsl: Global XSL variables about the catalog and user session.
+* xslt/common/base-variables-metadata.xsl: Global XSL variables about the metadata record. This should be included for service dealing with one metadata record (eg. viewing, editing).
+* xslt/common/base-variables-metadata-editor.xsl: Global XSL variables for metadata editing.
+* xslt/common/profiles-loader.xsl: The profile loader using the oasis-catalog to load layout/core.xsl in each activated schema plugins.
+
+See https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web/src/main/webapp/xslt
+
 
 ## Note
 
-Note: That change should not affect legacy or widget apps and could be done in parallel
+That change should not affect legacy or widget apps and could be done in parallel
 
 After refactoring, we should be able to safely remove :
 * images/* (not harvesting, category, logo)
