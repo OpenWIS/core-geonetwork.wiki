@@ -7,6 +7,7 @@ Main goal:
  * Reduce JS size and number of libraries used
  * Clean configuration
  * Simplify XSLT
+ * Support search engine indexing
  * Provide basic functionnalities (search) if no JS available
 
 Tasks:
@@ -45,6 +46,9 @@ Maven take care of checking JS
  * gjslint https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web-ui/pom.xml#L124
  * minify JS - TODO
  * compile less - TODO
+
+Search engine could index Angular app (TODO : see what's the best options):
+ * http://www.yearofmoo.com/2012/11/angularjs-and-seo.html
 
 ### Build
 
