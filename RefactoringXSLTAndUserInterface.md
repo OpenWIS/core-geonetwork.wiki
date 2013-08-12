@@ -44,8 +44,9 @@ Closure utilities needs to be installed. See https://developers.google.com/closu
 Maven take care of checking JS
  * jsfixstyle https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web-ui/pom.xml#L107
  * gjslint https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web-ui/pom.xml#L124
- * minify JS - TODO
- * compile less - TODO
+ * JS dependencies - Made with closure and python https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web-ui#dependency
+ * minify JS - Made with closure and python https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web-ui#dependency TODO using Maven
+ * compile less - TODO using Maven
 
 Search engine could index Angular app (TODO : see what's the best options):
  * http://www.yearofmoo.com/2012/11/angularjs-and-seo.html
