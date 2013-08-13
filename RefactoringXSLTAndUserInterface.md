@@ -1,4 +1,3 @@
-
 -- **Draft proposal** --
 
 * Date: 2013-06-06
@@ -14,7 +13,7 @@
 Due to different issues (eg. Ext.JS 4 update would require a major rewrite of the widgets, OpenLayers 3 and GeoExt future, legacy UI based on XSLT hard to customize), this proposal aims to propose a major cleaning and refactoring of the GeoNetwork user interface and services.
 
 Main goal:
- * Provide one user interface easier to customize with HTML templating for most of the application (ie. not for the editing form)
+ * Provide one user interface easier to customize with HTML templating for most of the application (ie. probably not for the editing form)
  * Reduce JS size and number of libraries used
  * Clean configuration
  * Simplify XSLT
@@ -38,19 +37,24 @@ Tasks:
 
 # Proposal
 
+The basic idea is like the widgets, rely on a JS client communicating with GeoNetwork services. Only the editor will remain on service using XSLT transformation.
+
+The GeoNetwork services produce JSON output when "@json" flag is added to the service name. Jeeves takes care of the XML to JSON conversion.
+
+
 ## Library use
  * Bootstrap 3 http://getbootstrap.com/
  * AngularJS http://angularjs.org
  * d3.js http://d3js.org/ for data visualization
  * nvd3.js http://nvd3.org/ for charts
- * Closure https://developers.google.com/closure/ for JS linter, dependencies
+ * Closure https://developers.google.com/closure/ for JS linter, dependencies, minifify
  * Less http://lesscss.org/
 
 ## Client side user interface
 
 ### Demo
 
-Demo http://apps.titellus.net/geonetwork provides really simple search and focus more on the administration refactoring (currently working: users & groups management, statistics, tools > batch processing).
+Demo http://apps.titellus.net/geonetwork provides really simple search and focus more on the administration refactoring (currently working: users & groups management, statistics, tools > batch processing, settings).
 
 Development branch: https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui
 
