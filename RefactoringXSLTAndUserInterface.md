@@ -1,4 +1,15 @@
+
 -- **Draft proposal** --
+
+* Date: 2013-06-06
+* Contact(s): François Prunayre
+* Status: Under discussion
+* Assigned to release: ?
+* Resources: Available for most of the admin
+* Ticket #: 
+* Github dev branch: https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui
+
+# Overview
 
 Due to different issues (eg. Ext.JS 4 update would require a major rewrite of the widgets, OpenLayers 3 and GeoExt future, legacy UI based on XSLT hard to customize), this proposal aims to propose a major cleaning and refactoring of the GeoNetwork user interface and services.
 
@@ -18,6 +29,14 @@ Tasks:
  * Move translation to the client side (https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web-ui/src/main/resources/catalog/locales)
  * Easier UI configuration (it's now easier to add settings)
 
+# Proposal Type
+
+* Type: User interface
+* App: GeoNetwork client
+
+# Voting History
+
+# Proposal
 
 ## Library use
  * Bootstrap 3 http://getbootstrap.com/
@@ -160,3 +179,11 @@ http://www.youtube.com/watch?v=UJKrbUZCSVI
 * Add a no-javascript mode to GeoNetwork AngularJS prototype (some
 people are looking for pure HTML apps !)
 http://www.youtube.com/watch?v=2YfF24j7t4o
+
+
+
+# Participants
+
+* François Prunayre
+* Arnaud De Groof
+* Florent Gravin
