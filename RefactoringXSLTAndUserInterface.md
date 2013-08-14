@@ -54,7 +54,7 @@ The GeoNetwork services produce JSON output when "@json" flag is added to the se
 
 ### Demo
 
-Demo http://apps.titellus.net/geonetwork provides really simple search and focus more on the administration refactoring (currently working: users & groups management, statistics, tools > batch processing, settings).
+Demo http://apps.titellus.net/geonetwork provides really simple search and focus more on the administration refactoring (currently working: users & groups management, statistics, tools > batch processing, settings, logos).
 
 Development branch: https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui
 
