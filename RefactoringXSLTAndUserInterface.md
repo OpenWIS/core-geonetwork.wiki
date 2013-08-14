@@ -163,7 +163,7 @@ Dev branch: https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/we
 
 ### web-ui dev branch
 
-* Content statistics
+* Admin console:
 ![Content statistics](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWQTdJczVHMXhlSmc)
 * More screenshots: https://drive.google.com/?tab=mo&authuser=0#folders/0BwyvNKYgG4ZWUXNLUUpzX0RGQXc
 
