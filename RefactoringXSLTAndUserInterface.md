@@ -47,6 +47,8 @@ The GeoNetwork services produce JSON output when "@json" flag is added to the se
  * AngularJS http://angularjs.org
  * d3.js http://d3js.org/ for data visualization
  * nvd3.js http://nvd3.org/ for charts
+ * plugins:
+  * File upload http://blueimp.github.io/jQuery-File-Upload/angularjs.html
  * Closure https://developers.google.com/closure/ for JS linter, dependencies, minifify
  * Less http://lesscss.org/
 
@@ -54,7 +56,47 @@ The GeoNetwork services produce JSON output when "@json" flag is added to the se
 
 ### Demo
 
-Demo http://apps.titellus.net/geonetwork provides really simple search and focus more on the administration refactoring (currently working: users & groups management, statistics, tools > batch processing, settings, logos).
+Demo http://apps.titellus.net/geonetwork provides really simple search and focus more on the administration refactoring.
+
+Currently supported features:
+ * Authentification
+  * User authentification
+ * Administration
+  * Metadata and template
+   * Load samples & templates
+  * Settings
+   * System settings
+   * Logo configuration
+   * CSW configuration
+   * Virtual CSW configuration
+  * Users & groups management
+  * Classification system
+   * Category (Thanks Arnaud)
+   * Thesaurus & keywords
+  * Statistics & status
+   * Catalog status
+   * Search statisitcs
+   * catalog content statistics
+  * Tools
+   * Index
+   * Batch update
+
+On going task:
+ * Split localization files
+ * Complete localization files
+
+To be done:
+ * Administration
+  * Import
+  * Remote notification
+  * Harvesting
+  * Standard
+  * Transfert ownership
+  * Formatter
+  * Sort template
+  * CSW element set name
+ * Search
+ * Edit
 
 Development branch: https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui
 
@@ -68,16 +110,46 @@ Maven take care of checking JS
  * jsfixstyle https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web-ui/pom.xml#L107
  * gjslint https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web-ui/pom.xml#L124
  * JS dependencies - Made with closure and python https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web-ui#dependency
- * minify JS - Made with closure and python https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web-ui#dependency TODO using Maven
+ * minify JS - Made with closure and python https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web-ui#dependency
  * compile less - TODO using Maven
+
+### Standards
+
+ * HTML5
+ * WCAG tools for validation ?
+
+### Browser support
+
+To be discussed.
+
+References:
+ * http://docs.angularjs.org/misc/faq
+
+Tested:
+ * Chrome
+ * Firefox
+
+### Search engine indexing strategy
 
 Search engine could index Angular app (TODO : see what's the best options):
  * http://www.yearofmoo.com/2012/11/angularjs-and-seo.html
 
 ### Build
 
+Build depends now on closure and python.
+
+Install closure:
 ```
-mvn clean install
+cd /path/to/closure-library-parent-dir
+git clone http://code.google.com/p/closure-library/
+cd closure-library
+wget http://closure-compiler.googlecode.com/files/compiler-latest.zip
+unzip compiler-latest.zip
+```
+
+Build GeoNetwork:
+```
+mvn clean install -Dclosure.path=/path/to/closure-library -DskipTests -Pui
 cd web
 mvn jetty:run -Pui
 ```
@@ -86,10 +158,10 @@ mvn jetty:run -Pui
 
 ### Service configuration in WEB-INF
 
-Service configuration is defined in WEB-INF/config/config/*.xml to reduce the number of config* files in WEB-INF that the end-user never change.
+Service configuration is defined in WEB-INF/config/config-*.xml to reduce the number of config* files in WEB-INF that the end-user never change.
 
 WEB-INF/config.xml include service configuration using
- (https://github.com/fxprunayre/core-geonetwork/blob/refactoring/xslt-and-angularjs/web/src/main/webapp/WEB-INF/config.xml#L1539)
+ (https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web/src/main/webapp/WEB-INF/config.xml#L1490). Example:
 ```
     <include>config/config-services-*.xml</include>
     <include>config/config-ui.xml</include>
@@ -97,6 +169,14 @@ WEB-INF/config.xml include service configuration using
     <include>config/config-ui-metadata.xml</include>
     <include>config/config-ui-admin.xml</include>
 ```
+
+Old services are preserved and mark as deprecated when a new service is created.
+```
+ <service name="virtualcsw.config.edit" deprecated="true">
+```
+
+TODO: Build a list of deprecated services and related classes
+
 
 The user interface use JSON service using the "@json" flag after service name.
 
@@ -109,12 +189,34 @@ Service return JSON error using the following configuration:
         </service>
 ```
 
-During cleaning, a documentation tag could be added to the service in order to improve service documentation ?
+During cleaning, a documentation tag should be added to the service in order to improve service documentation. This is the opportunity to list parameters for each services. It sounds more relevant to add the documentation here than in the Javadoc as some parameters may be used only in the output XSLT (eg. using /root/request/someparameters).
+
+Example: 
+```
+<service name="statistics-search-ip">
+      <documentation><![CDATA[
+              Service statistics-search-ip
+              
+              Return unique IP address with number of searches.
+              
+              URL: http://localhost:8080/geonetwork/srv/eng/statistics-search-ip
+              
+              Response:
+              
+              <response>
+                <record>
+                  <ip>127.0.0.1</ip>
+                  <sumhit>1058</sumhit>
+                </record>
+              </response>
+              ]]></documentation>
+      <class name="jeeves.services.db.Select">
+```
 
 
 ### XSLT folder
 
-During review all XSLTs are moved from the xsl folder to the xslt one (https://github.com/fxprunayre/core-geonetwork/tree/refactoring/xslt-and-angularjs/web/src/main/webapp/xslt).
+During review all XSLTs are moved from the xsl folder to the xslt one (https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web/src/main/webapp/xslt).
 
 
 ## XSLT refactoring
@@ -127,7 +229,7 @@ During review all XSLTs are moved from the xsl folder to the xslt one (https://g
 * xslt/common/base-variables.xsl: Global XSL variables about the catalog and user session.
 * xslt/common/base-variables-metadata.xsl: Global XSL variables about the metadata record. This should be included for service dealing with one metadata record (eg. viewing, editing).
 * xslt/common/base-variables-metadata-editor.xsl: Global XSL variables for metadata editing.
-* xslt/common/profiles-loader.xsl: The profile loader using the oasis-catalog to load layout/core.xsl in each activated schema plugins.
+* xslt/common/profiles-loader*.xsl: The profile loader using the oasis-catalog to load layout/core.xsl or some other schema XSLT in each activated schema plugins. One profile loader file is created per types of output in order to not to mix all XSLT templates in one file. For example RDF and FOP templates are not used at the same time.
 
 See https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web/src/main/webapp/xslt
 
@@ -140,11 +242,9 @@ After refactoring, we should be able to safely remove :
 * images/* (not harvesting, category, logo)
 * loc/*/*/* (not i18n.xml)
 * scripts
-* WEB-INF/config-*
+* WEB-INF/config-* (not config-lucene.xml, config-db.xml, config-summary.xml)
 * xsl
-
-Dev branch: https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web-ui
-
+* apps
 
 
 ## Dev rules
@@ -152,8 +252,8 @@ Dev branch: https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/we
 * Remove all styling, uneeded HTML and JS from XSLT
 * All CSS classes MUST start with "gn-" (to avoid collision when mixed in other portal, CMS, ...)
 * Icons MUST come from ? eg. http://fortawesome.github.io/Font-Awesome/ or http://thenounproject.com/
-* Create global variables (https://github.com/fxprunayre/core-geonetwork/blob/refactoring/xslt-and-angularjs/web/src/main/webapp/xslt/common/base-variables.xsl), functions or template to make XSLT simpler. 
-* Formatter: 
+* Create & use global variables to make XSLT less redundant (https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web/src/main/webapp/xslt/common/base-variables.xsl), functions or template to make XSLT simpler. 
+* Formatting: 
  * JS: All JS files are formatted by fixjsstyle 
  * XML common format ?
 
