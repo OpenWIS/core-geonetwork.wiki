@@ -245,6 +245,8 @@ After refactoring, we should be able to safely remove :
 * WEB-INF/config-* (not config-lucene.xml, config-db.xml, config-summary.xml)
 * xsl
 * apps
+* java dependency
+ * jfreechart (used by old stats)
 
 
 ## Dev rules
