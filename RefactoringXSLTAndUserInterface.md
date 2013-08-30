@@ -6,7 +6,7 @@
 * Assigned to release: ?
 * Resources: Available for most of the admin
 * Ticket #: 
-* Github dev branch: https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui
+* Github dev branch: https://github.com/geonetwork/core-geonetwork/tree/refactor_ui
 
 # Overview
 
@@ -25,7 +25,7 @@ Tasks:
  * Classify all services (ui, admin, search, metadata)
  * Structure UI admin, search and metadata
  * Remove Styling, extra-HTML (eg. tables, divs, ...) and JS from XSLTs
- * Move translation to the client side (https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web-ui/src/main/resources/catalog/locales)
+ * Move translation to the client side (https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web-ui/src/main/resources/catalog/locales)
  * Easier UI configuration (it's now easier to add settings)
 
 # Proposal Type
@@ -98,7 +98,6 @@ To be done:
  * Search
  * Edit
 
-Development branch: https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui
 
 ### Javascript
 
@@ -107,10 +106,10 @@ A new "web-ui" module is added.
 Closure utilities needs to be installed. See https://developers.google.com/closure/utilities/docs/linter_howto for installation
 
 Maven take care of checking JS
- * jsfixstyle https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web-ui/pom.xml#L107
- * gjslint https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web-ui/pom.xml#L124
- * JS dependencies - Made with closure and python https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web-ui#dependency
- * minify JS - Made with closure and python https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web-ui#dependency
+ * jsfixstyle https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web-ui/pom.xml#L107
+ * gjslint https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web-ui/pom.xml#L124
+ * JS dependencies - Made with closure and python https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web-ui#dependency
+ * minify JS - Made with closure and python https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web-ui#dependency
  * compile less - TODO using Maven
 
 ### Standards
@@ -161,7 +160,7 @@ mvn jetty:run -Pui
 Service configuration is defined in WEB-INF/config/config-*.xml to reduce the number of config* files in WEB-INF that the end-user never change.
 
 WEB-INF/config.xml include service configuration using
- (https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web/src/main/webapp/WEB-INF/config.xml#L1490). Example:
+ (https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web/src/main/webapp/WEB-INF/config.xml#L1490). Example:
 ```
     <include>config/config-services-*.xml</include>
     <include>config/config-ui.xml</include>
@@ -216,7 +215,7 @@ Example:
 
 ### XSLT folder
 
-During review all XSLTs are moved from the xsl folder to the xslt one (https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web/src/main/webapp/xslt).
+During review all XSLTs are moved from the xsl folder to the xslt one (https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web/src/main/webapp/xslt).
 
 
 ## XSLT refactoring
@@ -231,7 +230,7 @@ During review all XSLTs are moved from the xsl folder to the xslt one (https://g
 * xslt/common/base-variables-metadata-editor.xsl: Global XSL variables for metadata editing.
 * xslt/common/profiles-loader*.xsl: The profile loader using the oasis-catalog to load layout/core.xsl or some other schema XSLT in each activated schema plugins. One profile loader file is created per types of output in order to not to mix all XSLT templates in one file. For example RDF and FOP templates are not used at the same time.
 
-See https://github.com/fxprunayre/core-geonetwork/tree/refactoring/ui/web/src/main/webapp/xslt
+See https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web/src/main/webapp/xslt
 
 
 ## Note
@@ -254,7 +253,7 @@ After refactoring, we should be able to safely remove :
 * Remove all styling, uneeded HTML and JS from XSLT
 * All CSS classes MUST start with "gn-" (to avoid collision when mixed in other portal, CMS, ...)
 * Icons MUST come from ? eg. http://fortawesome.github.io/Font-Awesome/ or http://thenounproject.com/
-* Create & use global variables to make XSLT less redundant (https://github.com/fxprunayre/core-geonetwork/blob/refactoring/ui/web/src/main/webapp/xslt/common/base-variables.xsl), functions or template to make XSLT simpler. 
+* Create & use global variables to make XSLT less redundant (https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web/src/main/webapp/xslt/common/base-variables.xsl), functions or template to make XSLT simpler. 
 * Formatting: 
  * JS: All JS files are formatted by fixjsstyle 
  * XML common format ?
