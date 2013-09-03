@@ -4,7 +4,7 @@
 * Contact(s): François Prunayre
 * Status: Under discussion
 * Assigned to release: ?
-* Resources: Available for most of the admin
+* Resources: Available for most of the admin (see Overview)
 * Ticket #: 
 * Github dev branch: https://github.com/geonetwork/core-geonetwork/tree/refactor_ui
 
@@ -12,7 +12,7 @@
 
 Due to different issues (eg. Ext.JS 4 update would require a major rewrite of the widgets, OpenLayers 3 and GeoExt future, legacy UI based on XSLT hard to customize), this proposal aims to propose a major cleaning and refactoring of the GeoNetwork user interface and services.
 
-Main goal:
+Main goals:
  * Provide one user interface easier to customize with HTML templating for most of the application (ie. probably not for the editing form)
  * Reduce JS size and number of libraries used
  * Clean configuration
@@ -34,10 +34,11 @@ Tasks:
 * App: GeoNetwork client
 
 # Voting History
+* Not yet proposed for vote
 
 # Proposal
 
-The basic idea is like the widgets, rely on a JS client communicating with GeoNetwork services. Only the editor will remain on service using XSLT transformation.
+The basic idea is like the widgets, rely on a JS client communicating with GeoNetwork services. Only the editor will remain based on services using XSL transformations.
 
 The GeoNetwork services produce JSON output when "@json" flag is added to the service name. Jeeves takes care of the XML to JSON conversion.
 
@@ -82,7 +83,7 @@ Currently supported features:
    * Batch update
 
 On going task:
- * Split localization files
+ * Transfert ownership
  * Complete localization files
 
 To be done:
@@ -91,7 +92,6 @@ To be done:
   * Remote notification
   * Harvesting
   * Standard
-  * Transfert ownership
   * Formatter
   * Sort template
   * CSW element set name
@@ -108,9 +108,9 @@ Closure utilities needs to be installed. See https://developers.google.com/closu
 Maven take care of checking JS
  * jsfixstyle https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web-ui/pom.xml#L107
  * gjslint https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web-ui/pom.xml#L124
- * JS dependencies - Made with closure and python https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web-ui#dependency
- * minify JS - Made with closure and python https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web-ui#dependency
- * compile less - TODO using Maven
+ * JS dependencies - Build by closure and python https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web-ui#dependency
+ * minify JS - Build with closure and python https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web-ui#dependency
+ * compile LESS files to CSS
 
 ### Standards
 
@@ -127,6 +127,7 @@ References:
 Tested:
  * Chrome
  * Firefox
+ * IE9+
 
 ### Search engine indexing strategy
 
@@ -169,7 +170,7 @@ WEB-INF/config.xml include service configuration using
     <include>config/config-ui-admin.xml</include>
 ```
 
-Old services are preserved and mark as deprecated when a new service is created.
+Old services are preserved and mark as deprecated when a equivalent service is created.
 ```
  <service name="virtualcsw.config.edit" deprecated="true">
 ```
