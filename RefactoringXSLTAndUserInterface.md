@@ -280,6 +280,18 @@ people are looking for pure HTML apps !)
 http://www.youtube.com/watch?v=2YfF24j7t4o
 
 
+# Future improvements
+
+It could be relevant to address the following items in the near future:
+* Category / Add icon upload
+* Languages / Add language configuration page to define GUI language to keep translation page simple and list only the languages used in the current node
+* Status / Manage validation status
+* Privileges / Provide configuration for the privileges strategy - to be able to keep it simple by default
+ * Basic: Public/Private strategy
+ * ByGroup: Define privileges by group / which is the current one 
+ * ... 
+* Privileges / Remove interactiveMap and Featured options ? - interactiveMap could be manage at URL level using gco:nilReason withHeld.
+
 
 # Participants
 
