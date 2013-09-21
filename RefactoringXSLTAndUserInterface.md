@@ -283,7 +283,8 @@ http://www.youtube.com/watch?v=2YfF24j7t4o
 # Future improvements
 
 It could be relevant to address the following items in the near future:
-* Category / Add icon upload (https://github.com/geonetwork/core-geonetwork/issues/237)
+* Category / Add icon upload (#237)
+* Add map configuration (#137)
 * Languages / Add language configuration page to define GUI language to keep translation page simple and list only the languages used in the current node
 * Status / Manage validation status
 * Privileges / Provide configuration for the privileges strategy - to be able to keep it simple by default
