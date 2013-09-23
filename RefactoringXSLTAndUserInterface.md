@@ -292,6 +292,7 @@ It could be relevant to address the following items in the near future:
  * ByGroup: Define privileges by group / which is the current one 
  * ... 
 * Privileges / Remove interactiveMap and Featured options ? - interactiveMap could be manage at URL level using gco:nilReason withHeld.
+* Add keyboard navigation
 
 
 # Participants
