@@ -84,7 +84,9 @@ Currently supported features:
   * Tools
    * Index
    * Batch update
-
+  * Standard
+  * Import > link to widget app with the import form (which miss the batch import).
+  
 On going task:
  * Transfert ownership
  * Complete localization files
@@ -94,12 +96,10 @@ To be done:
   * Harvesting
    * protocol supported: GeoNetwork, OGCWxS
    * protocol unsupported: all the others
-  * Import
-  * Remote notification
-  * Standard
   * Formatter
   * Sort template
   * CSW element set name
+  * Remote notification > Deprecate that feature ?
  * Search
  * Edit
 
