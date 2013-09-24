@@ -44,13 +44,13 @@ The GeoNetwork services produce JSON output when "@json" flag is added to the se
 
 
 ## Library use
- * Bootstrap 3 http://getbootstrap.com/
- * AngularJS http://angularjs.org
- * d3.js http://d3js.org/ for data visualization
- * nvd3.js http://nvd3.org/ for charts
+ * Bootstrap 3 http://getbootstrap.com/ (Apache License Version 2.0)
+ * AngularJS http://angularjs.org (License MIT)
+ * d3.js http://d3js.org/ for data visualization (License BSD)
+ * nvd3.js http://nvd3.org/ for charts (Apache License Version 2.0)
  * Moment.js http://momentjs.com/ for date/time parsing/formatting (License MIT)
  * plugins:
-  * File upload http://blueimp.github.io/jQuery-File-Upload/angularjs.html
+  * File upload http://blueimp.github.io/jQuery-File-Upload/angularjs.html (License MIT)
  * Closure https://developers.google.com/closure/ for JS linter, dependencies, minifify
  * Less http://lesscss.org/
 
@@ -79,6 +79,8 @@ Currently supported features:
    * Catalog status
    * Search statisitcs
    * catalog content statistics
+  * Harvesting
+   * protocol supported: GeoNetwork, OGCWxS
   * Tools
    * Index
    * Batch update
@@ -89,9 +91,11 @@ On going task:
 
 To be done:
  * Administration
+  * Harvesting
+   * protocol supported: GeoNetwork, OGCWxS
+   * protocol unsupported: all the others
   * Import
   * Remote notification
-  * Harvesting
   * Standard
   * Formatter
   * Sort template
