@@ -48,6 +48,7 @@ The GeoNetwork services produce JSON output when "@json" flag is added to the se
  * AngularJS http://angularjs.org
  * d3.js http://d3js.org/ for data visualization
  * nvd3.js http://nvd3.org/ for charts
+ * Moment.js http://momentjs.com/ for date/time parsing/formatting
  * plugins:
   * File upload http://blueimp.github.io/jQuery-File-Upload/angularjs.html
  * Closure https://developers.google.com/closure/ for JS linter, dependencies, minifify
