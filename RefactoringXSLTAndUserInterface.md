@@ -66,6 +66,7 @@ Currently supported features:
  * Administration
   * Metadata and template
    * Load samples & templates
+   * Sort template: simple implementation, could use dnd later on
   * Settings
    * System settings
    * Logo configuration
@@ -97,7 +98,6 @@ To be done:
    * protocol supported: GeoNetwork, OGCWxS
    * protocol unsupported: all the others
   * Formatter
-  * Sort template
   * CSW element set name
   * Remote notification > Deprecate that feature ?
  * Search
