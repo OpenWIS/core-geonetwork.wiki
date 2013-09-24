@@ -1,1 +1,1 @@
-* [[2013-09-24]]
+* [2013-09.24](http://irclogs.geoapt.com/geonetwork/%23geonetwork.2013-09-24.log)
