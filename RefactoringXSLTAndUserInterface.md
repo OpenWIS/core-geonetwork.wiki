@@ -81,7 +81,7 @@ Currently supported features:
    * Search statisitcs
    * catalog content statistics
   * Harvesting
-   * protocol supported: GeoNetwork, OGCWxS
+   * protocol supported: GeoNetwork, OGCWxS, CSW
   * Tools
    * Index
    * Batch update
@@ -95,7 +95,7 @@ On going task:
 To be done:
  * Administration
   * Harvesting
-   * protocol supported: GeoNetwork, OGCWxS
+   * protocol supported: GeoNetwork, OGCWxS, CSW
    * protocol unsupported: all the others
   * Formatter
   * CSW element set name
