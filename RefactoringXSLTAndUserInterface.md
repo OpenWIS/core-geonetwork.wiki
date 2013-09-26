@@ -61,44 +61,44 @@ The GeoNetwork services produce JSON output when "@json" flag is added to the se
 Demo http://apps.titellus.net/geonetwork provides really simple search and focus more on the administration refactoring.
 
 Currently supported features:
- * Authentification
-  * User authentification
- * Administration
-  * Metadata and template
-   * Load samples & templates
-   * Sort template: simple implementation, could use dnd later on
-  * Settings
-   * System settings
-   * Logo configuration
-   * CSW configuration
-   * Virtual CSW configuration
-  * Users & groups management
+* Authentification
+ * User authentification
+* Administration
+ * Metadata and template
+  * Load samples & templates
+  * Sort template: simple implementation, could use dnd later on
+ * Settings
+  * System settings
+  * Logo configuration
+  * CSW configuration
+  * Virtual CSW configuration
+  * CSW element set name
+ * Users & groups management
   * Classification system
-   * Category (Thanks Arnaud)
-   * Thesaurus & keywords
-  * Statistics & status
-   * Catalog status
-   * Search statisitcs
-   * catalog content statistics
-  * Harvesting
-   * protocol supported: GeoNetwork, OGCWxS, CSW
-  * Tools
-   * Index
-   * Batch update
-  * Standard
-  * Import > link to widget app with the import form (which miss the batch import).
+  * Category (Thanks Arnaud)
+  * Thesaurus & keywords
+ * Statistics & status
+  * Catalog status
+  * Search statisitcs
+  * catalog content statistics
+ * Harvesting
+  * protocol supported: GeoNetwork, OGCWxS, CSW
+ * Tools
+  * Index
+  * Batch update
+ * Standard
+ * Import > link to widget app with the import form (which miss the batch import).
   
 On going task:
- * Transfert ownership
- * Complete localization files
+* Transfert ownership
+* Complete localization files
+* Harvesting / protocol supported: GeoNetwork, OGCWxS, CSW
+
 
 To be done:
  * Administration
-  * Harvesting
-   * protocol supported: GeoNetwork, OGCWxS, CSW
-   * protocol unsupported: all the others
   * Formatter
-  * CSW element set name
+  * Directory admin
   * Remote notification > Deprecate that feature ?
  * Search
  * Edit
