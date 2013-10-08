@@ -276,7 +276,7 @@ After refactoring, we should be able to safely remove :
 ### web-ui dev branch
 
 * Admin console:
-![Content statistics](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWQTdJczVHMXhlSmc)
+![Admin console](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWTGRxMnBOY0hPWlU)
 * More screenshots: https://drive.google.com/?tab=mo&authuser=0#folders/0BwyvNKYgG4ZWUXNLUUpzX0RGQXc
 
 ### Bolsena codesprint
