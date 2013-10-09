@@ -304,6 +304,7 @@ It could be relevant to address the following items in the near future:
  * ... 
 * Privileges / Remove interactiveMap and Featured options ? - interactiveMap could be manage at URL level using gco:nilReason withHeld.
 * Add keyboard navigation
+* Registration / translate email (https://github.com/geonetwork/core-geonetwork/issues/269)
 
 
 # Participants
