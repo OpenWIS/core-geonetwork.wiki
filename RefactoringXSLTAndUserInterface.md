@@ -1,10 +1,9 @@
--- **Draft proposal** --
 
 * Date: 2013-06-06
 * Contact(s): François Prunayre
-* Status: Under discussion
+* Status: In progress
 * Assigned to release: ?
-* Resources: Available for most of the admin (see Overview)
+* Resources: Available for the admin (see Overview)
 * Ticket #: 
 * Github dev branch: https://github.com/geonetwork/core-geonetwork/tree/refactor_ui
 
@@ -58,11 +57,13 @@ The GeoNetwork services produce JSON output when "@json" flag is added to the se
 
 ### Demo
 
-Demo http://apps.titellus.net/geonetwork provides really simple search and focus more on the administration refactoring.
+Demo http://apps.titellus.net/geonetwork provides really simple search and focus mainly on the administration refactoring.
 
 Currently supported features:
 **Authentification**
 * User authentification
+* Reset/Remind password
+* Self registration
 
 **Administration**
 * Metadata and template
@@ -83,31 +84,34 @@ Currently supported features:
  * Search statisitcs
  * catalog content statistics
 * Harvesting
- * protocol supported: GeoNetwork, OGCWxS, CSW
+ * protocol supported: GeoNetwork, Old GeoNetwork, OGCWxS, CSW, Thredds, GeoPREST, WFSGetFeature, OAI
 * Tools
  * Index
  * Batch update
 * Standard
 * Import > link to widget app with the import form (which miss the batch import).
-  
+* i18n: English and French
+
 On going task:
 
 * Transfert ownership
-* Complete localization files
-* Harvesting / protocol supported: GeoNetwork, OGCWxS, CSW
-
+* i18n: Other languages
 
 To be done:
 
 **Administration**
-  * Formatter
-  * Directory admin
-  * Remote notification > Deprecate that feature ?
+
+* Formatter - do we need admin for that ?
+* Remote notification - do we need admin for that ?
+* Directory admin - related to metadata editing (will be part of future proposal)
 
 **Search**
 
+* Basic search support for presenting search results. Search UI will be part of future proposal.
+
 **Edit**
 
+UI will be part of future proposal.
 
 ### Javascript
 
@@ -125,23 +129,22 @@ Maven take care of checking JS
 ### Standards
 
  * HTML5
- * WCAG tools for validation ?
 
 ### Browser support
-
-To be discussed.
-
-References:
- * http://docs.angularjs.org/misc/faq
 
 Tested:
  * Chrome
  * Firefox
  * IE9+
 
+References:
+ * http://docs.angularjs.org/misc/faq
+
+
 ### Search engine indexing strategy
 
-Search engine could index Angular app (TODO : see what's the best options):
+Search engine could index Angular app - This is more important for the search app:
+ * https://developers.google.com/webmasters/ajax-crawling/docs/specification?hl=fr&csw=1
  * http://www.yearofmoo.com/2012/11/angularjs-and-seo.html
 
 ### Build
