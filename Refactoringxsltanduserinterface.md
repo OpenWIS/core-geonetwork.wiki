@@ -1,0 +1,1 @@
+See https://github.com/geonetwork/core-geonetwork/wiki/Refactoring-Admin-console
