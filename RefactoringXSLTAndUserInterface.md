@@ -1,4 +1,3 @@
-
 * Date: 2013-06-06
 * Contact(s): François Prunayre
 * Status: In progress
@@ -84,7 +83,7 @@ Currently supported features:
  * Search statisitcs
  * catalog content statistics
 * Harvesting
- * protocol supported: GeoNetwork, Old GeoNetwork, OGCWxS, CSW, Thredds, GeoPREST, WFSGetFeature, OAI
+ * protocol supported: GeoNetwork, Old GeoNetwork, OGCWxS, CSW, Thredds, GeoPREST, WFSGetFeature, OAI, ArcSDE, OAI, WebDav
 * Tools
  * Index
  * Batch update
@@ -100,7 +99,8 @@ On going task:
 To be done:
 
 **Administration**
-
+* Harvesting
+ * Z39.50 - fix bug https://github.com/geonetwork/core-geonetwork/issues/186 before
 * Formatter - do we need admin for that ?
 * Remote notification - do we need admin for that ?
 * Directory admin - related to metadata editing (will be part of future proposal)
