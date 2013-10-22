@@ -1,9 +1,8 @@
 * Date: 2013-06-06
 * Contact(s): François Prunayre
-* Status: In progress
-* Assigned to release: ?
-* Resources: Available for the admin (see Overview)
-* Ticket #: 
+* Status: Call for vote
+* Assigned to release: 2.11.0
+* Resources: Available for the refactoring of the admin interface (see Overview)
 * Github dev branch: https://github.com/geonetwork/core-geonetwork/tree/refactor_ui
 
 # Overview
@@ -26,13 +25,15 @@ Tasks:
  * Move translation to the client side (https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web-ui/src/main/resources/catalog/locales)
  * Easier UI configuration (it's now easier to add settings)
 
+This proposal focus on a complete review of the admin interface.
+
 # Proposal Type
 
 * Type: User interface
-* App: GeoNetwork client
+* App: GeoNetwork client / Admin
 
 # Voting History
-* Not yet proposed for vote
+* CFV 2013/10/22 : results are ...
 
 # Proposal
 
@@ -56,9 +57,11 @@ The GeoNetwork services produce JSON output when "@json" flag is added to the se
 
 ### Demo
 
-Demo http://apps.titellus.net/geonetwork provides really simple search and focus mainly on the administration refactoring.
+A demo website is available here: http://apps.titellus.net/geonetwork
+Test the administration by sign in using admin/admin.
 
-Currently supported features:
+#### Currently supported features:
+
 **Authentification**
 * User authentification
 * Reset/Remind password
@@ -88,30 +91,37 @@ Currently supported features:
  * Index
  * Batch update
 * Standard
-* Import > link to widget app with the import form (which miss the batch import).
+* Import > link to widget app with the import form.
 * i18n: English and French
 
-On going task:
+#### On going task:
 
 * Transfert ownership
 * i18n: Other languages
 
-To be done:
+#### Future improvements:
 
 **Administration**
 * Harvesting
- * Z39.50 - fix bug https://github.com/geonetwork/core-geonetwork/issues/186 before
+ * Z39.50 - work on it as soon as this bug is fixed https://github.com/geonetwork/core-geonetwork/issues/186 before
 * Formatter - do we need admin for that ?
 * Remote notification - do we need admin for that ?
 * Directory admin - related to metadata editing (will be part of future proposal)
 
 **Search**
 
-* Basic search support for presenting search results. Search UI will be part of future proposal.
+* Basic search support for presenting search results. 
+
+Search UI will be part of future proposal.
 
 **Edit**
 
-UI will be part of future proposal.
+Editor UI will be part of future proposal.
+
+
+### Java
+
+No changes was made in the GeoNetwork Java code (to easily merge with JPA branch). Only JSON output was added to Jeeves.
 
 ### Javascript
 
@@ -135,7 +145,7 @@ Maven take care of checking JS
 Tested:
  * Chrome
  * Firefox
- * IE9+
+ * IE8+
 
 References:
  * http://docs.angularjs.org/misc/faq
@@ -188,7 +198,7 @@ Old services are preserved and mark as deprecated when a equivalent service is c
  <service name="virtualcsw.config.edit" deprecated="true">
 ```
 
-TODO: Build a list of deprecated services and related classes
+A list of deprecated services and related classes will be created and removed after the UI is complete.
 
 
 The user interface use JSON service using the "@json" flag after service name.
@@ -249,7 +259,7 @@ See https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web/src/main/
 
 ## Note
 
-That change should not affect legacy or widget apps and could be done in parallel
+That change do not affect legacy UI or widget apps and is done in parallel.
 
 After refactoring, we should be able to safely remove :
 * images/* (not harvesting, category, logo)
@@ -259,22 +269,24 @@ After refactoring, we should be able to safely remove :
 * xsl
 * apps
 * java dependency
- * jfreechart (used by old stats)
+ * jfreechart (used by old statistic pages)
 
 
 ## Dev rules
 
+The following dev rules have been applied.
+
 * Remove all styling, uneeded HTML and JS from XSLT
 * All CSS classes MUST start with "gn-" (to avoid collision when mixed in other portal, CMS, ...)
-* Icons MUST come from ? eg. http://fortawesome.github.io/Font-Awesome/ or http://thenounproject.com/
+* Icons come from http://fortawesome.github.io/Font-Awesome/ 
 * Create & use global variables to make XSLT less redundant (https://github.com/geonetwork/core-geonetwork/tree/refactor_ui/web/src/main/webapp/xslt/common/base-variables.xsl), functions or template to make XSLT simpler. 
 * Formatting: 
  * JS: All JS files are formatted by fixjsstyle 
- * XML common format ?
 
 
 
-## Current experiments screenshots
+
+## Screenshots
 
 ### web-ui dev branch
 
@@ -283,7 +295,7 @@ After refactoring, we should be able to safely remove :
 ![Admin console](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWTGRxMnBOY0hPWlU)
 * More screenshots: https://drive.google.com/?tab=mo&authuser=0#folders/0BwyvNKYgG4ZWUXNLUUpzX0RGQXc
 
-### Bolsena codesprint
+### Bolsena codesprint experiments
 
 * GeoNetwork prototype UI using AngularJS and Bootstrap
 http://www.youtube.com/watch?v=5R3XnMZFdug
@@ -297,7 +309,7 @@ http://www.youtube.com/watch?v=2YfF24j7t4o
 # Future improvements
 
 It could be relevant to address the following items in the near future:
-* UI testing
+* UI testing (experiments made using Karma and Angular scenario - to be continued)
 * Category / Add icon upload (#237)
 * Add map configuration (#137)
 * Languages / Add language configuration page to define GUI language to keep translation page simple and list only the languages used in the current node
@@ -305,7 +317,7 @@ It could be relevant to address the following items in the near future:
 * Privileges / Provide configuration for the privileges strategy - to be able to keep it simple by default
  * Basic: Public/Private strategy
  * ByGroup: Define privileges by group / which is the current one 
- * ... 
+ * other ?
 * Privileges / Remove interactiveMap and Featured options ? - interactiveMap could be manage at URL level using gco:nilReason withHeld.
 * Add keyboard navigation
 * Registration / translate email (https://github.com/geonetwork/core-geonetwork/issues/269)
@@ -315,4 +327,7 @@ It could be relevant to address the following items in the near future:
 
 * François Prunayre
 * Arnaud De Groof
+* Vincent Bombaerts
 * Florent Gravin
+
+This work was mainly supported by Metawal project.
