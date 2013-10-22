@@ -1,1 +1,0 @@
-Right now, geoNetwork has an extensive but not fully compliant CSW service. We should advance on this field to make geoNetwork a fully compliant CSW server.
