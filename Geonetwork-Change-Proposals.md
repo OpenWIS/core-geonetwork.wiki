@@ -4,7 +4,7 @@
 
 Proporsals in Study:
  * [[Cluster GeoNetwork]]
- * Helping with the [[Refactoring Admin console]]
+ * Helping with the [[Refactoring Admin console#future-improvements-1]]
  * [[Documentation]]
  * [[Improve CSW Harvester]]
  * [[Improve GN Harvester]]
