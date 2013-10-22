@@ -1,4 +1,4 @@
-Proporsals:
+Proposals:
 
  * [[Cluster GeoNetwork]]
  * Helping with the [[Refactoring Admin console#future-improvements-1]]
