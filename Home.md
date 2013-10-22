@@ -2,6 +2,6 @@ Welcome to the core-geonetwork wiki!
 
 [[Git merge/branching good practices]]
 
-[[Proposals]]
+[[Geonetwork Change Proposals]]
 
 [[IRC Dev Meeting Logs]]
