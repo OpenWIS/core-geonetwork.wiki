@@ -1,5 +1,3 @@
-# Summary of proposed solutions
-
 ## Master server and slaves with daily synchronization
 This is the solution currently used in http://www.geoportal.de/ There are one master server and several read-only instances that are restored daily to synchronize with the master instance.
 
@@ -19,4 +17,28 @@ Current developments and the proposal are described here. We have several GeoNet
 
 The index will have to be placed on some shared filesystem, which means that on the administration part, both the database and the shared filesystem have to be scaled accordingly to the number of instances used.
 Comparison Summary
+
+## Developments Needed
+
+### Master server and slaves with daily synchronization
+None. It is using read-only instances.
+* **Merge into development branch** the scripts to sync slaves and master
+* Document it
+
+### Master server with slaves with daily harvesting
+
+* **Improve harvesting** between GeoNetwork instances
+   * Move to **SOLR** indexes
+   * Faster process of metadata, maybe parallel threads?
+* Document it
+
+### Balanced Servers with JMS
+
+* Move to **SOLR** indexes
+* **Merge proposal**
+   * Based on old version, update it to adapt to new geoNetwork version
+   * **Add JMS** capabilities to geoNetwork
+   * Improve **database** management (primary keys)
+* **Merge into development branch**
+* Document it
 
