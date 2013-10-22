@@ -33,7 +33,9 @@ This proposal focus on a complete review of the admin interface.
 * App: GeoNetwork client / Admin
 
 # Voting History
-* CFV 2013/10/22 : results are ...
+* CFV 2013/10/22 : results are 
+ * +1 from PSC members: Emanuele, Jeroen, Patrizia, Francois
+ * +1 from Committers: Mathieu
 
 # Proposal
 
