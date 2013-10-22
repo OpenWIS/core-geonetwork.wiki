@@ -20,6 +20,8 @@ Comparison Summary
 
 ## Developments Needed
 
+![table](https://lh4.googleusercontent.com/8tRn9CPCPkmsUQptJ0c4UysFRMO9IMZviI3CnnGHBf4F1l0Dez55XQ41itGYCwC8nl3LGW8NwRM)
+
 ### Master server and slaves with daily synchronization
 None. It is using read-only instances.
 * **Merge into development branch** the scripts to sync slaves and master
