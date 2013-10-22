@@ -7,4 +7,3 @@ Proposals:
  * [[Improve GN Harvester]]
  * [[Convert services and harvesters to plugins]]
  * [[Advanced analysis of metadata and system]]
- * [[Make CSW fully compliant]]
