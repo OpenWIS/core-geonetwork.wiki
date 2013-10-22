@@ -1,2 +1,2 @@
 * [[Refactoring Admin console]]
-* [[JPA datalayer]]
+* [[JPA Data Layer]]
