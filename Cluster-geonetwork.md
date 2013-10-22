@@ -1,3 +1,5 @@
+We have three proporsals on how to achieve it:
+
 ## Master server and slaves with daily synchronization
 This is the solution currently used in http://www.geoportal.de/ There are one master server and several read-only instances that are restored daily to synchronize with the master instance.
 
