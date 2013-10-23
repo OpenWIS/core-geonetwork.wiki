@@ -1,1 +1,0 @@
-For big datasets it is faster to copy a database and rebuild the index than harvesting from another geoNetwork. Although our main priority should be to improve the CSW harvester, the harvester between geonetwork instances can be also speeded up.
