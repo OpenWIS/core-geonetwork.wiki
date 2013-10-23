@@ -1,16 +1,19 @@
-On 21st and 22nd of November 2013 GeoCat organizes an event in Amersfoort, the Netherlands to discuss future functionality of GeoNetwork in an INSPIRE context. Some of the proposals for functionality are listed here. We invite you to comment, discuss and contribute to these proposals. 
+On 21st and 22nd of November 2013 GeoCat organizes an event in Amersfoort, the Netherlands to discuss future functionality of GeoNetwork in an INSPIRE context. Some of the proposals for functionality will be listed here shortly. We invite you to comment, discuss and contribute to these proposals. 
 
 More info or registration for the event at info[at]geocat.net 
 
-## Proposals
+## Topics of interest
 
- * [[Cluster GeoNetwork]]
- * Helping with the [[Refactoring Admin console#future-improvements-1]]
- * [[Documentation]]
- * [[Improve CSW Harvester]]
- * [[Improve GN Harvester]]
- * [[Convert services and harvesters to plugins]]
- * [[Advanced analysis of metadata and system]]
+ * Clustering / scalability
+ * CSW support & INSPIRE
+ * Multilingual support
+ * Workflow
+ * Harvesting / caching
+ * Open Data
+ * Analytics
+ * Graphical User Interface developments
+ * Documentation
+ * Marketing
 
 ## Draft program for the event
 
