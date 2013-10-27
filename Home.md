@@ -4,6 +4,6 @@ Welcome to the core-geonetwork wiki!
 
 [[GeoNetwork Change Proposals]]
 
-[[GeoNetwork & INSPIRE event]]
+[[GeoNetwork and INSPIRE event November 2013]]
 
 [[IRC Dev Meeting Logs]]
