@@ -44,7 +44,9 @@ Metadata editor is based on:
 
 ## The editor configuration:
 
-TODO
+An XML document define the list of views, tabs, fieldsets and fields to display:
+
+https://github.com/geonetwork/core-geonetwork/blob/refactor_ui/web/src/main/webapp/WEB-INF/data/config/schema_plugins/iso19139/layout/config-editor.xml
 
 
 ## The editor form creation sequence
