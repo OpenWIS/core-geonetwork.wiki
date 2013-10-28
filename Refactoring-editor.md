@@ -9,6 +9,8 @@
 
 This proposal focus on creating a metadata editor based on AngularJS.
 
+![image](https://f.cloud.github.com/assets/1701393/1417942/8d5b1e96-3fa2-11e3-938d-ef45a7e3dc45.png)
+
 
 Current limitation:
 * no option to edit an element which does exist in the XML document or direct child of existing element.
