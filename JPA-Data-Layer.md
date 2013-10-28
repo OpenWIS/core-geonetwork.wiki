@@ -47,11 +47,11 @@ To reduce boiler-plate and to integrate with Spring that is already used in Geon
  * Unit tests are created for all query methods and all specifications
  * Domain objects do not always have unit tests since they are generated beans and typically do not contain logic.  Any method that contains logic does have a unit test
  * Integration tests have been implemented for some services and harvesters and super classes have been implemented to allow other to implement more integration tests.
-  * AbstractSpringDataIntegrationTest - In domain module
-  * AbstractCoreIntegrationTest - In core module
-  * AbstractServiceIntegrationTest - In services module
-  * AbstractHarvesterServiceIntegrationTest - In harvesting module
-  * AbstractHarvesterIntegrationTest - In harvesting module
+  * `AbstractSpringDataIntegrationTest` - In `domain` module
+  * `AbstractCoreIntegrationTest` - In `core` module
+  * `AbstractServiceIntegrationTest` - In `services` module
+  * `AbstractHarvesterServiceIntegrationTest` - In `harvesting` module
+  * `AbstractHarvesterIntegrationTest` - In `harvesting` module
 
 # Proposal Type:
 * Type: Improvement
