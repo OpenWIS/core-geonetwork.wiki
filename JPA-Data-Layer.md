@@ -1,7 +1,7 @@
 <table>
   <tr>
       <td>Date</td><td>2013-10-28</td>
-      <td>Contacts</td><td>https://github.com/jesseeichar</td>
+      <td>Contacts</td><td>[Jesse Eichar](https://github.com/jesseeichar)</td>
   </tr>
   <tr>
       <td>Status</td><td>Proposed/Testing</td>
@@ -12,7 +12,7 @@
       <td>Ticket #</td><td>[228](https://github.com/geonetwork/core-geonetwork/issues/288)</td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">https://github.com/geonetwork/core-geonetwork/tree/spring-data-jpa</td>
+      <td>Source code</td><td colspan="3">(https://github.com/geonetwork/core-geonetwork/tree/spring-data-jpa)</td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Personal time</td>
