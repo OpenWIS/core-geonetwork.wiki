@@ -5,5 +5,5 @@ To create a proposal:
 3. Paste the Markdown copied in step one in your new page (You can create it by clicking on the link you created on this page)
 4. Fill out proposal.
 
-* [[Refactoring Admin console]]
-* [[JPA Data Layer]]
+* [[Refactoring Admin console]] - Francios - 2.12 - Proposed for Vote 
+* [[JPA Data Layer]] - Jesse Eichar - 2.12 - In Progress
