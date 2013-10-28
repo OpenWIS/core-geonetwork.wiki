@@ -1,7 +1,7 @@
 <table>
   <tr>
       <td>Date</td><td>2013-10-28</td>
-      <td>Contacts</td><td>[Jesse Eichar](https://github.com/jesseeichar)</td>
+      <td>Contacts</td><td><a href="https://github.com/jesseeichar">Jesse Eichar</a></td>
   </tr>
   <tr>
       <td>Status</td><td>Proposed/Testing</td>
@@ -9,10 +9,10 @@
   </tr>
   <tr>
       <td>Resources</td><td>Available</td>
-      <td>Ticket #</td><td>[228](https://github.com/geonetwork/core-geonetwork/issues/288)</td>
+      <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/288">228</a></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">(https://github.com/geonetwork/core-geonetwork/tree/spring-data-jpa)</td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/tree/spring-data-jpa">https://github.com/geonetwork/core-geonetwork/tree/spring-data-jpa</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Personal time</td>
@@ -23,13 +23,13 @@
 
 Currently the database access uses the Jeeves Dbms object which requires developers to write SQL code throughout the codebase.  This makes it difficult to make changes to database schemas as well as making SQL injection attacks much more possible.
 
-This proposal proposes to change the data layer to use the industry standard Java Persistence API (JPA) for accessing the database.  
+This proposal proposes to change the data layer to use the industry standard [Java Persistence API (JPA)](http://www.oracle.com/technetwork/java/javaee/tech/persistence-jsp-140049.html) for accessing the database.  
 
 From an end-users's point of view nothing will have changed.  From a developer's point of view all access to data in the database will be through type-checked Java objects.  No SQL will be required.  In addition all access to the database will be restricted to a single module and based on interfaces and standard Java Objects.  This allows for the option of changing the repository in the future in a much less risky way.
 
 # Technical Details:
 
-To reduce boiler-plate and to integrate with Spring that is already used in Geonetwork, the Spring-data-JPA project is used as a layer on top of JPA.  Hibernate is used as the JPA implementation although no hibernate specific code is used.
+To reduce boiler-plate and to integrate with Spring that is already used in Geonetwork, the [Spring-data-JPA project](http://projects.spring.io/spring-data-jpa/) is used as a layer on top of JPA.  [Hibernate](http://www.hibernate.org/) is used as the [JPA](http://www.oracle.com/technetwork/java/javaee/tech/persistence-jsp-140049.html) implementation although no hibernate specific code is used.
 
 * A new module (domain) will be added that will contain the domain objects and repositories.  
 * All domain objects are in the package: `org.fao.geonet.domain`
