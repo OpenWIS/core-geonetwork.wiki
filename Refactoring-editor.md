@@ -34,6 +34,11 @@ Metadata editor is based on:
 * catalog.edit#/<metadata_id>/<tab>?menu
  * menu: Display or not the view switcher menu
 
+## Metadata creation wizard
+
+![image](https://f.cloud.github.com/assets/1701393/1417927/041de1ae-3fa2-11e3-91c8-daf99c2ff1d0.png)
+
+
 
 ## The editor configuration:
 
