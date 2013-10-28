@@ -1,6 +1,6 @@
 * Date: 2013-06-06
 * Contact(s): François Prunayre
-* Status: Call for vote
+* Status: Motion passed - Done
 * Assigned to release: 2.11.0
 * Resources: Available for the refactoring of the admin interface (see Overview)
 * Github dev branch: https://github.com/geonetwork/core-geonetwork/tree/refactor_ui
