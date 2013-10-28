@@ -1,0 +1,83 @@
+* Date: 2013-10-22
+* Contact(s): François Prunayre
+* Status: On going
+* Assigned to release: 2.11.0
+* Resources: Available
+* Github dev branch: https://github.com/geonetwork/core-geonetwork/tree/refactor_ui
+
+# Overview
+
+This proposal focus on creating a metadata editor based on AngularJS.
+
+
+Current limitation:
+* no option to edit an element which does exist in the XML document or direct child of existing element.
+
+
+# Proposal Type
+
+* Type: User interface
+* App: GeoNetwork client / Editor
+
+# Voting History
+* 
+
+# Proposal
+
+Metadata editor is based on:
+* An XML document for the form configuration. The configuration define per schema the view, the tabs for the view and the matching elements to display
+* XSLTs for building the form from the configuration and dispatching to schema
+* Client side directive to build custom widgets (eg. bounding box editor)
+
+## Metadata editor routing:
+* catalog.edit# (default) = Start the creation wizard
+* catalog.edit#/<metadata_id>/<tab>?menu
+ * menu: Display or not the view switcher menu
+
+
+## The editor configuration:
+
+TODO
+
+
+## The editor form creation sequence
+
+The process is the following:
+
+a) Open the editor with catalog.edit service.
+Service: catalog.edit?id=<metadata_id>&tab=<tab_id>
+* xslt/ui-metadata/editor.xsl is used and load the page layout
+
+b) The EditorController load the form for the requested metadata or open the creation wizard if no record 
+Service: md.edit?id=<metadata_id>&tab=<tab_id>
+ 1. /xslt/ui-metadata/edit/edit.xsl : build the <form/> root element common to all schemas   
+ 1. /xslt/common/profiles-loader.xsl : load all schema XSLT's dispatcher
+ 1. Call render-<schema> template
+ 1. <schema>/layout/dispatcher.xsl : 
+  1. load the editor configuration the schema (cf. config-editor.xml)
+  1. call the "menu-builder" mode for creating the view/tab navigation
+  1. find a match for the tab or fallback to default mode
+  1. call the "form-builer" mode
+ 1. /xslt/ui-metadata/form-configurator.xsl : 
+  1. from the tab configuration, search the matching nodes and create related section, fieldset, field by dispatching to the schema mode (eg. "dispatch-iso19139" then "mode-iso19139")
+ 1. <schema>/layout/layout.xsl : Define for "mode-iso19139", the way elements are rendered (eg. fieldset for identification)
+ 1. /xslt/ui-metadata/form-builder.xsl : Build the form element (ie. input, select, ...), Complex element may also link to a directive to use (eg. bounding box editor). The widget is then initialized in the browser.
+
+
+Editor services: 
+ * md.edit.save: save record in the editing session
+ * md.edit.save.close: save and close
+
+
+
+# Future improvements
+
+
+# Participants
+
+* François Prunayre
+* Florent Gravin
+* Etienne Taffoureau
+* Grégory Delobelle
+
+This work is mainly supported by the GéoSource project.
