@@ -1,9 +1,25 @@
-* Date: 2013-10-22
-* Contact(s): François Prunayre
-* Status: On going
-* Assigned to release: 2.11.0
-* Resources: Available
-* Github dev branch: https://github.com/geonetwork/core-geonetwork/tree/refactor_ui
+
+<table>
+  <tr>
+      <td>Date</td><td>2013-10-22</td>
+      <td>Contacts</td><td><a href="https://github.com/fxprunayre">François Prunayre</a></td>
+  </tr>
+  <tr>
+      <td>Status</td><td>On going</td>
+      <td>Release</td><td>2.12</td>
+  </tr>
+  <tr>
+      <td>Resources</td><td>Available</td>
+      <td>Ticket</td><td></td>
+  </tr>
+  <tr>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/tree/refactor_ui">https://github.com/geonetwork/core-geonetwork/tree/refactor_ui</a></td>
+  </tr>
+  <tr>
+      <td>Funding</td><td colspan="3">Mainly supported by GéoSource project</td>
+  </tr>
+</table>
+
 
 # Overview
 
