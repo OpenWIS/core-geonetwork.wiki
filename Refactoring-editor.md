@@ -1,4 +1,3 @@
-
 <table>
   <tr>
       <td>Date</td><td>2013-10-22</td>
@@ -49,7 +48,7 @@ Metadata editor is based on:
 
 ## Metadata editor routing:
 * catalog.edit# (default) = Start the creation wizard
-* catalog.edit#/<metadata_id>/<tab>?menu
+* catalog.edit#/{metadata_id}/{tab}?menu
  * menu: Display or not the view switcher menu
 
 ## Metadata creation wizard
@@ -78,14 +77,14 @@ Service: md.edit?id=<metadata_id>&tab=<tab_id>
  1. /xslt/ui-metadata/edit/edit.xsl : build the <form/> root element common to all schemas   
  1. /xslt/common/profiles-loader.xsl : load all schema XSLT's dispatcher
  1. Call render-<schema> template
- 1. <schema>/layout/dispatcher.xsl : 
+ 1. {schema}/layout/dispatcher.xsl : 
   1. load the editor configuration the schema (cf. config-editor.xml)
   1. call the "menu-builder" mode for creating the view/tab navigation
   1. find a match for the tab or fallback to default mode
   1. call the "form-builer" mode
  1. /xslt/ui-metadata/form-configurator.xsl : 
   1. from the tab configuration, search the matching nodes and create related section, fieldset, field by dispatching to the schema mode (eg. "dispatch-iso19139" then "mode-iso19139")
- 1. <schema>/layout/layout.xsl : Define for "mode-iso19139", the way elements are rendered (eg. fieldset for identification)
+ 1. {schema}/layout/layout.xsl : Define for "mode-iso19139", the way elements are rendered (eg. fieldset for identification)
  1. /xslt/ui-metadata/form-builder.xsl : Build the form element (ie. input, select, ...), Complex element may also link to a directive to use (eg. bounding box editor). The widget is then initialized in the browser.
 
 
