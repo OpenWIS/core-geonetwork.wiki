@@ -8,3 +8,4 @@ To create a proposal:
 * [[Refactoring Admin console]] - Francois - 2.12 - Proposed for Vote 
 * [[JPA Data Layer]] - Jesse Eichar - 2.12 - In Progress
 * [[Refactoring editor]] - Francois - 2.12 - In Progress
+* TODO: Add list of old proposals from http://trac.osgeo.org/geonetwork/wiki/proposals
