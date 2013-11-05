@@ -8,7 +8,7 @@
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
-      <td>Resources</td><td>Available</td>
+      <td>Resources</td><td>Available (Planned for January)</td>
       <td>Ticket</td><td></td>
   </tr>
   <tr>
@@ -22,13 +22,19 @@
 
 # Overview
 
-This proposal focus on creating a metadata editor based on AngularJS.
+This proposal focus on creating a metadata editor based on AngularJS. The core principles of the editor will be preserved but the new implementation will focus on:
+* make editor configuration easier
+* make XSLT easier (eg. do not mix CSS, JS, better template/file name, use functions and namespaces)
+* use HTML5 form field type (eg. number, date)
+* rely on the browser side for widgets (eg. duration, bounding box)
+* avoid unnecessary editor complete reload (eg. while adding attributes)
+* add the capability to edit an element which does exist in the XML document or is not direct child of existing element
+* add a cancel action which reset **all** editing actions
 
-![image](https://f.cloud.github.com/assets/1701393/1417942/8d5b1e96-3fa2-11e3-938d-ef45a7e3dc45.png)
 
 
-Current limitation:
-* no option to edit an element which does exist in the XML document or direct child of existing element.
+![draft](https://f.cloud.github.com/assets/1701393/1417942/8d5b1e96-3fa2-11e3-938d-ef45a7e3dc45.png)
+
 
 
 # Proposal Type
@@ -44,7 +50,7 @@ Current limitation:
 Metadata editor is based on:
 * An XML document for the form configuration. The configuration define per schema the view, the tabs for the view and the matching elements to display
 * XSLTs for building the form from the configuration and dispatching to schema
-* Client side directive to build custom widgets (eg. bounding box editor)
+* Client side Angular directive to build custom widgets (eg. bounding box editor, [duration directive](https://github.com/geonetwork/core-geonetwork/blob/refactor_ui/web-ui/src/main/resources/catalog/components/edit/fieldduration/FieldDurationDirective.js) )
 
 ## Metadata editor routing:
 * catalog.edit# (default) = Start the creation wizard
