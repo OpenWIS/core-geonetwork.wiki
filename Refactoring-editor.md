@@ -63,6 +63,12 @@ An XML document define the list of views, tabs, fieldsets and fields to display:
 
 https://github.com/geonetwork/core-geonetwork/blob/refactor_ui/web/src/main/webapp/WEB-INF/data/config/schema_plugins/iso19139/layout/config-editor.xml
 
+![Main configuration](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWRjR3cVhWVnJDREE)
+
+
+![Tab section configuration](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWU1FPTmh3TzFnLTA)
+
+
 
 ## The editor form creation sequence
 
@@ -93,6 +99,32 @@ Editor services:
  * md.edit.save.close: save and close
 
 
+
+## Editor interface
+
+### Editor navigation
+* Editor tab switcher menu
+
+![Tab menu](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWbUNMRXk3M21KMm8)
+
+* Editor highlight before remove
+
+![Highlight before remove](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWSzlaVV9qcmEzYkE)
+
+### Editor widgets
+
+* Editor field suggestions
+
+![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWekdXaGRmMVdCSDg)
+
+
+* Editing attributes
+
+![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWb0lxQ3FSakk0VTQ)
+
+
+
+More screenshots: https://drive.google.com/?tab=mo&authuser=0#folders/0BwyvNKYgG4ZWdFdIUlVlQXU1V0k
 
 # Future improvements
 
