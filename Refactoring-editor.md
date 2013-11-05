@@ -109,22 +109,22 @@ Editor services:
 ## Editor interface
 
 ### Editor navigation
-* Editor tab switcher menu
+* Editor **tab switcher** menu: All views are accessible using the toggle button on the right. Tab order is defined in the editor configuration. Below is the tabs for the advanced view:
 
 ![Tab menu](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWbUNMRXk3M21KMm8)
 
-* Editor highlight before remove
+* Editor **highlight elements to be removed**: The form fields about to be removed by a delete button are highlighted.
 
 ![Highlight before remove](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWSzlaVV9qcmEzYkE)
 
 ### Editor widgets
 
-* Editor field suggestions
+* Editor **field suggestions**: The localization files for a schema define "helper" to suggest frequent values for the editors
 
 ![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWekdXaGRmMVdCSDg)
 
 
-* Editing attributes
+* **Editing attributes** are displayed next to the related form field. Attributes could be more details about a field like a date or management attributes like nil reason.
 
 ![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWb0lxQ3FSakk0VTQ)
 
