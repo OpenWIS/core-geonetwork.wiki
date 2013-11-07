@@ -11,6 +11,8 @@ Proposals are developed on the WIKI so others can get a better understanding of 
 
 Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/wiki/PSC) approval before they can be accepted. 
 
+* [Future releases](#future-releases)
+
 <table>
   <tr>
     <th>Proposal</th>
