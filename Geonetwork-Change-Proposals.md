@@ -58,7 +58,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
   </tr>
 </table>
 
-
 ## Future releases
 
 <table>
