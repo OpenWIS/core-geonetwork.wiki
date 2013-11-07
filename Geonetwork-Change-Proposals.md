@@ -2,12 +2,12 @@ To create a proposal:
 
 1. copy the markdown in the proposal template page: [[proposal-template]] 
 2. Add a link to think page
-3. Paste the Markdown copied in step one in your new page (You can create it by clicking on the link you created on this page)
+3. Paste the Markdown copied in step one in your new page (You can create it by clicking on the link you created on this page in the table column Proposal)
 4. Fill out proposal.
 
 ## Proposals for new functionality
 
-Proposals are developed on the WIKI so others can get a better understanding of what a developer wants to add to GeoNetwork opensource before it is accepted in the core. When writing a proposal, you should use the [[proposal-template]] as starting point. Add your proposal to the list below. When proposal is ready for vote, an [issue](../issues) should be opened and a patch attached when available. 
+Proposals are developed on the [WIKI](../wiki) so others can get a better understanding of what a developer wants to add to GeoNetwork opensource before it is accepted in the core. When writing a proposal, you should use the [[proposal-template]] as starting point. Add your proposal to the list below. When proposal is ready for vote, an [issue](../issues) should be opened and a [pull request](../pulls) attached when available. 
 
 Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/wiki/PSC) approval before they can be accepted. 
 
