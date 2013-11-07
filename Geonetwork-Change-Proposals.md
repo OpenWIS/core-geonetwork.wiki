@@ -26,81 +26,23 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 * [Archive &amp; postponed proposals](#Archivepostponedproposals)
 * [Non active proposals](#Nonactiveproposals)
 
-<table>
-  <tr>
-    <th>Proposal</th>
-    <th>Date</th>
-    <th>Target version</th>
-    <th>Author(s)</th>
-    <th>Status</th>
-  </tr>
-  <tr>
-    <td>[[Refactoring editor]]</td>
-    <td></td>
-    <td>2.12</td>
-    <td>François Prunayre</td>
-    <td>In Progress</td>
-  </tr>
-  <tr>
-    <td>[[JPA Data Layer]]</td>
-    <td>2013-10-05</td>
-    <td>2.12</td>
-    <td>Jesse Eichar</td>
-    <td>Call for vote</td>
-  </tr>
-  <tr>
-    <td>Florent Gravin as GeoNetwork committer</td>
-    <td>2013-10-30</td>
-    <td></td>
-    <td>François Prunayre</td>
-    <td>Motion passed / Done</td>
-  </tr>
-  <tr>
-    <td>[[Refactoring Admin console]]</td>
-    <td>2013-10-28</td>
-    <td>2.12</td>
-    <td>François Prunayre</td>
-    <td>Motion passed / Done</td>
-  </tr>
-  <tr>
-    <td>Maria Arias de Reyna as GeoNetwork committer</td>
-    <td>2013-09-24</td>
-    <td></td>
-    <td>François Prunayre</td>
-    <td>Motion passed / Done</td>
-  </tr>
-</table>
-
 <a name="future-releases"/>
 ## Future releases
 
 <table>
 	<tr>
-		<th>Date</th>
-		<th>Author</th>
 		<th>Proposal</th>
-		<th>Comment</th>
+		<th>Date</th>
+		<th>Target version</th>
+		<th>Author(s)</th>
 		<th>Status</th>
-		<th>Release target</th>
-		<th>Ticket#</th>
 	</tr>
 	<tr>
-		<td>21 Mar 2011</td>
-		<td> Mathieu Coudert</td>
-		<td> <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/refactoring_harvesters">refactoring_harvesters</a></td>
-		<td> Refactor harvesting </td>
 		<td></td>
-		<td>Funding required </td>
-		<td> </td>
-	</tr>
-	<tr>
-		<td>11 Sep 2009</td>
-		<td>Jose Garcia</td>
-		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/Gaap">Gaap</a> </td>
-		<td> Componentization </td>
-		<td> Under construction </td>
-		<td> - </td>
-		<td> </td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
 	</tr>
 </table>
 
@@ -1351,6 +1293,24 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 		<th>Release target</th>
 		<th>Ticket#</th>
+	</tr>
+	<tr>
+		<td>21 Mar 2011</td>
+		<td> Mathieu Coudert</td>
+		<td> <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/refactoring_harvesters">refactoring_harvesters</a></td>
+		<td> Refactor harvesting </td>
+		<td></td>
+		<td>Funding required </td>
+		<td> </td>
+	</tr>
+	<tr>
+		<td>11 Sep 2009</td>
+		<td>Jose Garcia</td>
+		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/Gaap">Gaap</a> </td>
+		<td> Componentization </td>
+		<td> Under construction </td>
+		<td> - </td>
+		<td> </td>
 	</tr>
 	<tr>
 		<td>21 Apr 2010</td>
