@@ -69,28 +69,28 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2013-10-05</td>
 		<td>2.12</td>
 		<td>Jesse Eichar</td>
-		<td>Motion passed / Done</td>
+		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td>Florent Gravin as GeoNetwork committer</td>
 		<td>2013-10-30</td>
 		<td></td>
 		<td>François Prunayre</td>
-		<td>Motion passed / Done</td>
+		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td>[[Refactoring Admin console]]</td>
 		<td>2013-10-28</td>
 		<td>2.12</td>
 		<td>François Prunayre</td>
-		<td>Motion passed / Done</td>
+		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td>Maria Arias de Reyna as GeoNetwork committer</td>
 		<td>2013-09-24</td>
 		<td></td>
 		<td>François Prunayre</td>
-		<td>Motion passed / Done</td>
+		<td>Motion passed - Done</td>
 	</tr>
 </table>
 
@@ -160,15 +160,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td> Proposed for vote </td>
 		<td> 2.9 </td>
 		<td> TBD </td>
-	</tr>
-	<tr>
-		<td>17 Oct 2012</td>
-		<td>François Prunayre</td>
-		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/proposals/vocabTransformation">Configurable thesaurus concept selection</a></td>
-		<td> </td>
-		<td> in-progress </td>
-		<td> 2.9.x </td>
-		<td> </td>
 	</tr>
 </table>
 
