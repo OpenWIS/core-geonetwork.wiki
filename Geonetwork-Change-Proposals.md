@@ -69,7 +69,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2013-10-05</td>
 		<td>2.12</td>
 		<td>Jesse Eichar</td>
-		<td>Call for vote</td>
+		<td>Motion passed / Done</td>
 	</tr>
 	<tr>
 		<td>Florent Gravin as GeoNetwork committer</td>
