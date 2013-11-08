@@ -170,15 +170,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td> 2.9.x </td>
 		<td> </td>
 	</tr>
-	<tr>
-		<td>22 Oct 2013</td>
-		<td>François Prunayre</td>
-		<td><a class="ext-link" href="https://github.com/geonetwork/core-geonetwork/wiki/Refactoring-Admin-console"><span class="icon"> </span>Refactoring admin console</a></td>
-		<td> </td>
-		<td> Motion passed - Done </td>
-		<td> 2.11.0 </td>
-		<td> refactor_ui branch </td>
-	</tr>
 </table>
 
 <a name="a2.10.0release"/>
