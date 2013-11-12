@@ -115,7 +115,7 @@ Editor services:
 
 ![Tab menu](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWbUNMRXk3M21KMm8)
 
-* On the left side, the **scoll spy** display the main section of the document and allows to quickly navigate from one to another.
+* On the left side, the **scoll spy** display the main section of the document and allows to quickly navigate from one to another. Current sections in the view are highlighted: 
  
 ![Scroll spy](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWS1p4b3ZyVVpMMXM)
 
