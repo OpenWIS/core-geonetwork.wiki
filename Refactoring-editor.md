@@ -111,9 +111,16 @@ Editor services:
 ## Editor interface
 
 ### Editor navigation
-* Editor **tab switcher** menu: All views are accessible using the toggle button on the right. Tab order is defined in the editor configuration. Below is the tabs for the advanced view:
+* Editor **tab switcher** menu: All views are accessible using the toggle button on the right. Tab order is defined in the editor configuration. When switching from one tab to another, the record is saved. Below is the tabs for the advanced view:
 
 ![Tab menu](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWbUNMRXk3M21KMm8)
+
+* On the left side, the **scoll spy** display the main section of the document and allows to quickly navigate from one to another.
+ 
+![Scroll spy](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWS1p4b3ZyVVpMMXM)
+
+
+
 
 * Editor **highlight elements to be removed**: The form fields about to be removed by a delete button are highlighted.
 
@@ -129,6 +136,8 @@ Editor services:
 * **Editing attributes** are displayed next to the related form field. Attributes could be more details about a field like a date or management attributes like nil reason.
 
 ![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWb0lxQ3FSakk0VTQ)
+
+
 
 
 
