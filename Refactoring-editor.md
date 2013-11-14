@@ -138,7 +138,9 @@ Editor services:
 ![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWb0lxQ3FSakk0VTQ)
 
 
+* Add free text keyword or select them from a thesaurus
 
+![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWd2lzSFNMNUQ1VkU)
 
 
 More screenshots: https://drive.google.com/?tab=mo&authuser=0#folders/0BwyvNKYgG4ZWdFdIUlVlQXU1V0k
