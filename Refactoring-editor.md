@@ -146,7 +146,7 @@ More screenshots: https://drive.google.com/?tab=mo&authuser=0#folders/0BwyvNKYgG
 # Future improvements
 
 * How to inject client side widget (ie. directive) for schema plugins ?
-
+* No options to change the group the metadata is in from the UI.
 
 # Participants
 
