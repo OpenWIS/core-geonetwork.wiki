@@ -60,6 +60,19 @@ Metadata editor is based on:
 ![draft](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWSHFiWTdNS2xOTXc)
 
 
+## New dependencies
+
+The following librairies are added:
+* OpenLayers3
+
+The following browsers are tested:
+* IE9+, 
+* Firefox, 
+* Chrome 
+
+Note: IE6/7/8 not supported.
+
+
 ## The editor configuration:
 
 An XML document define the list of views, tabs, fieldsets and fields to display:
