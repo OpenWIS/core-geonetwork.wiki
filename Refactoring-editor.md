@@ -33,11 +33,7 @@ This proposal focus on creating a metadata editor based on AngularJS. The core p
 * add the capability to edit an element which does exist in the XML document or is not direct child of existing element
 * add a cancel action which reset **all** editing actions
 
-
-
-![draft](https://f.cloud.github.com/assets/1701393/1417942/8d5b1e96-3fa2-11e3-938d-ef45a7e3dc45.png)
-
-
+![draft](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWY2RqM0NGWHpGVUU)
 
 # Proposal Type
 
@@ -111,6 +107,8 @@ Editor services:
 ## Editor interface
 
 ### Editor navigation
+
+
 * Editor **tab switcher** menu: All views are accessible using the toggle button on the right. Tab order is defined in the editor configuration. When switching from one tab to another, the record is saved. Below is the tabs for the advanced view:
 
 ![Tab menu](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWbUNMRXk3M21KMm8)
@@ -121,10 +119,14 @@ Editor services:
 
 
 
+### Add and remove elements
 
-* Editor **highlight elements to be removed**: The form fields about to be removed by a delete button are highlighted.
+For each elements, buttons allow to add or remove them (according to the standards cardinality).
+The editor **highlights elements to be removed**. The form fields about to be removed by a delete button are highlighted in red.
 
 ![Highlight before remove](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWSzlaVV9qcmEzYkE)
+
+For some fields (like extent), more advanced controls are available.
 
 ### Editor widgets
 
@@ -138,9 +140,14 @@ Editor services:
 ![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWb0lxQ3FSakk0VTQ)
 
 
+* Add contact from the contact dictionnary
+
+![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWemF6b3BDQ01jc1k)
+
 * Add free text keyword or select them from a thesaurus
 
 ![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWd2lzSFNMNUQ1VkU)
+
 
 
 More screenshots: https://drive.google.com/?tab=mo&authuser=0#folders/0BwyvNKYgG4ZWdFdIUlVlQXU1V0k
