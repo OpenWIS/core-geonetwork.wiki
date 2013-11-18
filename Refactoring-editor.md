@@ -57,8 +57,7 @@ Metadata editor is based on:
 
 ## Metadata creation wizard
 
-![image](https://f.cloud.github.com/assets/1701393/1417927/041de1ae-3fa2-11e3-91c8-daf99c2ff1d0.png)
-
+![draft](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWSHFiWTdNS2xOTXc)
 
 
 ## The editor configuration:
