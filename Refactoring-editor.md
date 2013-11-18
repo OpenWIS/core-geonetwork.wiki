@@ -133,19 +133,31 @@ For some fields (like extent), more advanced controls are available.
 
 ![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWekdXaGRmMVdCSDg)
 
+Keywords could be added as free text or from a thesaurus. When adding from a thesaurus, the list of available thesaurus in the catalog are available. Choose one on the list, to choose keywords from it:
 
-* **Editing attributes** are displayed next to the related form field. Attributes could be more details about a field like a date or management attributes like nil reason.
+![Thesaurus selection](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWd2lzSFNMNUQ1VkU)
 
-![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWb0lxQ3FSakk0VTQ)
+Once selected, search for keywords and add them to the list on the right
+
+![Keyword selection](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWS09mX2hxU0dCMWc)
+
+The keyword search is currently limited to the search in the user interface language. In some situation, you may try to edit a record in english with keywords in french. In that case, the list of keywords can't be modified and the content preserved in the metadata.
+
+![Prevent loosing keyword in multilingual context](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWU09ZZUpiZ2FTWU0)
+
+
+
 
 
 * Add contact from the contact dictionnary
 
 ![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWemF6b3BDQ01jc1k)
 
-* Add free text keyword or select them from a thesaurus
 
-![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWd2lzSFNMNUQ1VkU)
+
+* **Editing attributes** are displayed next to the related form field. Attributes could be more details about a field like a date or management attributes like nil reason.
+
+![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWb0lxQ3FSakk0VTQ)
 
 
 
