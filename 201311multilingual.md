@@ -1,4 +1,4 @@
-Right now, geoNetwork language files are manually handled, which means that new string translations sometimes get lost on less used languages. Also, language translations on geonetwork are hard-coded, so they are not easily changed.
+Right now, geoNetwork language files are manually handled, which means that new string translations sometimes get lost on less used languages. Also, language selection on geoNetwork is hard-coded, so they are not easily changed.
 
 The work on the new UI ([[Refactoring-Admin-console]] and [[Refactoring-editor]]) can be improved with a new configuration page for multilingual support. This configuration page will allow users to select which languages to use on the geoNetwork instance and hide the rest on all views.
 
