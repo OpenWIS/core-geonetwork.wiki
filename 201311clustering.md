@@ -13,3 +13,5 @@ This is a non-merged old proposal. In this case, we have several GeoNetwork inst
 On current proposal, every instance have its own Lucene index, but if we use a SOLR index, then all instances of GeoNetwork can use the same index too, which means that all instances will be sync on real time.
 
 ![comparison table](https://lh3.googleusercontent.com/sbCMcGNT7FqusfSPd62_meB9QioDcOgnTa4BFZMsHwFnmkkxjRqlj9ED1yf43jFK4Kcs9N23HRifZBDuHA6MaDigW0vcZFdJ3rUEA9CfSoWkB9Of8cIQOZh-9Q)
+
+The JMS solution seems to be the most complete and right way to cluster and scale geonetwork.
