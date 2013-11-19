@@ -13,7 +13,7 @@ More info or registration for the event at info[at]geocat.net
  * [OpenSearch / Atom](201311opensearch)
  * [Analytics](201311analytics)
  * [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
- * [GeoNetwork Mobile](201311clustering)
+ * [GeoNetwork Mobile](201311mobile)
  * [Documentation](201311documentation)
  * [Marketing](201311marketing)
 
