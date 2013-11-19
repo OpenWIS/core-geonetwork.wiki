@@ -8,6 +8,6 @@ This option is similar to the previous one, but using harvesting between the mas
 ### Balanced Servers with JMS
 This is a non-merged old proposal. In this case, we have several GeoNetwork instances, all of them writable, and all of them connected to the same database. This way, all instances have the same features and data, as all of them are using the same storage (database).
 
-![comparison table](https://lh3.googleusercontent.com/sbCMcGNT7FqusfSPd62_meB9QioDcOgnTa4BFZMsHwFnmkkxjRqlj9ED1yf43jFK4Kcs9N23HRifZBDuHA6MaDigW0vcZFdJ3rUEA9CfSoWkB9Of8cIQOZh-9Q)
-
 On current proposal, every instance have its own Lucene index, but if we use a SOLR index, then all instances of GeoNetwork can use the same index too, which means that all instances will be sync on real time.
+
+![comparison table](https://lh3.googleusercontent.com/sbCMcGNT7FqusfSPd62_meB9QioDcOgnTa4BFZMsHwFnmkkxjRqlj9ED1yf43jFK4Kcs9N23HRifZBDuHA6MaDigW0vcZFdJ3rUEA9CfSoWkB9Of8cIQOZh-9Q)
