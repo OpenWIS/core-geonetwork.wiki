@@ -2,5 +2,5 @@ Right now, the documentation of geoNetwork covers all the basic aspects a user a
 
 We want to review, cleanup and improve the user and developer documentation. Some parts of the functionality documentation are probably outdated or not used anymore. Some important features lack documentation. We also need a couple of step by step tutorials both for novice users and novice developers on the most common tasks.
 
-An example of a new documentation can be found here:
+We also propose to have an online easily editable documentation. There has been done several tests on this subject, using github's wiki. An example of a new documentation can be found here:
 https://github.com/geonetwork/core-geonetwork/tree/develop/software_development
