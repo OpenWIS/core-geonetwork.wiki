@@ -4,18 +4,18 @@ More info or registration for the event at info[at]geocat.net
 
 ## Topics of interest
 
- * Clustering / scalability
- * CSW support & INSPIRE (a.o. What’s new in CSW-3 and iso19115-3)
- * Multilingual support
- * Workflow (editing)
- * Harvesting / caching
- * Open Data, Linked Data
- * OpenSearch / Atom
- * Analytics
- * Graphical User Interface developments & WCAG accessibility Guidelines
- * GeoNetwork Mobile
- * Documentation
- * Marketing
+ * [Clustering / scalability](201311clustering)
+ * [CSW support & INSPIRE (a.o. What’s new in CSW-3 and iso19115-3)](201311csw-inspire)
+ * [Multilingual support](201311multilingual)
+ * [Workflow (editing)](201311workflow)
+ * [Harvesting / caching](201311harvesting)
+ * [Open Data, Linked Data](201311opendata)
+ * [OpenSearch / Atom](201311opensearch)
+ * [Analytics](201311analytics)
+ * [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
+ * [GeoNetwork Mobile](201311clustering)
+ * [Documentation](201311documentation)
+ * [Marketing](201311marketing)
 
 ## Draft program for the event
 
