@@ -18,7 +18,7 @@ More info or registration for the event at info[at]geocat.net
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] Search UI (Angular JS)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [Open Data, Linked Data](201311opendata): DCAT
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [Translation of the user interface](201311multilingual)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] Search Engine Indexing
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] Indexing by search engine
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [??] Thesaurus Multilingual Hierarchy (Study) (ISO 19135)
 
 ### 3.2
