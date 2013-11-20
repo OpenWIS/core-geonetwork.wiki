@@ -5,39 +5,39 @@ More info or registration for the event at info[at]geocat.net
 ## Topics of interest
 
 ### 3.0 stable (latest Bolsena 6/14)
- * Admin UI
- * [OpenSearch / Atom](201311opensearch)
- * [Harvesting / caching](201311harvesting)
- * Spring MVC
- * MultiNodes Support
- * [CSW compliant](201311csw-inspire)
- * Editor UI 1.0
- * Admin: Remote Notifications
- * [Workflow (editing)](201311workflow): Workspace to keep drafts
- * Batch Editing
- * Search UI (Angular JS)
- * [Open Data, Linked Data](201311opendata): DCAT
- * [Translation of the user interface](201311multilingual)
- * Search Engine Indexing
- * Thesaurus Multilingual Hierarchy (Study) (ISO 19135)
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) Admin UI 
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [OpenSearch / Atom](201311opensearch)
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Harvesting / caching](201311harvesting)
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) Spring MVC
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) MultiNodes Support
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [CSW compliant](201311csw-inspire)
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) Editor UI 1.0
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Admin: Remote Notifications
+ *  ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Workflow (editing)](201311workflow): Workspace to keep drafts
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) Batch Editing
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Search UI (Angular JS)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Open Data, Linked Data](201311opendata): DCAT
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Translation of the user interface](201311multilingual)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Search Engine Indexing
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) Thesaurus Multilingual Hierarchy (Study) (ISO 19135)
 
 ### 3.2
 
- * [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
- * [Analytics](201311analytics)
- * ISO 19139-2014
- * [Workflow (editing)](201311workflow): Basic full workflow
- * SOLR & Multilingual Support
- * [Clustering / scalability](201311clustering)
- * [Open Data, Linked Data](201311opendata): Further developments, whitepapers
- * Metadata scanner integration: automatic metadata file generation
- * CSW-3
- * QGIS Bridge (like GeoCat Bridge)
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
+ *![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)  [Analytics](201311analytics)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) ISO 19139-2014
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Workflow (editing)](201311workflow): Basic full workflow
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) SOLR & Multilingual Support
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Clustering / scalability](201311clustering)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Open Data, Linked Data](201311opendata): Further developments, whitepapers
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Metadata scanner integration: automatic metadata file generation
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) CSW-3
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) QGIS Bridge (like GeoCat Bridge)
 
 ### Ongoing
- * [Documentation](201311documentation)
- * Marketing
- * Metadata 101
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Documentation](201311documentation)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Marketing
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Metadata 101
 
 ## Draft program for the event
 
