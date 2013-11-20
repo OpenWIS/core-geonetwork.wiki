@@ -4,18 +4,43 @@ More info or registration for the event at info[at]geocat.net
 
 ## Topics of interest
 
- * [Clustering / scalability](201311clustering)
- * [CSW support & INSPIRE (a.o. What’s new in CSW-3 and iso19115-3)](201311csw-inspire)
- * [Translation of the user interface](201311multilingual)
- * [Workflow (editing)](201311workflow)
- * [Harvesting / caching](201311harvesting)
- * [Open Data, Linked Data](201311opendata)
+### 3.0 Beta (4/14)
+ * Admin UI
  * [OpenSearch / Atom](201311opensearch)
- * [Analytics](201311analytics)
+ * [Harvesting / caching](201311harvesting)
+ * Spring MVC
+ * MultiNodes Support
+ * [CSW support & INSPIRE (a.o. What’s new in CSW-3 and iso19115-3)](201311csw-inspire)
+ * Editor UI 1.0
+ * Admin: Remote Notifications
+ * [Workflow (editing)](201311workflow): Workspace to keep drafts
+ * Batch Editing
+ * Search UI (Angular JS)
+ * [Open Data, Linked Data](201311opendata): DCAT
+ * [Translation of the user interface](201311multilingual)
+ * Search Engine Indexing
+ * Thesaurus Multilingual Hierarchy (Study) (ISO 19135)
+
+### 3.0 stable (latest Bolsena 6/14)
+
  * [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
- * [GeoNetwork Mobile](201311mobile)
+
+### 3.2
+
+ * [Analytics](201311analytics)
+ * ISO 19139-2014
+ * [Workflow (editing)](201311workflow): Basic full workflow
+ * SOLR & Multilingual Support
+ * [Clustering / scalability](201311clustering)
+ * [Open Data, Linked Data](201311opendata): Further developments, whitepapers
+ * Metadata scanner integration: automatic metadata file generation
+ * CSW-3
+ * QGIS Bridge (like GeoCat Bridge)
+
+### Ongoing
  * [Documentation](201311documentation)
- * [Marketing](201311marketing)
+ * Marketing
+ * Metadata 101
 
 ## Draft program for the event
 
