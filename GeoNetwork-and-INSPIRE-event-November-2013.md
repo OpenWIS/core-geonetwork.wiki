@@ -5,13 +5,13 @@ More info or registration for the event at info[at]geocat.net
 ## Topics of interest
 
 ### 3.0 stable (latest Bolsena 6/14)
- * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) Admin UI 
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Admin UI](https://github.com/geonetwork/core-geonetwork/wiki/Refactoring-Admin-console)
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [OpenSearch / Atom](201311opensearch)
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Harvesting / caching](201311harvesting)
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) Spring MVC
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) MultiNodes Support
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [CSW compliant](201311csw-inspire)
- * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) Editor UI 1.0
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Editor UI 1.0](https://github.com/geonetwork/core-geonetwork/wiki/Refactoring-editor)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Admin: Remote Notifications
  *  ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Workflow (editing)](201311workflow): Workspace to keep drafts
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) Batch Editing
@@ -30,7 +30,7 @@ More info or registration for the event at info[at]geocat.net
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) SOLR & Multilingual Support
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Clustering / scalability](201311clustering)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Open Data, Linked Data](201311opendata): Further developments, whitepapers
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Metadata scanner integration: automatic metadata file generation
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Metadata scanner integration: automatic metadata file generation](http://www.youtube.com/watch?v=N3NhA5DNnCc)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) CSW-3
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) QGIS Bridge (like GeoCat Bridge)
 
