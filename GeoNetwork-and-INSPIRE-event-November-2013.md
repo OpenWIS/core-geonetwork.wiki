@@ -6,7 +6,7 @@ More info or registration for the event at info[at]geocat.net
 
  * [Clustering / scalability](201311clustering)
  * [CSW support & INSPIRE (a.o. What’s new in CSW-3 and iso19115-3)](201311csw-inspire)
- * [Multilingual support](201311multilingual)
+ * [Translation of the user interface](201311multilingual)
  * [Workflow (editing)](201311workflow)
  * [Harvesting / caching](201311harvesting)
  * [Open Data, Linked Data](201311opendata)
