@@ -1,6 +1,8 @@
-Right now, there is no clear way to cluster and scale geoNetwork. There is a “readonly instance” implementation that can be used, but there is no efficient way to keep this “readonly instance” synchronized with the rest of geoNetwork instances, which means that there will be inconsistencies between different instances.
+Web applications are used by multiple users. If the number of users increases the web application can get slow (or even stop). By setting up a second, third etc instance of a webserver running that application and guide all trafic through a 'load balancer', one is able to distribute the load on a single application over multiple servers. This is called clustering or scaling.
 
-We have three proposals on how to achieve good scalability in geoNetwork.
+Right now, there is no standard way to cluster and scale GeoNetwork. There is a “readonly instance” implementation that can be used, but there is no efficient way to keep this “readonly instance” synchronized with the rest of geoNetwork instances, which means that there will be inconsistencies between different instances.
+
+We have three proposals on how to improve scalability in geoNetwork.
 ### Master server and slaves with daily synchronization
 This is the solution currently used in some portals. There is one master server and several read-only instances that are database-restored daily to synchronize with the master instance. Changes will take up to a day to propagate to all instances. This solution means that there will be no developments on GeoNetworks'core, but an external tool will be implemented to automatically do the synchronization.
 
