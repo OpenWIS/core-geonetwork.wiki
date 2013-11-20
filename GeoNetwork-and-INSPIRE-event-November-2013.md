@@ -4,7 +4,7 @@ More info or registration for the event at info[at]geocat.net
 
 ## Topics of interest
 
-### 3.0 Beta (4/14)
+### 3.0 stable (latest Bolsena 6/14)
  * Admin UI
  * [OpenSearch / Atom](201311opensearch)
  * [Harvesting / caching](201311harvesting)
@@ -20,9 +20,6 @@ More info or registration for the event at info[at]geocat.net
  * [Translation of the user interface](201311multilingual)
  * Search Engine Indexing
  * Thesaurus Multilingual Hierarchy (Study) (ISO 19135)
-
-### 3.0 stable (latest Bolsena 6/14)
-
  * [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
 
 ### 3.2
