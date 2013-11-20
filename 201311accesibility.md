@@ -1,6 +1,6 @@
 The work on the new UI (Refactoring XSLT And User Interface) can be speeded up with one of the following tasks:
 
-* UI testing (experiments made using Karma and Angular scenario - to be continued)
+* UI testing (http://www.youtube.com/watch?v=eh9Plb817YE)
 * Category / Add icon upload (#237)
 * Add map configuration (#137)
 * Status / Manage validation status
