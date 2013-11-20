@@ -25,19 +25,19 @@ More info or registration for the event at info[at]geocat.net
 
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2] [6] {no js} [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [1] [Analytics](201311analytics)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [] ISO 19139-2014
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Workflow (editing)](201311workflow): Basic full workflow
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) SOLR & Multilingual Support
- * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Clustering / scalability](201311clustering)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Open Data, Linked Data](201311opendata): Further developments, whitepapers
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Metadata scanner integration: automatic metadata file generation](http://www.youtube.com/watch?v=N3NhA5DNnCc)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) CSW-3
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) QGIS Bridge (like GeoCat Bridge)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [1] ISO 19139-2014
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] [Workflow (editing)](201311workflow): Basic full workflow
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [2]+[4] SOLR & Multilingual Support
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2+solar] [4] [Clustering / scalability](201311clustering)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [2] [Open Data, Linked Data](201311opendata): Further developments, whitepapers
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.25] [Metadata scanner integration: automatic metadata file generation](http://www.youtube.com/watch?v=N3NhA5DNnCc)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [??] CSW-3
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [??] QGIS Bridge (like GeoCat Bridge)
 
 ### Ongoing
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Documentation](201311documentation)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Marketing
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Metadata 101
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [6] [Documentation](201311documentation)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] Marketing
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] Metadata 101
 
 ## Draft program for the event
 
