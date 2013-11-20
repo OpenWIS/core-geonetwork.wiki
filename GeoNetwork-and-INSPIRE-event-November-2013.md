@@ -8,24 +8,24 @@ More info or registration for the event at info[at]geocat.net
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Admin UI](https://github.com/geonetwork/core-geonetwork/wiki/Refactoring-Admin-console)
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [OpenSearch / Atom](201311opensearch)
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Harvesting / caching](201311harvesting)
- * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) Spring MVC
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [1] Spring MVC
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) MultiNodes Support
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [CSW compliant](201311csw-inspire)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [CSW compliant](201311csw-inspire)
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Editor UI 1.0](https://github.com/geonetwork/core-geonetwork/wiki/Refactoring-editor)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Admin: Remote Notifications
- *  ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Workflow (editing)](201311workflow): Workspace to keep drafts
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.25] Admin: Remote Notifications
+ *  ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [0.25] [Workflow (editing)](201311workflow): Workspace to keep drafts
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) Batch Editing
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Search UI (Angular JS)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Open Data, Linked Data](201311opendata): DCAT
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Translation of the user interface](201311multilingual)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) Search Engine Indexing
- * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) Thesaurus Multilingual Hierarchy (Study) (ISO 19135)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] Search UI (Angular JS)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [Open Data, Linked Data](201311opendata): DCAT
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [Translation of the user interface](201311multilingual)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] Search Engine Indexing
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [??] Thesaurus Multilingual Hierarchy (Study) (ISO 19135)
 
 ### 3.2
 
- * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Analytics](201311analytics)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) ISO 19139-2014
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2] [6] {no js} [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [1] [Analytics](201311analytics)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [] ISO 19139-2014
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Workflow (editing)](201311workflow): Basic full workflow
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) SOLR & Multilingual Support
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Clustering / scalability](201311clustering)
