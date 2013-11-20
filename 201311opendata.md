@@ -1,22 +1,23 @@
-On the last  couple of years, open government and the use of open data has increased exponentially. There are new platforms highly focused on open and linked data like CKAN. All those frameworks and platforms haven’t focused on INSPIRE regulations or geographic data.
+On the last  couple of years, open government and the use of open data has increased exponentially. There are new platforms highly focused on open data like CKAN. In that movement people focus on lean standards (DCAT). To solve the geometry usecase they looked for similar lean standards and embraced geojson. 
 
-However, the ease of use of these protocols has gathered a large group of users willing to use and develop around this linked data environment. This process has popularized multiple applications based on open data. GeoNetwork should take the best of this open and linked data platforms if we want to participate on all this open government process. We can and should offer both INSPIRE services and open data services, because the target audience for both is different and right now we are only covering part of it.
+The ease of use of these protocols (and availability of free data) has gathered a large group of users willing to use and develop around this environment. This process has popularized multiple applications based on open data. 
 
-GeoNetwork provides 2 types of services:
-* search service returning response using DCAT/RDF
-* metadata export to DCAT/RDF
+GeoNetwork could profit from these developments and could implement some of their spin-offs (leafletjs/D3js). But also we should not abandon our xml users (OGC/Inspire). The challenge is to be lean where possible, and complient in other parts.
+
+For example EU recently released a DCAT profile for open government data. It would be good to have it available as a schema plugin, but might be integrated in other parts of geonetwork also (harvester, csw-format) 
+
+In the open data movement some new catalogues are set up (for example in git). Some new harvesters could be made to retrieve metadata from those kind of repositories.
+
+Another development is the increased interest for linked data (also within inspire). 
+
+GeoNetwork provides some RDF features
+* search service returning response using RDF
+* metadata export to RDF - ISO19139, dublin core mapping to DCAT/RDF are implemented.
 
 See http://trac.osgeo.org/geonetwork/wiki/proposals/DCATandRDFServices 
 
-ISO19139, dublin core mapping to DCAT/RDF are implemented.
-
-It does not provide SPARQL query support.
-
-We should improve and explore further this open and linked data situation, so we can offer the citizens good services they can handle.
-
-* Should we add DCAT as a schema in GeoNetwork (like DC) ? This could allow import from opendata platform.
-* Should we return DCAT in CSW as an output format ?
-* How to harvest opendata platform not implementing CSW ?
+Geonetwork currently does not provide SPARQL query support
+Also there are currently limited ways to link to the actual data. One could imagine a component that uses a combination of iso19139 and feature-catalog metadata or WFS XSD to create RDF from WFS data.
 
 
 GeoNetwork nodes describing opendata resources:
