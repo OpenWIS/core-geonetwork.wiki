@@ -5,6 +5,7 @@ However, the ease of use of these protocols has gathered a large group of users 
 GeoNetwork provides 2 types of services:
 * search service returning response using DCAT/RDF
 * metadata export to DCAT/RDF
+
 See http://trac.osgeo.org/geonetwork/wiki/proposals/DCATandRDFServices 
 
 ISO19139, dublin core mapping to DCAT/RDF are implemented.
@@ -12,6 +13,10 @@ ISO19139, dublin core mapping to DCAT/RDF are implemented.
 It does not provide SPARQL query support.
 
 We should improve and explore further this open and linked data situation, so we can offer the citizens good services they can handle.
+
+* Should we add DCAT as a schema in GeoNetwork (like DC) ? This could allow import from opendata platform.
+* Should we return DCAT in CSW as an output format ?
+* How to harvest opendata platform not implementing CSW ?
 
 
 GeoNetwork nodes describing opendata resources:
