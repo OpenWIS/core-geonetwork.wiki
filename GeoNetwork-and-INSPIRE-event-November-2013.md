@@ -24,7 +24,7 @@ More info or registration for the event at info[at]geocat.net
 ### 3.2
 
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
- *![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)  [Analytics](201311analytics)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Analytics](201311analytics)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) ISO 19139-2014
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Workflow (editing)](201311workflow): Basic full workflow
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) SOLR & Multilingual Support
