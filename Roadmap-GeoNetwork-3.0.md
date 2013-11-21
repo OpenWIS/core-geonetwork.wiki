@@ -1,5 +1,7 @@
 #  Topics of interest
 
+[Topics grouped](Grouped-topics-for-GeoNetwork-roadmap)
+
 ## New topics from the meeting
  * CSW support DCAT
  * CSW-T support more use cases (eg. update operation to insert an XML fragment and not only update existing element text or attribute value)
