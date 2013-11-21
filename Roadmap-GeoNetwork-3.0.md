@@ -1,5 +1,16 @@
 #  Topics of interest
 
+## New topics from the meeting
+ * CSW support DCAT
+ * Tracing all changes, metadata, changes of privileges
+ * Integrate validation from INSPIRE into the editing forms
+ * Managing user comments
+ * Storing queries, favorites
+ * Managing the releases (temporal states) of the geodata
+ * GeoPackage support
+ * Quality labels - certification (GEOLabel, geoviqua.org)
+ * Social search engine
+
 ## 3.0 stable (latest Bolsena 6/14)
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Admin UI](https://github.com/geonetwork/core-geonetwork/wiki/Refactoring-Admin-console)
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [OpenSearch / Atom](201311opensearch)
