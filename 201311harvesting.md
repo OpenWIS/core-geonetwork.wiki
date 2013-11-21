@@ -7,3 +7,5 @@ Develop and testing of new harvesters and services will be much easier after thi
 The proposal is to focus on harvesters, as a first attempt to finally migrate all services to Spring MVC and have a strong geoNetwork backend.
 
 The aspect of running processes on harvested metadata should be considered. At a harvest one should be able to change url's remove contact info and so on. The administrator can select an xslt for a harvester.
+
+A harvester could be available that scans a file-drive (or SDE) for metadata. It would improve intregation of data and metadata (since the metadata is maintained close to the data). To have tracability a previous version of a harvested record should be stored, if a modification of the metadata is notices (store md in SVN/Git).
