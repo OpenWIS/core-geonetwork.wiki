@@ -1,0 +1,68 @@
+# Work completed and / or funded
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Admin UI](https://github.com/geonetwork/core-geonetwork/wiki/Refactoring-Admin-console)
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [OpenSearch / Atom](201311opensearch)
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Harvesting / caching](201311harvesting)
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) MultiNodes Support
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Editor UI 1.0](https://github.com/geonetwork/core-geonetwork/wiki/Refactoring-editor)
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) Batch Editing
+
+# User Interface
+ * Managing user comments
+ * Storing queries, favorites
+ 
+  ## 3.0 stable (latest Bolsena 6/2014)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] Search UI (Angular JS)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [Translation of the user interface](201311multilingual)
+ 
+  ## 3.2 stable (Target date 11/2014)
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2] [6] {no js} [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
+ 
+# Editing, Validation, Analytics and Workflow
+ * Tracing all changes, metadata, changes of privileges
+ * Integrate validation from INSPIRE into the editing forms
+ * Use GeoNetwork as a validation service for metadata
+ * Managing the releases (temporal states) of the geodata
+ * Quality labels - certification (GEOLabel, geoviqua.org)
+ 
+  ## 3.0 stable (latest Bolsena 6/2014)
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [0.25] [Workflow (editing)](201311workflow): Workspace to keep drafts
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [??] Thesaurus Multilingual Hierarchy (Study) (ISO 19135)
+
+  ## 3.2 stable (Target date 11/2014)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [1] [Analytics](201311analytics)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] [Workflow (editing)](201311workflow): Basic full workflow
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.25] [Metadata scanner integration: automatic metadata file generation](http://www.youtube.com/watch?v=N3NhA5DNnCc)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [??] QGIS Bridge (like GeoCat Bridge)
+
+  ## Ongoing
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] Metadata 101
+ 
+# Scalability & Indexing
+ * Social search engine
+
+  ## 3.0 stable (latest Bolsena 6/2014)
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [1] Spring MVC
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.25] Admin: Remote Notifications
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] Indexing by search engine
+
+  ## 3.2 stable (Target date 11/2014)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [2]+[4] SOLR & Multilingual Support
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2+solar] [4] [Clustering / scalability](201311clustering)
+ 
+# Open data / linked data / CSW / Catalog interfaces
+ * CSW support DCAT
+ * CSW-T support more use cases (eg. update operation to insert an XML fragment and not only update existing element text or attribute value)
+ * GeoPackage support
+
+  ## 3.0 stable (latest Bolsena 6/2014)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [CSW compliant](201311csw-inspire)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [Open Data, Linked Data](201311opendata): DCAT
+
+  ## 3.2 stable (Target date 11/2014)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [1] ISO 19139-2014
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [2] [Open Data, Linked Data](201311opendata): Further developments, whitepapers
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [??] CSW-3
+
+# Ongoing
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [6] [Documentation](201311documentation)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] Marketing
