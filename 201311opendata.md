@@ -17,8 +17,8 @@ Also there are currently limited ways to link to the actual data. One could imag
 ## DCAT support in GeoNetwork
 
 GeoNetwork provides some features related to the linked data domain:
-* search service returning response using RDF
-* metadata export to RDF - ISO19139, dublin core mapping to DCAT/RDF are implemented.
+* search service returning response using RDF (eg. http://sdi.eea.europa.eu/catalogue/srv/eng/rdf.search?any=DEM)
+* metadata export to RDF - ISO19139, dublin core mapping to DCAT/RDF are implemented (eg. http://sdi.eea.europa.eu/catalogue/srv/eng/rdf.metadata.get?uuid=7b0b89e3-055e-4d74-a98b-02a788b3a481).
 
 See http://trac.osgeo.org/geonetwork/wiki/proposals/DCATandRDFServices 
 
