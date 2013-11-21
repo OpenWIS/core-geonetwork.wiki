@@ -2,6 +2,7 @@
 
 ## New topics from the meeting
  * CSW support DCAT
+ * CSW-T support more use cases (eg. update operation to insert an XML fragment and not only element text or attribute value)
  * Tracing all changes, metadata, changes of privileges
  * Integrate validation from INSPIRE into the editing forms
  * Managing user comments
