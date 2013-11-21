@@ -5,6 +5,7 @@
  * CSW-T support more use cases (eg. update operation to insert an XML fragment and not only update existing element text or attribute value)
  * Tracing all changes, metadata, changes of privileges
  * Integrate validation from INSPIRE into the editing forms
+ * Use GeoNetwork as a validation service for metadata
  * Managing user comments
  * Storing queries, favorites
  * Managing the releases (temporal states) of the geodata
