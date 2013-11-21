@@ -6,3 +6,4 @@ Other aspects related to CSW are challenges with the CSW harvester. A harvester 
 
 Right now we are not using an optimized pool of calls to the CSW server to harvest. This means, geoNetwork can speed up using a more intelligent combination of requests to the main CSW server to harvest. We should also add some customizations to the harvesting management, like the number of records to retrieve on each call, to make sure we make the best use of the remote CSW server, without stressing it too much. There is no universal optimized configuration on this.
 
+We mostly target meeting the OGC testbed tests. However there are other aspects of the standard, for which no testbed is available, and seems missing in geonetwork. This moslty deals with certain aspects of CSW-T. Would be good to look into that.
