@@ -10,15 +10,30 @@ In the open data movement some new catalogues are set up (for example in git). S
 
 Another development is the increased interest for linked data (also within inspire). 
 
-GeoNetwork provides some RDF features
+
+Also there are currently limited ways to link to the actual data. One could imagine a component that uses a combination of iso19139 and feature-catalog metadata or WFS XSD to create RDF from WFS data.
+
+
+## DCAT support in GeoNetwork
+
+GeoNetwork provides some features related to the linked data domain:
 * search service returning response using RDF
 * metadata export to RDF - ISO19139, dublin core mapping to DCAT/RDF are implemented.
 
 See http://trac.osgeo.org/geonetwork/wiki/proposals/DCATandRDFServices 
 
-Geonetwork currently does not provide SPARQL query support
-Also there are currently limited ways to link to the actual data. One could imagine a component that uses a combination of iso19139 and feature-catalog metadata or WFS XSD to create RDF from WFS data.
+Geonetwork currently does not provide SPARQL query support but could be harvested by tools like Virtuoso.
 
+
+## DCAT support improvements
+
+* Support DCAT as a schema plugin
+* Support DCAT editing / import
+* Add DCAT to CSW ?
+* Add associated resources management to DC and DCAT plugins (like ISO19139 parents, services, sources, feature catalogs, online resources, ... http://geonetwork-opensource.org/manuals/trunk/fra/users/editor/metadata_link/linking.html#associer-des-ressources-a-une-fiches)
+
+
+## GeoNetwork nodes publishing opendata
 
 GeoNetwork nodes describing opendata resources:
 * GrandLyon using dublin core and a opendata category http://catalogue.data.grandlyon.com/geosource/apps/rechercher/?
