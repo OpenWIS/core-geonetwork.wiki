@@ -6,7 +6,7 @@
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [Editor UI 1.0](https://github.com/geonetwork/core-geonetwork/wiki/Refactoring-editor)
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) Batch Editing
 
-# User Interface
+# 1 - User Interface
  * Managing user comments
  * Storing queries, favorites
  
@@ -17,7 +17,7 @@
   ## 3.2 stable (Target date 11/2014)
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2] [6] {no js} [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
  
-# Editing, Validation, Analytics and Workflow
+# 2 - Editing, Validation, Analytics and Workflow
  * Tracing all changes, metadata, changes of privileges
  * Integrate validation from INSPIRE into the editing forms
  * Use GeoNetwork as a validation service for metadata
@@ -37,7 +37,7 @@
   ## Ongoing
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] Metadata 101
  
-# Scalability & Indexing
+# 3 - Scalability & Indexing
  * Social search engine
 
   ## 3.0 stable (latest Bolsena 6/2014)
@@ -49,7 +49,7 @@
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [2]+[4] SOLR & Multilingual Support
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2+solar] [4] [Clustering / scalability](201311clustering)
  
-# Open data / linked data / CSW / Catalog interfaces
+# 4 - Open data / linked data / CSW / Catalog interfaces
  * CSW support DCAT
  * CSW-T support more use cases (eg. update operation to insert an XML fragment and not only update existing element text or attribute value)
  * GeoPackage support
