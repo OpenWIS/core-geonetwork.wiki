@@ -2,4 +2,5 @@
 * [2013-11-05](http://irclogs.geoapt.com/geonetwork/%23geonetwork.2013-11-05.log)
 * [2013-10-29](http://irclogs.geoapt.com/geonetwork/%23geonetwork.2013-10-29.log)
 * [2013-10-22](http://irclogs.geoapt.com/geonetwork/%23geonetwork.2013-10-22.log)
+* [2013-10-15](http://irclogs.geoapt.com/geonetwork/%23geonetwork.2013-10-15.log)
 * [2013-09-24](http://irclogs.geoapt.com/geonetwork/%23geonetwork.2013-09-24.log)
