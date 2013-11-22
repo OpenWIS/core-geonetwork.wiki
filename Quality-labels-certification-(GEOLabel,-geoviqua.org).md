@@ -8,6 +8,7 @@
 * Label storage:
  * In metadata (maybe keyword)
  * Or in metadata table
+* Provide defaults
 * Labels
  * GEOLabel
  * geoviqua.org
