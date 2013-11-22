@@ -10,3 +10,11 @@ When searching for a term, show also similar searches based on similar terms (co
 
 * Propose wider or narrower terms based on thesaurus values. Ensure the proposed keywords have results in the database
 * Search for the same terms in other languages
+
+## Editor
+
+Use similar functionality in the metadata editor, suggesting terms to metadata editors
+
+#Interest
+
+Ine, Vincent, Paul H
