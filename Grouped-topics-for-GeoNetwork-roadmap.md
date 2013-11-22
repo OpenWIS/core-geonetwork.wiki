@@ -54,8 +54,8 @@
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [?] [Social search engine](201311socialsearch)
  
 # 4 - Open data / linked data / CSW / Catalog interfaces
- * CSW support DCAT
- * CSW-T support more use cases (eg. update operation to insert an XML fragment and not only update existing element text or attribute value)
+ * [CSW](201311csw-inspire) support DCAT
+ * [CSW](201311csw-inspire)-T support more use cases (eg. update operation to insert an XML fragment and not only update existing element text or attribute value)
  * GeoPackage support
 
   ## 3.0 stable (latest Bolsena 6/2014)
