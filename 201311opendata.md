@@ -38,10 +38,11 @@ Geonetwork currently does not provide SPARQL query support but could be harveste
 * Support DCAT editing / import
 * Add DCAT to CSW ?
 * Add associated resources management to DC and DCAT plugins (like ISO19139 parents, services, sources, feature catalogs, online resources, ... http://geonetwork-opensource.org/manuals/trunk/fra/users/editor/metadata_link/linking.html#associer-des-ressources-a-une-fiches)
-* Make all rdf:resource link to the different type of objects in RDF format (to follows link)
-```
-rdf:resource="http://sdi.eea.europa.eu/catalogue/thesaurus/external.place.regions"
-```
+* Make all rdf:resource link to the different type of objects in RDF format (to follows link) eg.
+ * http://sdi.eea.europa.eu/catalogue/thesaurus/external.place.regions
+ * http://sdi.eea.europa.eu/catalogue/metadata/7b0b89e3-055e-4d74-a98b-02a788b3a481
+ * For keywords use ids if available (eg. in GEMET http://www.eionet.europa.eu/gemet/concept/4678)
+
 
 
 ## GeoNetwork nodes publishing opendata
