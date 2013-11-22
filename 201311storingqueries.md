@@ -1,0 +1,8 @@
+# Storing queries and favorites
+
+This would use the My admin page (!?).
+* Search history and option to clear that history
+* Stored queries
+* Store favorite records
+
+Provide a widget based on a stored query or a favorite record
