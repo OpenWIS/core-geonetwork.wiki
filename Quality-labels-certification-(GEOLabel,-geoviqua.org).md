@@ -14,3 +14,6 @@
  * GEOLabel.info
  * geoviqua.org
  * http://www.geolabel.net/geolabel.html
+* Interested Parties
+ * Ine
+ * Vincent
