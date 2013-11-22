@@ -14,6 +14,7 @@
  * GEOLabel.info
  * geoviqua.org
  * http://www.geolabel.net/geolabel.html
+ * [Linked Open Data stars](http://www.w3.org/DesignIssues/LinkedData.html)
 * Interested Parties
  * Ine
  * Vincent
