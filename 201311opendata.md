@@ -45,3 +45,10 @@ Geonetwork currently does not provide SPARQL query support but could be harveste
 GeoNetwork nodes describing opendata resources:
 * GrandLyon using dublin core and a opendata category http://catalogue.data.grandlyon.com/geosource/apps/rechercher/?
 * Région Aquitaine using ISO19139 and a opendata category http://ids.pigma.org/geonetwork/
+
+
+## Actions to take
+
+ * DCAT: we need to create a schema for geoNetwork (there are some based on RDF) for import (and edit)
+ * DCAT view with DCAT export button
+ * CSW with DCAT format
