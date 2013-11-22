@@ -13,7 +13,7 @@ The work on the new UI ([[Refactoring-Admin-console]] and [[Refactoring-editor]]
 * What is the default language for the catalog ? ie. I want French the default
 * Which languages to be enabled for the catalog ? ie and only provide switch to English
 
-Default language is now based on browser language if available.
+Default language should be based on browser language if available.
 
 The preferred hosted solution is https://www.transifex.com/ that is also used by GeoServer, uDig (others?)
 
