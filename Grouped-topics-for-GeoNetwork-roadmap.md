@@ -18,9 +18,9 @@
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2] [6] {no js} [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
  
 # 2 - Editing, Validation, Analytics and Workflow
- * Tracing all changes, metadata, changes of privileges
- * Integrate validation from INSPIRE into the editing forms
- * Use GeoNetwork as a validation service for metadata
+ * ![partially funded][Tracking all changes, metadata, changes of privileges](Tracking-all-changes,-metadata,-changes-of-privileges)
+ * ![not funded][Integrate validation from INSPIRE into the editing forms](Integrate-INSPIRE-Validation-into-Edit-Form)
+ * ![not funded][Use GeoNetwork as a validation service for metadata](Validation-as-a-Service)
  * Managing the releases (temporal states) of the geodata
  * Quality labels - certification (GEOLabel, geoviqua.org)
  
