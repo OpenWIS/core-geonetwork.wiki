@@ -11,5 +11,6 @@
  * Or in metadata table
 * Provide defaults
 * Labels
- * GEOLabel
+ * GEOLabel.info
  * geoviqua.org
+ * http://www.geolabel.net/geolabel.html
