@@ -18,11 +18,11 @@
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2] [6] {no js} [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
  
 # 2 - Editing, Validation, Analytics and Workflow
- * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Tracking all changes, metadata, changes of privileges](Tracking-all-changes,-metadata,-changes-of-privileges)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Integrate validation from INSPIRE into the editing forms](Integrate-INSPIRE-Validation-into-Edit-Form)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Use GeoNetwork as a validation service for metadata](Validation-as-a-Service)
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Tracking all changes, metadata, changes of privileges](Tracking-all-changes,-metadata,-changes-of-privileges) - 3IP
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Integrate validation from INSPIRE into the editing forms](Integrate-INSPIRE-Validation-into-Edit-Form) - 3 IP
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Use GeoNetwork as a validation service for metadata](Validation-as-a-Service) - 5 IP
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Managing the releases (temporal states) of the geodata](Managing-the-releases-(temporal-states)-of-metadata)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[Remote Relationships](Remote-Relationships)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[Remote Relationships](Remote-Relationships) - 5 IP
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Harvester Process configuration](Harvester-Process-configuration)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[CSW Export Transform](CSW-Export-Transform)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[Quality labels - certification (GEOLabel, geoviqua.org)](Quality-labels-certification-like-GEOLabel,-geoviqua.org)
