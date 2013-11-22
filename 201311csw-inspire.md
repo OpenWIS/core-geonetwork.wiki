@@ -12,7 +12,8 @@ http://trac.osgeo.org/geonetwork/wiki/CSW2020TestSuiteResults
 
 ## Actions to take
 
- * 
+ * Improvements on funders petitions
+ * Improve CSW-t
 
 ## Interest
 
