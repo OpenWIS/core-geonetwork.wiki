@@ -13,6 +13,11 @@ Another development is the increased interest for linked data (also within inspi
 
 Also there are currently limited ways to link to the actual data. One could imagine a component that uses a combination of iso19139 and feature-catalog metadata or WFS XSD to create RDF from WFS data.
 
+References:
+
+* http://www.w3.org/TR/vocab-dcat/
+* http://www.w3.org/ns/dcat.ttl
+
 
 ## DCAT support in GeoNetwork
 
