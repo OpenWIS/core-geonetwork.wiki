@@ -1,4 +1,3 @@
-
 ## User interface translations facilities
 
 Right now, geoNetwork language files are manually handled, which means that new string translations sometimes get lost on less used languages. 
@@ -16,6 +15,7 @@ The work on the new UI ([[Refactoring-Admin-console]] and [[Refactoring-editor]]
 
 Default language is now based on browser language if available.
 
+A hosted solution: https://www.transifex.com/
 
 
 ## Multilingual metadata
