@@ -6,6 +6,6 @@
 * Degrade to a very basic page when JavaScript is disabled
 * Consider keyboard navigation
 
-#Tools
+##Tools
 
 [WAVE toolbar for Firefox](https://addons.mozilla.org/en-us/firefox/addon/wave-toolbar/)
