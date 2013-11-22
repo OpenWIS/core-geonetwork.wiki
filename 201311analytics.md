@@ -9,6 +9,8 @@ Following plug-ins/tasks are suggested:
 
 Much of the serverside code is already written (Bolsena) but testing needs to be completed and a UI is required.  A couple of example plugins are also need to be developed in order to validate the API.
 
+Allow manual running of a process on a selection and from viewer.
+
 Merge schedules into this framework (1 framework for both)
 
 Proposed Processes:
