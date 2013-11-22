@@ -14,8 +14,8 @@
  
 ## 3.2 stable (Target date 11/2014)
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2] [6] {no js} [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
- * Managing user comments
- * Storing queries, favorites
+ * [Managing user comments](201311usercomments)
+ * [Storing queries, favorites](201311storingqueries)
  
 # 2 - Editing, Validation, Analytics and Workflow
  
