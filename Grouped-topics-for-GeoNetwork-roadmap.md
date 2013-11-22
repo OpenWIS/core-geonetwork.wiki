@@ -9,7 +9,7 @@
 # 1 - User Interface
 
 ## 3.0 stable (latest Bolsena 6/2014)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] Search UI (Angular JS)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] [Search UI](201311searchui) (Angular JS)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [Translation of the user interface](201311multilingual)
  
 ## 3.2 stable (Target date 11/2014)
