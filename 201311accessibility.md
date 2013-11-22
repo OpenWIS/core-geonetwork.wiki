@@ -1,4 +1,4 @@
-The work on the new UI (Refactoring XSLT And User Interface) can be speeded up with one of the following tasks:
+The work on the new UI (Refactoring XSLT And User Interface) can be sped up with one of the following tasks:
 
 * UI testing (http://www.youtube.com/watch?v=eh9Plb817YE)
 * Category / Add icon upload (#237)
