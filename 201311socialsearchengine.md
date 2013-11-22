@@ -1,3 +1,5 @@
+# Social search engine
+
 Create a service that processes the collected search statistics. Propose words others also searched for.
 
 This service is similar to what others (like Google, Amazon) do when a user makes a search. "Other users also searched for:..."
