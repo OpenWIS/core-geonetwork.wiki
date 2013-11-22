@@ -8,3 +8,15 @@ Following plug-ins/tasks are suggested:
 - If metadata is marked as Inspire, an attached WMS/WFS capabilities document could be checked on certain Inspire extensions (required keywords, service metadata link)
 
 Much of the serverside code is already written (Bolsena) but testing needs to be completed and a UI is required.  A couple of example plugins are also need to be developed in order to validate the API.
+
+Merge schedules into this framework (1 framework for both)
+
+Proposed Processes:
+ * Report on all labels changed
+ * Report all non-validated metadata
+ * Check for broken links
+ * Check that contacts are available by sending email and waiting 24 hours
+ * Quality Check report
+ * Validation reports
+ * Check relationship links
+ * Check that wms links have the correct layer in it.
