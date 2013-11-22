@@ -38,7 +38,6 @@
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] Metadata 101
  
 # 3 - Scalability & Indexing
- * Social search engine
 
   ## 3.0 stable (latest Bolsena 6/2014)
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [1] Spring MVC
@@ -48,6 +47,7 @@
   ## 3.2 stable (Target date 11/2014)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [2]+[4] SOLR & Multilingual Support
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2+solar] [4] [Clustering / scalability](201311clustering)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [?] [Social search engine](201311socialsearch)
  
 # 4 - Open data / linked data / CSW / Catalog interfaces
  * CSW support DCAT
