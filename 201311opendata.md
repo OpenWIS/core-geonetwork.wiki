@@ -50,7 +50,7 @@ Geonetwork currently does not provide SPARQL query support but could be harveste
 GeoNetwork nodes describing opendata resources:
 * GrandLyon using dublin core and a opendata category http://catalogue.data.grandlyon.com/geosource/apps/rechercher/?
 * Région Aquitaine using ISO19139 and a opendata category http://ids.pigma.org/geonetwork/
-* EEA catalog is harvested by a Virtuoso node
+* EEA catalog is harvested by the semantic data service (a Virtuoso node)
  * List of all entries in SDS: http://semantic.eea.europa.eu/sources.action?searchString=sdi.eea.europa.eu&pageN=2&view=Filter&type=
  * Catalogue entry:
   * http://semantic.eea.europa.eu/source.action?view=&harvestSource.url=http%3A%2F%2Fsdi.eea.europa.eu%2Fcatalogue%2Fsrv%2Feng%2Fportal.sitemap%3Fformat%3Drdf
