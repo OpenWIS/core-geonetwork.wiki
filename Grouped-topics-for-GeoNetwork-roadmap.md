@@ -45,7 +45,7 @@
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [Indexing by search engine](201311indexingbysearchengine)
 
   ## 3.2 stable (Target date 11/2014)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [2]+[4] [SOLR](201311solr) & [Multilingual Support](201311multilingualsupport)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [2]+[4] [SOLR & Multilingual support](201311solr)
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2+solar] [4] [Clustering / scalability](201311clustering)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [?] [Social search engine](201311socialsearch)
  
