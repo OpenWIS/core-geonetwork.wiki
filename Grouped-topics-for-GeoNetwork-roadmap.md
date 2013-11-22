@@ -19,11 +19,11 @@
  
 # 2 - Editing, Validation, Analytics and Workflow
  
-  ## 3.0 stable (latest Bolsena 6/2014)
+## 3.0 stable (latest Bolsena 6/2014)
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [0.25] [Workflow (editing)](201311workflow): Workspace to keep drafts
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [??] [Thesaurus Multilingual Hierarchy (Study) (ISO 19135)](Thesaurus-Multilingual-Hierarchy-Study-ISO-19135)
 
-  ## 3.2 stable (Target date 11/2014)
+## 3.2 stable (Target date 11/2014)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [1] [Analytics](201311analytics)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] [Workflow (editing)](201311workflow): Basic full workflow
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.25] [Metadata scanner integration: automatic metadata file generation](http://www.youtube.com/watch?v=N3NhA5DNnCc)
@@ -37,7 +37,7 @@
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[Quality labels - certification (GEOLabel, geoviqua.org)](Quality-labels-certification-like-GEOLabel,-geoviqua.org)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Managing the releases (temporal states) of the geodata](Managing-the-releases-(temporal-states)-of-metadata)
 
-  ## Ongoing
+## Ongoing
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] Metadata 101
  
 # 3 - Scalability & Indexing
@@ -48,7 +48,7 @@
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.25] [Admin: Remote Notifications](201311remotenotifications)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [Indexing by search engine](201311indexingbysearchengine)
 
-  ## 3.2 stable (Target date 11/2014)
+## 3.2 stable (Target date 11/2014)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [2]+[4] [SOLR & Multilingual support](201311solr)
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2+solar] [4] [Clustering / scalability](201311clustering)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [?] [Social search engine](201311socialsearch)
@@ -59,11 +59,11 @@
  * GeoPackage support
  * Tool for transform data and/or metadata to one format to another (for example: gml to shp, xml to json, ...)
 
-  ## 3.0 stable (latest Bolsena 6/2014)
+## 3.0 stable (latest Bolsena 6/2014)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [CSW compliant](201311csw-inspire)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [Open Data, Linked Data](201311opendata): DCAT
 
-  ## 3.2 stable (Target date 11/2014)
+## 3.2 stable (Target date 11/2014)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [1] ISO 19139-2015
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [2] [Open Data, Linked Data](201311opendata): Further developments, whitepapers
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [??] CSW-3: wait until it's finished
