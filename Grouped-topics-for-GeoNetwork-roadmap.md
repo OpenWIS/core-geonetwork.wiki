@@ -25,7 +25,7 @@
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[Remote Relationships](Remote-Relationships)
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Harvester Process configuration](Harvester-Process-configuration)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[CSW Export Transform](CSW-Export-Transform)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[Quality labels - certification (GEOLabel, geoviqua.org)](Quality-labels-certification-(GEOLabel,-geoviqua.org))
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[Quality labels - certification (GEOLabel, geoviqua.org)](Quality-labels-certification-like-GEOLabel,-geoviqua.org)
  
   ## 3.0 stable (latest Bolsena 6/2014)
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [0.25] [Workflow (editing)](201311workflow): Workspace to keep drafts
