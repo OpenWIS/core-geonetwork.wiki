@@ -14,13 +14,14 @@
  * GEOLabel.info
  * geoviqua.org
  * http://www.geolabel.net/geolabel.html
- * [Linked Open Data stars](http://www.w3.org/DesignIssues/LinkedData.html)
+ * [Linked Open Data stars](http://www.w3.org/DesignIssues/LinkedData.html) and [5stardata.info](http://5stardata.info/#by-example)
 * Interested Parties
  * Ine
  * Vincent
 
 ![Concept of GeoLabel](https://raw.github.com/geonetwork/wiki_images/master/development/geolabel_screenshot.png)
 
-![GeoLabel example](https://raw.github.com/geonetwork/wiki_images/master/development/geolabel.png)
+<a href="http://www.geolabel.net/geolabel.html" alt="GeoLabel example"><img src="https://raw.github.com/geonetwork/wiki_images/master/development/geolabel.png" height="250px" />
+</a>
 
-![5 Stars Linked Open Data](https://raw.github.com/geonetwork/wiki_images/master/development/5starsopendata.png)
+<a href="http://5stardata.info/#by-example" alt="The 5 stars for Linked Open Data"><img src="https://raw.github.com/geonetwork/wiki_images/master/development/5starsopendata.png" width="500px"/></a>
