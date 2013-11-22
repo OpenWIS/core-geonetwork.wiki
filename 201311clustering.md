@@ -4,6 +4,8 @@
 
 When SOLR is used for indexing, scaling across multiple instances of GeoNetwork requires SOLR and DBMS synchronization. The data directory can be shared across the different nodes.
 
+![https://raw.github.com/geonetwork/wiki_images/master/development/cluster.svg](https://raw.github.com/geonetwork/wiki_images/master/development/cluster.svg)
+
 Java Message Service (JMS) is possibly still required to synchronize information loaded in memory. It should be investigated if other strategies exist to keep memory in synch across nodes when information is updated in one of the nodes. For example when a thesaurus is edited.
 
 In the JMS section below we describe what information is most likely affected.
