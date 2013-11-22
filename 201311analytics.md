@@ -22,6 +22,8 @@ Proposed Processes:
  * Validation reports
  * Check relationship links
  * Check that wms links have the correct layer in it.
+ * Check submission date vs review data
+ * Check all metadata that have not been updated in the last X days/months/years
 
 Interested Parties:
  * Ine
