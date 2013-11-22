@@ -19,3 +19,5 @@
  * Vincent
 
 ![Concept of GeoLabel](https://raw.github.com/geonetwork/wiki_images/master/development/geolabel_screenshot.png)
+
+![GeoLabel example](https://raw.github.com/geonetwork/wiki_images/master/development/geolabel.png)
