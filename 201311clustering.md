@@ -22,3 +22,5 @@ In existing implementations Java Message Service (JMS) is used to synchronize th
 
 Detailed proposal implemented using JMS and Lucene indexes: http://trac.osgeo.org/geonetwork/wiki/LoadBalanceable
 
+Interest
+Bernhard, Ine, Paul, Maria, Lars
