@@ -57,6 +57,7 @@
  * [CSW](201311csw-inspire) support DCAT
  * [CSW](201311csw-inspire)-T support more use cases (eg. update operation to insert an XML fragment and not only update existing element text or attribute value) see https://github.com/geonetwork/core-geonetwork/issues/315
  * GeoPackage support
+ * Tool for transform data and/or metadata to one format to another (for example: gml to shp, xml to json, ...)
 
   ## 3.0 stable (latest Bolsena 6/2014)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [CSW compliant](201311csw-inspire)
