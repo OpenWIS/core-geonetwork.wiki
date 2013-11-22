@@ -3,6 +3,6 @@
 This would use the My admin page (!?).
 * Search history and option to clear that history
 * Stored queries
-* Store favorite records
+* Store favorite metadata records
 
 Provide a widget based on a stored query or a favorite record
