@@ -7,15 +7,15 @@
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) Batch Editing
 
 # 1 - User Interface
- * Managing user comments
- * Storing queries, favorites
- 
-  ## 3.0 stable (latest Bolsena 6/2014)
+
+## 3.0 stable (latest Bolsena 6/2014)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] Search UI (Angular JS)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [Translation of the user interface](201311multilingual)
  
-  ## 3.2 stable (Target date 11/2014)
+## 3.2 stable (Target date 11/2014)
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [2] [6] {no js} [Graphical User Interface developments & WCAG accessibility Guidelines](201311accesibility)
+ * Managing user comments
+ * Storing queries, favorites
  
 # 2 - Editing, Validation, Analytics and Workflow
  
