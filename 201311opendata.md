@@ -32,7 +32,7 @@ See http://trac.osgeo.org/geonetwork/wiki/proposals/DCATandRDFServices
 Geonetwork currently does not provide SPARQL query support but could be harvested by tools like Virtuoso.
 
 
-## DCAT support improvements
+## DCAT improvements
 
 * Support DCAT as a schema plugin
 * Support DCAT editing / import
@@ -50,7 +50,14 @@ Geonetwork currently does not provide SPARQL query support but could be harveste
 GeoNetwork nodes describing opendata resources:
 * GrandLyon using dublin core and a opendata category http://catalogue.data.grandlyon.com/geosource/apps/rechercher/?
 * Région Aquitaine using ISO19139 and a opendata category http://ids.pigma.org/geonetwork/
-
+* EEA catalog is harvested by a Virtuoso node
+ * List of all entries in SDS: http://semantic.eea.europa.eu/sources.action?searchString=sdi.eea.europa.eu&pageN=2&view=Filter&type=
+ * Catalogue entry:
+  * http://semantic.eea.europa.eu/source.action?view=&harvestSource.url=http%3A%2F%2Fsdi.eea.europa.eu%2Fcatalogue%2Fsrv%2Feng%2Fportal.sitemap%3Fformat%3Drdf
+  * Look at any record with harvesting date of 21-22/11
+e.g.
+http://semantic.eea.europa.eu/source.action?view=&harvestSource.url=http%3A%2F%2Fsdi.eea.europa.eu%3A80%2Fcatalogue%2Fsrv%2Feng%2Frdf.metadata.get%3Fuuid%3D074b8e76-5e49-467c-aa30-ed013afd41a9
+http://semantic.eea.europa.eu/source.action?view=&harvestSource.url=http%3A%2F%2Fsdi.eea.europa.eu%3A80%2Fcatalogue%2Fsrv%2Feng%2Frdf.metadata.get%3Fuuid%3D08e7b052-3c4c-4545-943f-63db46be0a66
 
 ## Actions to take
 
