@@ -39,7 +39,7 @@
  
 # 3 - Scalability & Indexing
 
-  ## 3.0 stable (latest Bolsena 6/2014)
+## 3.0 stable (latest Bolsena 6/2014)
 
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [1] [Spring MVC](201311springmvc)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.25] [Admin: Remote Notifications](201311remotenotifications)
