@@ -18,7 +18,3 @@ Default language is now based on browser language if available.
 The preferred hosted solution is https://www.transifex.com/ that is also used by GeoServer, uDig (others?)
 
 Output from Transifex can be XML, json and many others.
-
-## Multilingual metadata
-
-* How to deal with multilingual metadata if moving to SOLR indexing ?
