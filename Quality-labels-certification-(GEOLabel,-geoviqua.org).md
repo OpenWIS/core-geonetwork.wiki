@@ -5,8 +5,9 @@
  * Could be a schedule if on edit the quality is cleared
 * Allow editor/reviewer to manually label
 * Have labels in database table (for configuration)
+* Support multiple labels per metadata record.
 * Label storage:
- * In metadata (maybe keyword)
+ * In metadata (maybe keyword) (not too popular)
  * Or in metadata table
 * Provide defaults
 * Labels
