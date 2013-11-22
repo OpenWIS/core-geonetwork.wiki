@@ -4,3 +4,7 @@ The public facing website will be developed using the same frameworks as the Adm
 
 The frameworks are [Angular.js](http://angularjs.org) [Bootstrap](http://getbootstrap.com), [D3](http://d3js.org) and [OpenLayers 3](http://ol3js.org).
 
+* The basic design will mimic the current HTML5 default design.
+* The metadata viewer requires development (can a configuration file be used to provide this view?)
+* Make use of OpenLayers 3 for the map viewer. Possibly integrate the SwissTopo new geomap viewer as map view connected to the catalog(?).
+* Modular development to ensure people can re-use the building blocks to build custom sites
