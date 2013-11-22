@@ -28,13 +28,13 @@
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [3] [Workflow (editing)](201311workflow): Basic full workflow
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.25] [Metadata scanner integration: automatic metadata file generation](http://www.youtube.com/watch?v=N3NhA5DNnCc)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [??] QGIS Bridge (like GeoCat Bridge)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Integrate validation from INSPIRE into the editing forms](Integrate-INSPIRE-Validation-into-Edit-Form)
- * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Tracking all changes, metadata, changes of privileges](Tracking-all-changes,-metadata,-changes-of-privileges)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Use GeoNetwork as a validation service for metadata](Validation-as-a-Service)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[Remote Relationships](Remote-Relationships)
- * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [Harvester Process configuration](Harvester-Process-configuration)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[CSW Export Transform](CSW-Export-Transform)
- * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[Quality labels - certification (GEOLabel, geoviqua.org)](Quality-labels-certification-like-GEOLabel,-geoviqua.org)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [Integrate validation from INSPIRE into the editing forms](Integrate-INSPIRE-Validation-into-Edit-Form)
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [1] [Tracking all changes, metadata, changes of privileges](Tracking-all-changes,-metadata,-changes-of-privileges)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.25] [Use GeoNetwork as a validation service for metadata](Validation-as-a-Service)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[0.5][Remote Relationships](Remote-Relationships)
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [1] [Harvester Process configuration](Harvester-Process-configuration)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[0.5][CSW Export Transform](CSW-Export-Transform)
+ * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png)[0.75][Quality labels - certification (GEOLabel, geoviqua.org)](Quality-labels-certification-like-GEOLabel,-geoviqua.org)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [Managing the releases (temporal states) of the geodata](Managing-the-releases-(temporal-states)-of-metadata)
 
 ### Ongoing
