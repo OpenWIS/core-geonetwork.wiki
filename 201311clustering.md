@@ -17,3 +17,6 @@ In existing implementations Java Message Service (JMS) is used to synchronize th
 * Harvesters
 * Metadata versioning
 
+
+Detailed proposal implemented using JMS and Lucene indexes: http://trac.osgeo.org/geonetwork/wiki/LoadBalanceable
+
