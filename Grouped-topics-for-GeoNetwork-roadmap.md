@@ -29,7 +29,7 @@
  
   ## 3.0 stable (latest Bolsena 6/2014)
  * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [0.25] [Workflow (editing)](201311workflow): Workspace to keep drafts
- * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [??] Thesaurus Multilingual Hierarchy (Study) (ISO 19135)
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [??] [Thesaurus Multilingual Hierarchy (Study) (ISO 19135)](Thesaurus-Multilingual-Hierarchy-(Study)-(ISO-19135))
 
   ## 3.2 stable (Target date 11/2014)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [1] [Analytics](201311analytics)
