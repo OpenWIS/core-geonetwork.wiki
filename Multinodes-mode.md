@@ -80,7 +80,28 @@ Then define its configuration in config-node/<node_id>.xml:
 </beans>
 ```
 
+
+## Custom data directory configuration
+
+
 The data directory contains one folder per node.
+
+```
+<init-param>
+  <param-name>geonetwork.dir</param-name>
+  <param-value>/application/nodes-data/data</param-value>
+</init-param>
+<init-param>
+  <param-name>geonetwork.schema.dir</param-name>
+  <param-value>/application/webapp/geonetwork/WEB-INF/data/config/schema_plugins</param-value>
+</init-param>
+<init-param>
+  <param-name>geonetwork.codeList.dir</param-name>
+  <param-value>/application/webapp/geonetwork/WEB-INF/data/config/codelist</param-value>
+</init-param>
+        
+```
+
 
 
 # Proposal Type:
