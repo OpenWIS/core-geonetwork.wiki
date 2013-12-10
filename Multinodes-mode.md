@@ -29,11 +29,40 @@ Each catalogs have its own:
 All catalogs share the same schemas and thesaurus (to save memory). This could be configured.
 
 
+User can only login in one node at a time in the same browser (only one session allowed). When identified, if user tries to switch to another node, the catalog propose:
+* to log out and continue to the requested node
+* to return to previous node
+
+
+![Multinode change node alert](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWRjZmTzRxZndVSDg)
+
+
+
 # Technical Details:
 
 ## Configuration
 
-Registering a new node is a 2 steps process. First declare the new node in web.xml:
+
+### Enable multinode mode
+
+In WEB-INF/config-security-config-security-core, add the multiNodeAuthenticationFilter filter to the filter chain:
+
+```
+<bean id="filterChainFilters" class="java.util.ArrayList">
+  <constructor-arg>
+	<list>
+		<ref bean="securityContextPersistenceFilter" />
+		<ref bean="logoutFilter" />
+		<!-- A filter that check if an external service already authenticated user
+			 (default implementation does nothing but can be overridden) -->
+			<ref bean="multiNodeAuthenticationFilter" />
+```
+
+### Register new node manually
+
+Each node will have its own URL eg. http://localhost:8080/geonetwork/geosource-8/eng/find.
+
+Registering a new node is a 2 steps process. First declare the new node in web.xml in order to declare the URL mapping:
 
 ```
 <servlet-mapping>
@@ -42,7 +71,10 @@ Registering a new node is a 2 steps process. First declare the new node in web.x
 </servlet-mapping>
 ```
 
-Then define its configuration in config-node/<node_id>.xml:
+Then define its configuration in config-node/<node_id>.xml. The configuration defines:
+* the node identifier (and if the node is the default one)
+* the db connection to use
+
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -79,6 +111,15 @@ Then define its configuration in config-node/<node_id>.xml:
 
 </beans>
 ```
+
+### Utility scripts
+
+In WEB-INF/node-utils, some utility scripts help adding new node. For example, to add a node with id geosource-1044 connecting to postgres database db_1044 with a pool size of 2 connections, use:
+
+```
+./node-mgr.sh www-data www-data geosource-1044 jdbc:postgresql://localhost:5432/db_1044 postgres 2
+```
+
 
 
 ## Custom data directory configuration
