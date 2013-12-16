@@ -123,9 +123,9 @@ Editor services:
 ### Editor navigation
 
 
-* Editor **tab switcher** menu: All views are accessible using the toggle button on the right. Tab order is defined in the editor configuration. When switching from one tab to another, the record is saved. Below is the tabs for the advanced view:
+* Editor **tab switcher** menu: All views are accessible using the toggle button on the left. Tab order is defined in the editor configuration. When switching from one tab to another, the record is saved. When a view contains lots of tabs, some tabs are less used than other. Those tabs could be grouped in a "more" button like in the advanced view. Below is the tabs for the advanced view:
 
-![Tab menu](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWbUNMRXk3M21KMm8)
+![advanced view menu](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWTHNwd3N3MWpSdkk)
 
 * On the left side, the **scoll spy** display the main section of the document and allows to quickly navigate from one to another. Current sections in the view are highlighted: 
  
