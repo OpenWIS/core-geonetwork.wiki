@@ -64,6 +64,8 @@ Metadata editor is based on:
 
 The following librairies are added:
 * OpenLayers3
+* typeahead.js https://github.com/twitter/typeahead.js
+* tagsinput http://timschlechter.github.io/bootstrap-tagsinput/examples/bootstrap3/
 
 The following browsers are tested:
 * IE9+, 
