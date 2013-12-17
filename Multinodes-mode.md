@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Francois Prunayre / Jesse Eichar</td>
   </tr>
   <tr>
-      <td>Status</td><td>In progress</td>
+      <td>Status</td><td>Done</td>
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
@@ -40,23 +40,12 @@ User can only login in one node at a time in the same browser (only one session 
 
 # Technical Details:
 
+## Multinode mode
+
+By default, only one node is available. The node named is "srv". In WEB-INF/config-security-config-security-core, the multiNodeAuthenticationFilter filter take care of user authentication.
+
+
 ## Configuration
-
-
-### Enable multinode mode
-
-In WEB-INF/config-security-config-security-core, add the multiNodeAuthenticationFilter filter to the filter chain:
-
-```
-<bean id="filterChainFilters" class="java.util.ArrayList">
-  <constructor-arg>
-	<list>
-		<ref bean="securityContextPersistenceFilter" />
-		<ref bean="logoutFilter" />
-		<!-- A filter that check if an external service already authenticated user
-			 (default implementation does nothing but can be overridden) -->
-			<ref bean="multiNodeAuthenticationFilter" />
-```
 
 ### Register new node manually
 
