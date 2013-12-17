@@ -152,7 +152,12 @@ Keywords could be added as free text or from a thesaurus. When adding from a the
 
 ![Thesaurus selection](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWd2lzSFNMNUQ1VkU)
 
-Once selected, search for keywords and add them to the list on the right
+Once selected, search for keywords could be made using:
+* simple tags (default)
+
+![Keyword selection as simple tags](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWalhWYnNRMHlJSG8)
+
+* or multiselection list
 
 ![Keyword selection](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWS09mX2hxU0dCMWc)
 
