@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Francois Prunayre / Jesse Eichar</td>
   </tr>
   <tr>
-      <td>Status</td><td>Done</td>
+      <td>Status</td><td>CFV</td>
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
@@ -139,9 +139,8 @@ The data directory contains one folder per node.
 * Module: Webapp
 
 # Voting History
- * Vote Proposed: TBA
-  *
-  *
+* Vote Proposed: 17 December 2013
+ *
 
 # Participants
  * Jesse Eichar
