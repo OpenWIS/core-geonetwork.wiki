@@ -25,6 +25,7 @@ The multinodes mode add the capability to setup more than one catalog using the 
 Each catalogs have its own:
 * data directory (index, files)
 * databases
+* overrides
 
 This simplify catalog updates for users maintaining a set of catalogs. It also save resources by sharing some resources. Eg. all catalogs share the same schemas and thesaurus (to save memory). This could be configured.
 
