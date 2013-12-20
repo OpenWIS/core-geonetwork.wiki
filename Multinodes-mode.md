@@ -26,7 +26,7 @@ Each catalogs have its own:
 * data directory (index, files)
 * databases
 
-All catalogs share the same schemas and thesaurus (to save memory). This could be configured.
+This simplify catalog updates for users maintaining a set of catalogs. It also save resources by sharing some resources. Eg. all catalogs share the same schemas and thesaurus (to save memory). This could be configured.
 
 
 User can only login in one node at a time in the same browser (only one session allowed). When identified, if user tries to switch to another node, the catalog propose:
