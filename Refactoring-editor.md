@@ -153,7 +153,7 @@ For some fields (like extent), more advanced controls are available.
 
 * **Multilingual editing**: When an ISO19139 record is multilingual, the editor provide the capability to edit multilingual fields using 2 different modes:
  * A mode where all languages are displayed below each other for quicker edits. This mode could be enabled by default for some fields in the configuration (eg. title and abstract)
- * A mode where the editor choose the language to edit
+ * A mode where the editor choose the language to display and edit
 
 ![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWNS0xV0tpbGxHWTA)
 
