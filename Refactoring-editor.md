@@ -77,7 +77,13 @@ Note: IE6/7/8 not supported.
 
 ## The editor configuration:
 
-An XML document define the list of views, tabs, fieldsets and fields to display:
+An XML document define the editor configuration:
+* list of views and their tabs,
+* section (ie. fieldsets) and fields to display
+* fields type (eg. select, textarea, or Angular directive)
+* elements to be displayed as block (with a fieldset)
+* multilingual elements (ISO19139 only)
+
 
 https://github.com/geonetwork/core-geonetwork/blob/refactor_ui/web/src/main/webapp/WEB-INF/data/config/schema_plugins/iso19139/layout/config-editor.xml
 
@@ -143,6 +149,14 @@ The editor **highlights elements to be removed**. The form fields about to be re
 For some fields (like extent), more advanced controls are available.
 
 ### Editor widgets
+
+
+* **Multilingual editing**: When an ISO19139 record is multilingual, the editor provide the capability to edit multilingual fields using 2 different modes:
+ * A mode where all languages are displayed below each other for quicker edits. This mode could be enabled by default for some fields in the configuration (eg. title and abstract)
+ * A mode where the editor choose the language to edit
+
+![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWNS0xV0tpbGxHWTA)
+
 
 * Editor **field suggestions**: The localization files for a schema define "helper" to suggest frequent values for the editors
 
