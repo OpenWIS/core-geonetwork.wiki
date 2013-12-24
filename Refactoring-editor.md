@@ -213,7 +213,7 @@ The cancel button restore the changes to the point where you started the editing
 
 If the editor tries to close or reload the browser tab, a confirmation is displayed in order to not lose changes.
 
-![Check page unload](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWdFdIUlVlQXU1V0k)
+![Check page unload](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWM01USzFvQlduQVU)
 
 
 
