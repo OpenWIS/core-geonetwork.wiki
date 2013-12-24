@@ -185,13 +185,36 @@ The keyword search is currently limited to the search in the user interface lang
 
 * Add contact from the contact dictionnary
 
-![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWemF6b3BDQ01jc1k)
+![Add contact](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWemF6b3BDQ01jc1k)
 
+
+* Add reference system from the EPSG database
+
+![SRS add](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWaFBGdExCQ01oWFk)
 
 
 * **Editing attributes** are displayed next to the related form field. Attributes could be more details about a field like a date or management attributes like nil reason.
 
 ![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWb0lxQ3FSakk0VTQ)
+
+
+
+### Save and cancel edits
+
+In the editor toolbar, editor can easily save, validate, cancel or close the current record. 
+
+![Editor toolbar](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWYTlCX1EwMnUzdEE)
+
+When a save occur, the status message is updated.
+
+![Editor toolbar](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWS0F3d2V0NlpsSzA)
+
+The cancel button restore the changes to the point where you started the editing session.
+
+If the editor tries to close or reload the browser tab, a confirmation is displayed in order to not lose changes.
+
+![Check page unload](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWdFdIUlVlQXU1V0k)
+
 
 
 
