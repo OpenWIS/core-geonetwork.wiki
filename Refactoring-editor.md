@@ -193,6 +193,14 @@ The keyword search is currently limited to the search in the user interface lang
 ![SRS add](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWaFBGdExCQ01oWFk)
 
 
+* Country and language fields provide autocompletion (for ISO19139 and dublin core)
+ 
+![Country autocompletion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWUndOaW5GVHdqU2M)
+
+![Language autocompletion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWcy11aGxKOUVnZTQ)
+
+
+
 * **Editing attributes** are displayed next to the related form field. Attributes could be more details about a field like a date or management attributes like nil reason.
 
 ![Field suggestion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWb0lxQ3FSakk0VTQ)
