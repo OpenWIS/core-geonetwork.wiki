@@ -50,6 +50,8 @@ Metadata editor is based on:
 * XSLTs for building the form from the configuration and dispatching to schema
 * Client side Angular directive to build custom widgets (eg. bounding box editor, [duration directive](https://github.com/geonetwork/core-geonetwork/blob/refactor_ui/web-ui/src/main/resources/catalog/components/edit/fieldduration/FieldDurationDirective.js) )
 
+
+
 ## Metadata editor routing:
 * catalog.edit# (default) = Start the creation wizard
 * catalog.edit#/{metadata_id}/{tab}?menu
