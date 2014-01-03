@@ -150,6 +150,16 @@ The editor **highlights elements to be removed**. The form fields about to be re
 
 For some fields (like extent), more advanced controls are available.
 
+
+## Ordering elements
+
+For each elements, buttons allow to change the order of each elements as defined in the standard used.
+
+
+![Ordering elements](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWSC1uQUg2eHcwWlE)
+
+
+
 ### Editor widgets
 
 
