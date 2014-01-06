@@ -232,6 +232,12 @@ If the editor tries to close or reload the browser tab, a confirmation is displa
 
 
 
+### Other
+
+* textarea adjust automatically to its content
+
+
+### Sceenshots
 
 More screenshots: https://drive.google.com/?tab=mo&authuser=0#folders/0BwyvNKYgG4ZWdFdIUlVlQXU1V0k
 
