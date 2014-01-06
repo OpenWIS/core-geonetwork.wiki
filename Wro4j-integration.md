@@ -55,7 +55,8 @@ The benefits of Wro4J over the current technologies are as follows:
    * Wro4j minifies when a file is changed (in development mode)
   * YUI requires that all non-minified files are added to html page for debug mode
    * Wro4j requires only a parameter to be added for non-minfied (debug) mode
- * Closure/python build
+
+* Closure/python build
   * Makes build more complex since python and closure must be installed and environment and Java system variables must be correctly set for the build to work
    * Wro4J is a Java only solution and adds no extra requirements when setting up a new develop or CI environment
   * Need to rebuild module to get new minified files
