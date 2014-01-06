@@ -58,6 +58,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
+		<td>[[Wro4j for Javascript and CSS minification]]</td>
+		<td>2014-01-06</td>
+		<td>2.12</td>
+		<td>Jesse Eichar</td>
+		<td>In Progress</td>
+	</tr>
+	<tr>
 		<td>[[Multinodes mode]]</td>
 		<td></td>
 		<td>2.12</td>
