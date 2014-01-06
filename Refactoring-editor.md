@@ -87,12 +87,8 @@ An XML document define the editor configuration:
 * multilingual elements (ISO19139 only)
 
 
-https://github.com/geonetwork/core-geonetwork/blob/refactor_ui/web/src/main/webapp/WEB-INF/data/config/schema_plugins/iso19139/layout/config-editor.xml
-
-![Main configuration](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWRjR3cVhWVnJDREE)
-
-
-![Tab section configuration](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWU1FPTmh3TzFnLTA)
+* [XSD schema & documentation](https://github.com/geonetwork/core-geonetwork/blob/refactor_editorui/web/src/main/webapp/WEB-INF/data/config/schema_plugins/config-editor.xsd)
+* [Example configuration for ISO19139](https://github.com/geonetwork/core-geonetwork/blob/refactor_editorui/web/src/main/webapp/WEB-INF/data/config/schema_plugins/iso19139/layout/config-editor.xml)
 
 
 
