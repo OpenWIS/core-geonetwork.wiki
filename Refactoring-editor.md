@@ -85,10 +85,9 @@ An XML document define the editor configuration:
 * fields type (eg. select, textarea, or Angular directive)
 * elements to be displayed as block (with a fieldset)
 * multilingual elements (ISO19139 only)
+* ... (see [XSD schema & documentation](https://github.com/geonetwork/core-geonetwork/blob/refactor_editorui/web/src/main/webapp/WEB-INF/data/config/schema_plugins/config-editor.xsd))
 
-
-* [XSD schema & documentation](https://github.com/geonetwork/core-geonetwork/blob/refactor_editorui/web/src/main/webapp/WEB-INF/data/config/schema_plugins/config-editor.xsd)
-* [Example configuration for ISO19139](https://github.com/geonetwork/core-geonetwork/blob/refactor_editorui/web/src/main/webapp/WEB-INF/data/config/schema_plugins/iso19139/layout/config-editor.xml)
+[Example configuration for ISO19139](https://github.com/geonetwork/core-geonetwork/blob/refactor_editorui/web/src/main/webapp/WEB-INF/data/config/schema_plugins/iso19139/layout/config-editor.xml)
 
 
 
