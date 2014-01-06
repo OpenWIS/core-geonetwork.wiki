@@ -58,7 +58,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
-		<td>[Wro4J Integration<br/>Javascript/CSS minification](Wro4J Integration)</td>
+		<td>[Wro4J Integration<br/>Javascript/CSS minification]([[Wro4J Integration]])</td>
 		<td>2014-01-06</td>
 		<td>2.12</td>
 		<td>Jesse Eichar</td>
