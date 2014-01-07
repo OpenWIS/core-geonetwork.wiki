@@ -54,8 +54,6 @@
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [?] [Social search engine](201311socialsearch)
  
 # 4 - Open data / linked data / CSW / Catalog interfaces
- * [CSW](201311csw-inspire)-T support more use cases (eg. update operation to insert an XML fragment and not only update existing element text or attribute value) see https://github.com/geonetwork/core-geonetwork/issues/315
- * GeoPackage support
  * Tool for transform data and/or metadata to one format to another (for example: gml to shp, xml to json, ...)
 
 ### 3.0 stable (latest Bolsena 6/2014)
@@ -64,6 +62,7 @@
  * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [CSW](201311csw-inspire)-T support more use cases (eg. update operation to insert an XML fragment and not only update existing element text or attribute value) see https://github.com/geonetwork/core-geonetwork/issues/315
 
 ### 3.2 stable (Target date 11/2014)
+ * ![partially funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Yellow%20Ball.png) [3]  GeoPackage support (GeoCat covers 1 month)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [1] ISO 19139-2015
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [2] [Open Data, Linked Data](201311opendata): Further developments, whitepapers
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [??] CSW-3: wait until it's finished
