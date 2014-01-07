@@ -61,7 +61,7 @@
 ### 3.0 stable (latest Bolsena 6/2014)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [CSW compliant](201311csw-inspire)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [1] [Open Data, Linked Data](201311opendata): DCAT
- * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [1 day Just need to merge work already done] [CSW](201311csw-inspire)-T support more use cases (eg. update operation to insert an XML fragment and not only update existing element text or attribute value) see https://github.com/geonetwork/core-geonetwork/issues/315
+ * ![Funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Green%20Ball.png) [CSW](201311csw-inspire)-T support more use cases (eg. update operation to insert an XML fragment and not only update existing element text or attribute value) see https://github.com/geonetwork/core-geonetwork/issues/315
 
 ### 3.2 stable (Target date 11/2014)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [1] ISO 19139-2015
