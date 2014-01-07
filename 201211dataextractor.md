@@ -26,5 +26,5 @@ Activities:
 - Build the extraction service
   - Management of the cue (send mail) .25month
   - Get data (filter by bounds) .25month
-  - transform data (reprojection and format conversion) .25month (considering geotools+OGR provides all required functionality) 1month
+  - transform data (reprojection and format conversion; considering geotools+OGR provides all required functionality) 1month
 - Add extraction options to Geonetwork Config screens .25month
