@@ -54,7 +54,7 @@
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [?] [Social search engine](201311socialsearch)
  
 # 4 - Open data / linked data / CSW / Catalog interfaces
- * Tool for transform data and/or metadata to one format to another (for example: gml to shp, xml to json, ...)
+ * [Tool to extract data (in any format/projection)](201211dataextractor) 3 Months
 
 ### 3.0 stable (latest Bolsena 6/2014)
  * ![not funded](https://cdn1.iconfinder.com/data/icons/developperss/PNG/Red%20Ball.png) [0.5] [CSW compliant](201311csw-inspire)
