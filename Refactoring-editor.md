@@ -19,8 +19,6 @@
   </tr>
 </table>
 
-**## Draft proposal ##**
-
 
 # Overview
 
@@ -237,7 +235,15 @@ If the editor tries to close or reload the browser tab, a confirmation is displa
 * textarea adjust automatically to its content
 
 
-### Sceenshots
+## Validation report
+
+Validation is based on standard validation (XML schema) and schematron. The validation report display validation status for the current record.
+
+![Check page unload](https://drive.google.com/uc?export=download&id=00BwyvNKYgG4ZWb2dLdThfVzdjVTA)
+
+![Check page unload](https://drive.google.com/uc?export=download&id=00BwyvNKYgG4ZWS3V2dFA0NHM4ZUE)
+
+## Sceenshots
 
 More screenshots: https://drive.google.com/?tab=mo&authuser=0#folders/0BwyvNKYgG4ZWdFdIUlVlQXU1V0k
 
