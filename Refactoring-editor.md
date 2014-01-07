@@ -241,7 +241,14 @@ Validation is based on standard validation (XML schema) and schematron. The vali
 
 ![Validation report](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWb2dLdThfVzdjVTA)
 
-![Validation report](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWS3V2dFA0NHM4ZUE)
+![Validation report](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWaWNnaEdBd3ByNDg)
+
+
+## Suggestion panel
+
+## Relation panel
+
+
 
 ## Sceenshots
 
