@@ -102,6 +102,11 @@ Then define its configuration in config-node/<node_id>.xml. The configuration de
 </beans>
 ```
 
+### Theming
+
+A custom styling could be defined for each node. Add a <nodeid>.css file in catalog/style folder.
+
+
 ### Utility scripts
 
 In WEB-INF/node-utils, some utility scripts help adding new node. For example, to add a node with id geosource-1044 connecting to postgres database db_1044 with a pool size of 2 connections, use:
