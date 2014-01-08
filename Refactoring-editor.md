@@ -31,7 +31,7 @@ This proposal focus on creating a metadata editor based on AngularJS. The core p
 * add the capability to edit an element which does exist in the XML document or is not direct child of existing element
 * add a cancel action which reset **all** editing actions
 
-![draft](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWY2RqM0NGWHpGVUU)
+![draft](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWT0pYdU1tekFsNU0)
 
 # Proposal Type
 
