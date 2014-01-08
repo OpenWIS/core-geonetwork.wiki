@@ -128,6 +128,14 @@ Editor services:
 
 ![advanced view menu](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWTHNwd3N3MWpSdkk)
 
+* The navigation menu allows control on:
+ * the view mode
+ * enable detailed field visualization
+ * enable tooltips
+
+![Choose view](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWRHdRYzZ6b2NHaU0)
+
+
 * On the left side, the **scoll spy** display the main section of the document and allows to quickly navigate from one to another. Current sections in the view are highlighted: 
  
 ![Scroll spy](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWS1p4b3ZyVVpMMXM)
@@ -227,6 +235,21 @@ The cancel button restore the changes to the point where you started the editing
 If the editor tries to close or reload the browser tab, a confirmation is displayed in order to not lose changes.
 
 ![Check page unload](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWM01USzFvQlduQVU)
+
+
+### Standard help
+
+When activated in the view menu, ...
+
+![Choose view](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWRHdRYzZ6b2NHaU0)
+
+
+... information about each sections or elements are displayed in the editor :
+
+![Help](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWTGRoSldRUEU3b1E)
+
+![Help](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWUGg1Y1NERGl5Skk)
+
 
 
 
