@@ -246,7 +246,12 @@ When activated in the view menu, ...
 
 ... information about each sections or elements are displayed in the editor :
 
+* Section help
+
 ![Help](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWTGRoSldRUEU3b1E)
+
+
+* Help on a field when the element get focus
 
 ![Help](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWUGg1Y1NERGl5Skk)
 
