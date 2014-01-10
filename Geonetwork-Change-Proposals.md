@@ -58,6 +58,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Documentation-Improvement">Documentation improvement</a></td>
+		<td>2014-01-10</td>
+		<td>2.12</td>
+		<td>François Prunayre</td>
+		<td>In Progress</td>
+	</tr>
+	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Wro4J-Integration">Wro4J Integration / <br/>Javascript/CSS minification</a></td>
 		<td>2014-01-06</td>
 		<td>2.12</td>
