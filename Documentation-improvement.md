@@ -37,6 +37,9 @@ Documentation guides:
  * service level documentation - a GeoNetwork API ? (could be based on a better service docs in the configuration (eg. https://github.com/geonetwork/core-geonetwork/blob/refactor_editorui/web/src/main/webapp/WEB-INF/config/config-service-statistics.xml#L26)
  * JS level API - for building custom apps
 
+Languages: At least like currently english and french (for user & admin guide)
+
+
 Documentation access:
 * online website
 * application
