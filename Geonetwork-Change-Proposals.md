@@ -69,7 +69,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2014-01-06</td>
 		<td>2.12</td>
 		<td>Jesse Eichar</td>
-		<td>In Progress</td>
+		<td>Motion Passed - Done</td>
 	</tr>
 	<tr>
 		<td>[[Multinodes mode]]</td>
