@@ -76,7 +76,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td></td>
 		<td>2.12</td>
 		<td>François Prunayre/Jesse Eichar</td>
-		<td>In Progress</td>
+		<td>Motion Passed - Done</td>
 	</tr>
 	<tr>
 		<td>[[Refactoring editor]]</td>
