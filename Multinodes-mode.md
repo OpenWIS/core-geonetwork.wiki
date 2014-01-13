@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Francois Prunayre / Jesse Eichar</td>
   </tr>
   <tr>
-      <td>Status</td><td>CFV</td>
+      <td>Status</td><td>Motion passed - Done</td>
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
