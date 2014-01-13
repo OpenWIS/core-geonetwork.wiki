@@ -146,8 +146,9 @@ The data directory contains one folder per node.
 
 # Voting History
 * Vote Proposed: 17 December 2013
- * +1 Francois, Jesse (PSC)
+ * +1 Francois, Jesse, Jeroen, Patrizia (PSC)
  * +1 Florent (Committer)
+
 
 # Participants
  * Jesse Eichar
