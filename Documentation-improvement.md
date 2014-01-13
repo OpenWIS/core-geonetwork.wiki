@@ -52,6 +52,11 @@ Documentation access:
 To check:
 * https://read-the-docs.readthedocs.org/en/latest/getting_started.html
 
+To be added to the doc:
+* https://github.com/geonetwork/core-geonetwork/wiki/Multinodes-mode
+
+
+
 Format: 
 * rst ? for guides
 * jsdoc for JS level API
