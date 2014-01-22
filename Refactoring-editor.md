@@ -209,6 +209,17 @@ The keyword search is currently limited to the search in the user interface lang
 ![SRS add](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWaFBGdExCQ01oWFk)
 
 
+* Set geographic bounding box
+
+The bounding box could be defined using 4 text inputs. A list of regions allows to easily choose a country and define the bounding box. The user can also draw a custom rectangle on the map. A projection list define the projection used for the text inputs in order to directly define coordinates in a projection the user know.
+
+![Bounding box](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWTFhlVlpuRENGSG8)
+
+Bounding box could also be a point (eg. sea temperature profiles).
+
+![Bounding box of point feature](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWbjZsQTlhM1Fld0k)
+
+
 * Country and language fields provide autocompletion (for ISO19139 and dublin core)
  
 ![Country autocompletion](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWUndOaW5GVHdqU2M)
