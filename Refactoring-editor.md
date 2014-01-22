@@ -290,7 +290,9 @@ Validation is based on standard validation (XML schema) and schematron. The vali
 
 ## Relation panel
 
+The relation panel provides option to define links with other resources (eg. file for download, thumbnails, source dataset, feature catalog, ...)
 
+![Associate record with other resources](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWSUdVVllOWXh0WkE)
 
 ## Sceenshots
 
