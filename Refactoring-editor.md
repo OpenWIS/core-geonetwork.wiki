@@ -30,6 +30,9 @@ This proposal focus on creating a metadata editor based on AngularJS. The core p
 * avoid unnecessary editor complete reload (eg. while adding attributes)
 * add the capability to edit an element which does exist in the XML document or is not direct child of existing element
 * add a cancel action which reset **all** editing actions
+* move all editor configuration from JS or config-gui.xml to the database Settings table (eg. background map, projection list, default tab per schema)
+
+
 
 ![draft](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWT0pYdU1tekFsNU0)
 
@@ -51,9 +54,9 @@ Metadata editor is based on:
 
 
 ## Metadata editor routing:
-* catalog.edit# (default) = Start the creation wizard
-* catalog.edit#/{metadata_id}/{tab}?menu
- * menu: Display or not the view switcher menu
+* catalog.edit# (default): Start the metadata creation wizard
+* catalog.edit#/{metadata_id}: Open the editor for this metadata (default view is defined in configuration)
+* catalog.edit#/{metadata_id}/tab/{tab}: Open the editor for this metadata using a specific tab
 
 ## Metadata creation wizard
 
