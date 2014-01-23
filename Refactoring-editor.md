@@ -294,6 +294,65 @@ The relation panel provides option to define links with other resources (eg. fil
 
 ![Associate record with other resources](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWSUdVVllOWXh0WkE)
 
+
+
+## Editor configuration
+
+Editor can be customized from the settings panel. The configuration defines a per schema configuration to enable/disable editor component:
+
+```
+{
+    "iso19110": {
+      "defaultTab": "default", 
+      "displayToolTip": true,
+      "related": {
+        "display": true,
+        "readonly": true,
+        "categories": ["dataset"]
+      },
+      "validation": {
+        "display": true
+      }
+    },
+    "iso19139": {
+      "defaultTab": "default", 
+      "displayToolTip": false,
+      "related": {
+        "display": true,
+        "categories": []
+      },
+      "suggestion": {
+        "display": true
+      },
+      "validation": {
+        "display": true
+      }
+    },
+    "dublin-core":{
+      "defaultTab":"default",
+      "related": {
+        "display": true,
+        "readonly": true,
+        "categories": []
+      },
+    }
+}
+```
+
+The editor map configuration is also accessible from the settings:
+
+```
+{
+  "useOSM":false,
+  "context":"",
+  "layer":     
+    {
+  "url":"http://www2.demis.nl/mapserver/wms.asp?","layers":"Countries","version":"1.1.1"},
+  "projection":"EPSG:4326",
+  "projectionList":["EPSG:4326","EPSG:3857"]
+}
+```
+
 ## Sceenshots
 
 More screenshots: https://drive.google.com/?tab=mo&authuser=0#folders/0BwyvNKYgG4ZWdFdIUlVlQXU1V0k
