@@ -1,6 +1,6 @@
 <table>
   <tr>
-      <td>Date</td><td>{date of proposal} //FIXME</td>
+      <td>Date</td><td>27/1/2014</td>
       <td>Contacts</td><td><a href="https://github.com/josegar74">Jose García</a> and <a href="https://github.com/Delawen">María Arias de Reyna</a></td>
   </tr>
   <tr>
@@ -36,6 +36,8 @@ We want to stop using Jeeves and implement full Spring support. On this proporsa
 Spring now handles all requests. If there is a Spring service implemented for the request uri, Spring will return this service. If there is no Spring service, then it will fail back to Jeeves, using the [GenericController](https://github.com/Delawen/core-geonetwork/blob/spring-mvc/geonetwork-controllers/src/main/java/org/fao/geonet/controllers/GenericController.java).
 
 To finish this integration we just have to migrate all services to Spring MVC. But, in the meantime, we can use this GenericController so we don't have to migrate all services at once.
+
+There is also a new interceptor class to define the language internationalization named [UrlLocaleChangeInterceptor](https://github.com/Delawen/core-geonetwork/blob/spring-mvc/web/src/main/java/org/fao/geonet/i18n/UrlLocaleChangeInterceptor.java). This class reads the url and stores on the session the language defined. This means that internationalization is also migrated to Spring and can be used easily on all Spring-i18n related parts, like JSP.
 
 ## Coding Example [org.fao.geonet.services.config.Get.java](https://github.com/Delawen/core-geonetwork/blob/spring-mvc/services/src/main/java/org/fao/geonet/services/config/Get.java)
 
