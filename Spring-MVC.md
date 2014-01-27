@@ -25,11 +25,67 @@ We want to stop using Jeeves and implement full Spring support. On this proporsa
 
 # Technical Details:
 
-##
+## How it works
 
-## Coding Example
+BaseController.
+
+## Coding Example [org.fao.geonet.services.config.Get.java](https://github.com/Delawen/core-geonetwork/blob/spring-mvc/services/src/main/java/org/fao/geonet/services/config/Get.java)
+
+To migrate to Spring MVC there are three important steps to do:
+
+### Deprecate exec
+
+        @Deprecated
+        public Element exec(Element params, ServiceContext context)
+
+It is important to mark the exec function as deprecated and not remove it until we get rid of all Jeeves services. 
+
+### Autowire dependencies
+
+Some services have Jeeves dependencies that needs to be used on our service. We have to autowire them or extend BaseController.java to have them autowired:
+
+    @Autowired
+    protected ApplicationContext context;
+
+    @Autowired
+    protected ServletContext servletContext;
+
+    @Autowired
+    private XmlCacheManager cacheManager;
+
+    @Autowired
+    private SchemaManager schemaManager;
+
+Sometimes we cannot autowire directly a dependency because it is too much coupled with Jeeves engine and we need to create a special Spring dependency that supplies the same functionality:
+
+        @Autowired
+        private SpringSettingManager sm;
+
+### (re)Implement service
+
+We have to implement the spring call on a new function like this:
+
+       @RequestMapping(value = "/{lang}/admin.config.list2", produces = "application/xml")
+        public @ResponseBody
+        ReturnType xml(
+                        @PathVariable String lang,
+                        @RequestParam(required = false, defaultValue = "false") Boolean asTree) 
 
 
+The request mapping shows the uri where the service is going to be placed. You can also see how to manage wildcards like the language and request parameters like the asTree boolean parameter.
+
+If this function is going to have a json version with "@json" on its url, we can easily implement it by using the following function:
+
+        @RequestMapping(value = "/{lang}/admin.config.list@json", produces = "application/json")
+        public @ResponseBody
+        ReturnType json(
+                        @PathVariable String lang,
+                        @RequestParam(required = false, defaultValue = "false") Boolean asTree) {
+
+                return xml(lang, asTree);
+        }
+
+For easier maintenance, it is good to share coding parts with the exec function, but this is not always possible.
 
 # Proposal Type:
 * Type: Improvement
