@@ -21,7 +21,13 @@
 
 # Overview
 
-We want to stop using Jeeves and implement full Spring support. On this proporsal, we want to add Spring MVC to geoNetwork.
+We want to stop using Jeeves and implement full Spring support. On this proporsal, we want to add Spring MVC to geoNetwork. This was discussed on the [3.0 roadmap](https://github.com/geonetwork/core-geonetwork/wiki/201311springmvc).
+
+* Easier to develop, also for new developers. Widely used framework.
+* Easier to support i18n (internationalization)
+* Make it easier to develop plugins (make GeoNetwork more modular)
+* Easier to support multiple output formats (json, XML, PDF, HTML etcetera)
+* Good integration with Spring JPA and Spring Security frameworks already used in GeoNetwork
 
 # Technical Details:
 
