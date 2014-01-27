@@ -1,38 +1,36 @@
 <table>
   <tr>
-      <td>Date</td><td>{date of proposal}</td>
-      <td>Contacts</td><td>{Authors/Developers of proposal}</td>
+      <td>Date</td><td>{date of proposal} //FIXME</td>
+      <td>Contacts</td><td>[Jose García](https://github.com/josegar74) and [María Arias de Reyna](https://github.com/Delawen)</td>
   </tr>
   <tr>
-      <td>Status</td><td>{What stage the proposal is in}</td>
-      <td>Release</td><td>{Which release the proposal is expected to be part of}</td>
+      <td>Status</td><td>Development</td>
+      <td>Release</td><td>3.0</td>
   </tr>
   <tr>
-      <td>Resources</td><td>{If the resources are available or more are needed to finish work}</td>
-      <td>Ticket #</td><td>{A link to a ticket or issue related to this proposal}</td>
+      <td>Resources</td><td>Resources needed</td>
+      <td>Ticket #</td><td>N/A</td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">{A link to the source code}</td>
+      <td>Source code</td><td colspan="3">https://github.com/Delawen/core-geonetwork/tree/spring-mvc</td>
   </tr>
   <tr>
-      <td>Funding</td><td colspan="3">{Credit to the organization who is funding the development}</td>
+      <td>Funding</td><td colspan="3">[GeoCat](https://www.geocat.net)</td>
   </tr>
 </table>
 
 # Overview
 
-<A description of the feature>
+We want to stop using Jeeves and implement full Spring support. On this proporsal, we want to add Spring MVC to geoNetwork.
 
 # Technical Details:
 
 # Proposal Type:
-* Type: 
-* Module:
+* Type: Improvement
+* Module: All
 
 # Voting History
- * Vote Proposed: TBA
-  *
-  *
+ Not yet
 
 # Participants
  * All
