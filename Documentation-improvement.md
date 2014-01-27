@@ -54,7 +54,7 @@ To check:
 
 To be added to the doc:
 * https://github.com/geonetwork/core-geonetwork/wiki/Multinodes-mode
-
+* TODO
 
 
 Format: 
