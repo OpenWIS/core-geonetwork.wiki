@@ -27,7 +27,9 @@ We want to stop using Jeeves and implement full Spring support. On this proporsa
 
 ## How it works
 
-BaseController.
+Spring now handles all requests. If there is a Spring service implemented for the request uri, Spring will return this service. If there is no Spring service, then it will fail back to Jeeves, using the [GenericController](https://github.com/Delawen/core-geonetwork/blob/spring-mvc/geonetwork-controllers/src/main/java/org/fao/geonet/controllers/GenericController.java).
+
+To finish this integration we just have to migrate all services to Spring MVC. But, in the meantime, we can use this GenericController so we don't have to migrate all services at once.
 
 ## Coding Example [org.fao.geonet.services.config.Get.java](https://github.com/Delawen/core-geonetwork/blob/spring-mvc/services/src/main/java/org/fao/geonet/services/config/Get.java)
 
