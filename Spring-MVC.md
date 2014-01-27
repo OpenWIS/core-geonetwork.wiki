@@ -5,11 +5,11 @@
   </tr>
   <tr>
       <td>Status</td><td>Development</td>
-      <td>Release</td><td>3.0</td>
+      <td>Release</td><td>2.12.0</td>
   </tr>
   <tr>
       <td>Resources</td><td>Resources needed</td>
-      <td>Ticket #</td><td>N/A</td>
+      <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/pull/366">#366</a></td>
   </tr>
   <tr>
       <td>Source code</td><td colspan="3"><a href="https://github.com/Delawen/core-geonetwork/tree/spring-mvc">spring-mvc</a></td>
