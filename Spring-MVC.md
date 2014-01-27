@@ -12,7 +12,7 @@
       <td>Ticket #</td><td>N/A</td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">https://github.com/Delawen/core-geonetwork/tree/spring-mvc</td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/Delawen/core-geonetwork/tree/spring-mvc">spring-mvc</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3"><a href="https://www.geocat.net">GeoCat</a></td>
@@ -24,6 +24,12 @@
 We want to stop using Jeeves and implement full Spring support. On this proporsal, we want to add Spring MVC to geoNetwork.
 
 # Technical Details:
+
+##
+
+## Coding Example
+
+
 
 # Proposal Type:
 * Type: Improvement
