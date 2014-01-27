@@ -63,6 +63,7 @@ Format:
 
 Build doc:
 * TODO: check maven plugin, grunt for JS API
+ * http://maven.apache.org/doxia/
 
  
 
