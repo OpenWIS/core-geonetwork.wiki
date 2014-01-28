@@ -40,10 +40,12 @@ In the case where a special search is required to display all the selected metad
 
 ## Client side
 
-The search results template needs to be modified so that there is an optional section that will be displayed
+The search result template needs to be modified so that there is an optional section that will be displayed
 when the show validation status flag is set.
 
 In the first proposal where the selected metadata are shown in a search then an action will be added to the "Other Actions" which will trigger this special search.
+
+If the validation status is to be shown as a search parameter then an option will be added to the UI to show the status.  When this option is enabled the hidden template section can be displayed without needing to perform a new search since the information is present in every search.
 
 # Proposal Type:
 * Type: Search UI
