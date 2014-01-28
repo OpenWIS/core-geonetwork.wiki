@@ -33,8 +33,9 @@ This proposal focus on creating a metadata editor based on AngularJS. The core p
 * move all editor configuration from JS or config-gui.xml to the database Settings table (eg. background map, projection list, default tab per schema)
 
 
-
 ![draft](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWT0pYdU1tekFsNU0)
+
+This proposal also cover the directory manager (ie. subtemplates).
 
 # Proposal Type
 
@@ -288,6 +289,9 @@ Validation is based on standard validation (XML schema) and schematron. The vali
 
 ## Suggestion panel
 
+The suggestion panel provides to the editor recommendations and fixes to apply to current metadata record.
+
+
 ## Relation panel
 
 The relation panel provides option to define links with other resources (eg. file for download, thumbnails, source dataset, feature catalog, ...)
@@ -352,6 +356,20 @@ The editor map configuration is also accessible from the settings:
   "projectionList":["EPSG:4326","EPSG:3857"]
 }
 ```
+
+## Directory manager
+
+The directory manager provide one tab for each type of directory (mainly ISO19139 contact are supported for now). The list of entries in the selected directory is displayed on the left side and could be filtered. When choosing an entry, the editor is initialized. 2 views are available:
+* classic editor view
+* XML view
+
+![Directory manager](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWQ2kwSjMwZTJneVU)
+
+Editor could add new entries by duplicating an existing one or by importing an XML snippet:
+
+![Import new entries](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWYllHR09ac09ncXc)
+
+
 
 ## Sceenshots
 
