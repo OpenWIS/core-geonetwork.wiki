@@ -5,7 +5,7 @@
   </tr>
   <tr>
       <td>Status</td><td>Development</td>
-      <td>Release</td><td>2.12.0</td>
+      <td>Release</td><td>3.0.0</td>
   </tr>
   <tr>
       <td>Resources</td><td>Resources needed</td>
@@ -21,7 +21,7 @@
 
 # Overview
 
-We are phasing out Jeeves and moving to Spring MVC. On this proporsal, we want to add Spring MVC to geoNetwork. This was discussed on the [3.0 roadmap](https://github.com/geonetwork/core-geonetwork/wiki/201311springmvc).
+We are phasing out Jeeves and moving to Spring MVC. In this proporsal, we want to add Spring MVC to GeoNetwork. This was discussed for the [3.0 roadmap](https://github.com/geonetwork/core-geonetwork/wiki/201311springmvc).
 
 * Easier to develop, also for new developers. Widely used framework.
 * Easier to support i18n (internationalization)
@@ -33,11 +33,11 @@ We are phasing out Jeeves and moving to Spring MVC. On this proporsal, we want t
 
 ## How it works
 
-Spring now handles all requests. If there is a Spring service implemented for the request uri, Spring will return this service. If there is no Spring service, then it will fail back to Jeeves, using the [GenericController](https://github.com/Delawen/core-geonetwork/blob/spring-mvc/geonetwork-controllers/src/main/java/org/fao/geonet/controllers/GenericController.java).
+Spring now handles all requests. If there is a Spring service implemented for the request URI, Spring will return this service. If there is no Spring service, then it will fall back to Jeeves, using the [GenericController](https://github.com/Delawen/core-geonetwork/blob/spring-mvc/geonetwork-controllers/src/main/java/org/fao/geonet/controllers/GenericController.java).
 
 To finish this integration we just have to migrate all services to Spring MVC. But, in the meantime, we can use this GenericController so we don't have to migrate all services at once.
 
-There is also a new interceptor class to define the language internationalization named [UrlLocaleChangeInterceptor](https://github.com/Delawen/core-geonetwork/blob/spring-mvc/web/src/main/java/org/fao/geonet/i18n/UrlLocaleChangeInterceptor.java). This class reads the url and stores on the session the language defined. This means that internationalization is also migrated to Spring and can be used easily on all Spring-i18n related parts, like JSP.
+There is also a new interceptor class to define the language internationalization named [UrlLocaleChangeInterceptor](https://github.com/Delawen/core-geonetwork/blob/spring-mvc/web/src/main/java/org/fao/geonet/i18n/UrlLocaleChangeInterceptor.java). This class reads the URL and stores the language defined in the session. This means that internationalization is also migrated to Spring and can be used easily on all Spring-i18n related parts, like JSP.
 
 ## Coding Example [org.fao.geonet.services.config.Get.java](https://github.com/Delawen/core-geonetwork/blob/spring-mvc/services/src/main/java/org/fao/geonet/services/config/Get.java)
 
@@ -52,7 +52,7 @@ It is important to mark the exec function as deprecated and not remove it until 
 
 ### Autowire dependencies
 
-Some services have Jeeves dependencies that needs to be used on our service. We have to autowire them or extend BaseController.java to have them autowired:
+Some services have Jeeves dependencies that need to be used in our service. We have to autowire them or extend BaseController.java to have them autowired:
 
     @Autowired
     protected ApplicationContext context;
@@ -66,7 +66,7 @@ Some services have Jeeves dependencies that needs to be used on our service. We 
     @Autowired
     private SchemaManager schemaManager;
 
-Sometimes we cannot autowire directly a dependency because it is too much coupled with Jeeves engine and we need to create a special Spring dependency that supplies the same functionality:
+Sometimes we cannot autowire a dependency directly because it is too tightly coupled with the Jeeves engine and we need to create a special Spring dependency that supplies the same functionality:
 
         @Autowired
         private SpringSettingManager sm;
@@ -82,9 +82,9 @@ We have to implement the spring call on a new function like this:
                         @RequestParam(required = false, defaultValue = "false") Boolean asTree) 
 
 
-The request mapping shows the uri where the service is going to be placed. You can also see how to manage wildcards like the language and request parameters like the asTree boolean parameter.
+The request mapping shows the URI where the service is going to be placed. You can also see how to manage wildcards like the language and request parameters like the asTree boolean parameter.
 
-If this function is going to have a json version with "@json" on its url, we can easily implement it by using the following function:
+If this function is going to have a JSON version with "@json" on its url, we can easily implement it by using the following function:
 
         @RequestMapping(value = "/{lang}/admin.config.list@json", produces = "application/json")
         public @ResponseBody
