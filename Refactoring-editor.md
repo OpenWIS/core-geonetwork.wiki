@@ -55,9 +55,11 @@ Metadata editor is based on:
 
 
 ## Metadata editor routing:
-* catalog.edit# (default): Start the metadata creation wizard
+* catalog.edit# (default): Editor board which links to the directory manager and the metadata creation wizard
+* catalog.edit#/create: Start the metadata creation wizard
 * catalog.edit#/{metadata_id}: Open the editor for this metadata (default view is defined in configuration)
 * catalog.edit#/{metadata_id}/tab/{tab}: Open the editor for this metadata using a specific tab
+* catalog.edit#/directory: Start the directory manager
 
 ## Metadata creation wizard
 
