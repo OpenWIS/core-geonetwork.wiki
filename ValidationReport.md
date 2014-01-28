@@ -21,13 +21,33 @@
 
 # Overview
 
-<A description of the feature>
+Currently for a user to find the status of metadata the user has to do a search for valid/non-valid metadata.  Unfortunately to be able to see the which schematrons/validation files pass/fail one has to go into the metadata.  
+
+This feature would allow a user to select several metadata and then do a "special" search which displays the selected metadata in the search view but the record is modified to display the validation status of each schematron file.
+
+An alternative solution would to add a selector in the UI which allows the user to set if the validation status should be in the results.  This advantage of this solution is that the user would not need the selection phase.  The disadvantage is that the user does get a "report" of all the metadata he/she is interested in in a single search.
 
 # Technical Details:
 
+There are two parts needed for this change:
+
+## Server side
+The dump fields in config-lucene.xml would need to be modified to return all the schematron validation statuses in response to search requests.
+
+The translated titles for the schematrons need to be added to the strings downloaded by search UI.
+
+In the case where a special search is required to display all the selected metadata, the "q" (XmlSearch) service will need to be modified to have an option to return only the selected metadata.
+
+## Client side
+
+The search results template needs to be modified so that there is an optional section that will be displayed
+when the show validation status flag is set.
+
+In the first proposal where the selected metadata are shown in a search then an action will be added to the "Other Actions" which will trigger this special search.
+
 # Proposal Type:
-* Type: 
-* Module:
+* Type: Search UI
+* Module: web-ui
 
 # Voting History
  * Vote Proposed: TBA
