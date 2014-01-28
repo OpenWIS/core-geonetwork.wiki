@@ -76,7 +76,9 @@ The following browsers are tested:
 * Firefox, 
 * Chrome 
 
-Note: IE6/7/8 not supported.
+Note: IE6/7/8 browser are not supported. A message informs user when opening the new editor:
+
+![IE support warning](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWRncxWXpnNDM1X28)
 
 
 ## The editor configuration:
