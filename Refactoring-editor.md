@@ -67,7 +67,7 @@ Metadata editor is based on:
 ## New dependencies
 
 The following librairies are added:
-* OpenLayers3
+* OpenLayers3 http://ol3js.org/
 * typeahead.js https://github.com/twitter/typeahead.js
 * tagsinput http://timschlechter.github.io/bootstrap-tagsinput/examples/bootstrap3/
 
