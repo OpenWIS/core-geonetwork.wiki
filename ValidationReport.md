@@ -34,6 +34,8 @@ The two options could be combined so that both workflows work depending on the u
 
 The advantage of these alternative solutions is that the user would not need to first select the data before being able to view the validation statuses of the metadata in question.  The disadvantage is that the user does not get a "report" of all the metadata he/she is interested in in a single view/search.
 
+Note: This option is only available to users that are logged in, keeping the basic user's interface clean.
+
 # Technical Details:
 
 There are two parts needed for this change:
