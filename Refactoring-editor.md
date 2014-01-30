@@ -4,7 +4,7 @@
       <td>Contacts</td><td><a href="https://github.com/fxprunayre">François Prunayre</a></td>
   </tr>
   <tr>
-      <td>Status</td><td>On going</td>
+      <td>Status</td><td>CFV</td>
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
