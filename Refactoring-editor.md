@@ -379,6 +379,14 @@ Editor could add new entries by duplicating an existing one or by importing an X
 
 More screenshots: https://drive.google.com/?tab=mo&authuser=0#folders/0BwyvNKYgG4ZWdFdIUlVlQXU1V0k
 
+## Other improvements
+
+This branch also contains admin console improvements:
+* Formatter configuration https://docs.google.com/file/d/0BwyvNKYgG4ZWQjJHTXREcUZUWjQ/edit
+* Error page on startup initialization error
+* Contact us form (with an option in the settings to enable or not the form)
+* Layout improvements (eg. cursor on all buttons, better horizontal forms, better user form validation)
+
 # Future improvements
 
 * How to inject client side widget (ie. directive) for schema plugins ?
