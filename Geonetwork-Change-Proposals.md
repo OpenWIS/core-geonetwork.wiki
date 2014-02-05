@@ -127,6 +127,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>François Prunayre</td>
 		<td>Motion passed - Done</td>
 	</tr>
+	<tr>
+		<td>[[Dynamic Geoserver nodes for geopublication]]</td>
+		<td>2014-02-05</td>
+		<td></td>
+		<td>Landry Breuil</td>
+		<td>In Progress</td>
+	</tr>
 </table>
 
 <a name="a2.11.xrelease"/>
