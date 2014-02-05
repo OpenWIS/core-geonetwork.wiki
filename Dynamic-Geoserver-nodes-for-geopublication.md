@@ -53,16 +53,15 @@ The proposal is either to keep it static (as it is now, to avoid changing behavi
 
 The other parameters (namespacePrefix, namespaceUrl, id, name..) for existing nodes would be populated from the given workspaces to create on the fly.
 
-`
-<nodetemplate>
-<adminUrl>http://localhost:9080/geoserver/rest</adminUrl>
-<wxsUrlBase>http://public.geoserver.fqdn/geoserver</wxsUrlBase>
-<stylerUrl>http://public.geoserver.fqdn/geoserver/www/styler/</stylerUrl>
-<user>admin</user>
-<password>admin</password>
 
-</nodetemplate>
-`
+    <nodetemplate>
+    <adminUrl>http://localhost:9080/geoserver/rest</adminUrl>
+    <wxsUrlBase>http://public.geoserver.fqdn/geoserver</wxsUrlBase>
+    <stylerUrl>http://public.geoserver.fqdn/geoserver/www/styler/</stylerUrl>
+    <user>admin</user>
+    <password>admin</password>
+    </nodetemplate>
+
 # Proposal Type:
 * Type: Improvement to existing feature
 * Module: Geopublisher
