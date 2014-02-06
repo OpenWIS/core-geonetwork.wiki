@@ -41,6 +41,8 @@ As a user, when opening the geopublishing widget, geonetwork fetches the list of
 Specialcase: Admin wants to allow user b to have read access to some data published by user a
 Admin manually creates a workspace named foo_baz, and adds the geoserver ACL to allow ROLE_ACCESS_ORG_FOO_BAZ to read foo_baz. As a direct consequence, user a can automatically write to it (since geonetwork shows it in the list of available workspaces) and user b can read from it.
 
+As an administrator profile, you have write access to any workspace.
+
 # Technical Details:
 
 Geonetwork needs to update on the fly geoserver-nodes.xml to account for newly created remote nodes.
