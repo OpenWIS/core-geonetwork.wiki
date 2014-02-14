@@ -302,6 +302,11 @@ The relation panel provides option to define links with other resources (eg. fil
 
 ![Associate record with other resources](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWSUdVVllOWXh0WkE)
 
+## Publish vector or raster files, database tables as WMS, WFS, WCS
+
+When a zipped shapefile is uploaded or a GIS file referenced in a record using FILE:GEO, FILE:RASTER or DB:POSTGIS protocols, then the following wizard suggest publication to GeoServer or MapServer using the REST API.
+
+![Publish in map servers](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWQ21RZl9FS2dkb3c)
 
 
 ## Editor configuration
