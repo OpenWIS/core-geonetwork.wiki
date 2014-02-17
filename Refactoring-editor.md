@@ -280,6 +280,9 @@ When activated in the view menu, ...
 ### Other
 
 * textarea adjust automatically to its content
+* For record in ISO19139, date fields now supports date, datetime, month and year and year only values.
+
+![Date field](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWbGJKcDNmdi13X3c)
 
 
 ## Validation report
