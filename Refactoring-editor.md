@@ -8,7 +8,7 @@
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
-      <td>Resources</td><td>Available (Planned for January)</td>
+      <td>Resources</td><td>Available</td>
       <td>Ticket</td><td></td>
   </tr>
   <tr>
@@ -43,7 +43,7 @@ This proposal also cover the directory manager (ie. subtemplates).
 * App: GeoNetwork client / Editor
 
 # Voting History
-* 
+* +1 from Jeroen, Jesse, Jose, Francois (PSC)
 
 # Proposal
 
