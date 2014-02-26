@@ -97,7 +97,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td></td>
 		<td>2.12</td>
 		<td>François Prunayre</td>
-		<td>In Progress</td>
+		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td>[[JPA Data Layer]]</td>
