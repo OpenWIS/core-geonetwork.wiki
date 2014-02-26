@@ -87,14 +87,14 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 	</tr>
 	<tr>
 		<td>[[Multinodes mode]]</td>
-		<td></td>
+		<td>2014-01-15</td>
 		<td>2.12</td>
 		<td>François Prunayre/Jesse Eichar</td>
 		<td>Motion Passed - Done</td>
 	</tr>
 	<tr>
 		<td>[[Refactoring editor]]</td>
-		<td></td>
+		<td>2014-02-25</td>
 		<td>2.12</td>
 		<td>François Prunayre</td>
 		<td>Motion passed - Done</td>
