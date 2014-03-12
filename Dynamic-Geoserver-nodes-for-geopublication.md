@@ -12,7 +12,7 @@
       <td>Ticket #</td><td>Not yet</td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">https://github.com/landryb/core-geonetwork/tree/feature/geopublish-by-org</td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/landryb/core-geonetwork/tree/feature/geopublish-by-org">landryb/core-geonetwork/feature/geopublish-by-org</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Needed &amp; developped by <a href="http://www.craig.fr">CRAIG</a></td>
