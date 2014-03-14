@@ -28,15 +28,19 @@ In the current implementation, a schematron is added by adding the 'sch'  file t
 This proposal intends to enrich this behaviour in the following ways.
 
 **Selective Schematron Application**
+
 This feature allows schematrons to be configured to only run on certain metadata that satisfy certain criteria. For example it may be desirable to require that all metadata of a particular group have French translations in order to be considered valid. This feature would make it possible to have a schematron that is only applied to metadata in the specified group and that checks that the French translation requirement is full filled.
 
 **Schematron Recommendations **
+
 Currently if a schematron is applied to a metadata and an assertion fails the metadata is considered invalid.  This feature would allow schematrons to be considered recommendations and the schematron failures would show up in the schematron report as warnings but not failures and the metadata could still be valid. (assuming the other schematron pass)
 
 **Schematron admin page **
+
 The support these news features an administrative page will be created allowing an administrator to configure the schematrons application criteria and importance.
 
 **Schematron title translations**
+
 Currently the translations for the schematron rules are in the schematron plugin loc directory in a file with the same name as the schematron name.  However the title is not there.  This will be changed so that if there is a element in the translations file called `schematron.title` it will be used in the UI as the title of the schematron.  In this way there can be a translation for each language.
 
 # Technical Details:
@@ -66,9 +70,12 @@ Once a schematron is determined to apply to a particular metadata, the requireme
 Upon start-up the schematrons folder of each schema plugin is scanned and any schematrons not currently in the database will be added to the database.  A default requirement level can be chosen by having the requirement name at the end of the schematron rule name.  For example:
 
 * schematron-rule-mine-REPORT_ONLY.sch will have a requirement level of Report only (the name can be lower-upper, case in the name is unimportant)
-* 
+* schematron-rule-mine-DISABLED.sch  will be disabled by default and can be enabled via the admin UI.
 
-Types of schematron
+### Admin UI
+The Schematron Administration UI is under the Metadata section of the Administration UI that allows an administrator to configure the Schematron criteria, groups and the order the schematrons reports will appear in the validation UI.
+
+![Schematron Administration UI](https://drive.google.com/a/camptocamp.com/folderview?id=0B8fvZvByIvAtR192R3Q3cjZJMnc&usp=drive_web)
 
 # Proposal Type:
 * Type: 
