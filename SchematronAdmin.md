@@ -75,7 +75,7 @@ Upon start-up the schematrons folder of each schema plugin is scanned and any sc
 ### Admin UI
 The Schematron Administration UI is under the Metadata section of the Administration UI that allows an administrator to configure the Schematron criteria, groups and the order the schematrons reports will appear in the validation UI.
 
-![Schematron Administration UI](https://drive.google.com/file/d/0B8fvZvByIvAtc1EydVliRkRqaVk/edit?usp=sharing)
+![Schematron Administration UI](http://gdurl.com/HmeM)
 
 # Proposal Type:
 * Type: 
