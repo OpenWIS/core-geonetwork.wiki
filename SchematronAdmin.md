@@ -27,13 +27,13 @@ In the current implementation, a schematron is added by adding the 'sch'  file t
 
 This proposal intends to enrich this behaviour in the following ways.
 
-## Selective Schematron Application
+### Selective Schematron Application
 This feature allows schematrons to be configured to only run on certain metadata that satisfy certain criteria. For example it may be desirable to require that all metadata of a particular group have French translations in order to be considered valid. This feature would make it possible to have a schematron that is only applied to metadata in the specified group and that checks that the French translation requirement is full filled.
 
-## Schematron Recommendations 
+### Schematron Recommendations 
 Currently if a schematron is applied to a metadata and an assertion fails the metadata is considered invalid.  This feature would allow schematrons to be considered recommendations and the schematron failures would show up in the schematron report as warnings but not failures and the metadata could still be valid. (assuming the other schematron pass)
 
-## Schematron admin page 
+### Schematron admin page 
 The support these news features an administrative page will be created allowing an administrator to configure the schematrons application criteria and importance.
 
 # Technical Details:
