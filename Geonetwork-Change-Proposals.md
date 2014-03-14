@@ -58,6 +58,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/SchematronAdmin">Schematron Administration</a></td>
+		<td>2014-03-14</td>
+		<td>2.12</td>
+		<td>Jesse Eichar</td>
+		<td>In Progress</td>
+	</tr>
+	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ValidationReport">Validation Report</a></td>
 		<td>2014-01-28</td>
 		<td>2.12</td>
