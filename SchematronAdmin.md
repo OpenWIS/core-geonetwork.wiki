@@ -53,6 +53,18 @@ Currently the translations for the schematron rules are in the schematron plugin
 * Schematron Criteria
  - A rule for determining if a schematron should be applied to a metadata.  For example the criteria might be: groupowner == 2.  Therefore the criteria will "accept" any metadata that is owned by group 2.
 
+**Schematron Application Example**
+
+Consider the case where you have a set of custom rules that should apply to a metadata under certain conditions:
+1. If the metadata is part of group 1 it should be not cause the metadata to be invalid but the rules should be applied.
+2. If the metadata contains the keyword "customMetadata" and is part of group 1 then the rules MUST be passed for the metadata to be considered valid.
+
+In order to satisfy these requirements the administrator would create 2 criteria groups.  
+1. A group with 1 criteria (group == 1) and the group would have its requirement set to REPORT_ONLY
+2. A group with 2 criteria (group == 1) and (keyword == "customMetadata") and the group would have its requirement set to REQUIRED.
+
+### Implementation
+
 Three new tables will be created to sort this feature.  A table containing the list of schematrons, a table containing the criteria groups and a table containing the criteria that make up the criteria groups.
 
 A schematron will be applied during validation if the following are true:
@@ -76,6 +88,40 @@ Upon start-up the schematrons folder of each schema plugin is scanned and any sc
 The Schematron Administration UI is under the Metadata section of the Administration UI that allows an administrator to configure the Schematron criteria, groups and the order the schematrons reports will appear in the validation UI.
 
 ![Schematron Administration UI](http://gdurl.com/HmeM)
+
+### Criteria Types
+
+When editing a Schematron Criteria Group in the Admin UI you can add criteria.  
+
+A criteria is composed of 4 pieces of information: 
+* type - one of the values in the SchematronCriteriaType enumeration.  This Type object contains the logic for determining acceptance.
+* value - a string that is interpreted by SchematronCriteriaType when evaluating if the metadata is acceptable to the criteria.
+* uitype - a higher-level type value which corresponds to one of the criteria types defined in the criteria-types.xml file in the schema plugins file (see below).
+* uivalue - the higher-level value which is used by uitype to create a "type" object and "value" object.
+
+The UI contains a "type" combo box.  There are always the options: Always accept and XPath.  
+
+The other options (keyword, group) are defined in the schema plugin file called criteria-types.xml.  These are considered "ui" types because they provide a high-level interpretation of a criteria that is more understandable to the user.  For example a "keyword" criteria is actually a simplification of an XPATH criteria.  So instead of showing a user a long and confusing XPATH (or even worse, making them write an xpath) the user is show a keyword and expected value.  
+
+The UIType can be converted to a "Type" and value from the information in the criteria-types.xml file.  In addition to providing a method for converting the `UIType` and `UIValue` to `Type` and `Value` there are other declarations that allow the UI to provide type-ahead assistance when the user enters data into the criteria value box.  
+
+* The keyword criteria definition provides the URL for making keyword search queries and a function for parsing the response. 
+* The group criteria definition provides a URL for downloading all the groups and how to interpret those results for the type-ahead assistance.
+
+For those examples in full view the criteria-types.xml file in the iso19139 schema plugin.
+
+The last component is the translations file in the schema plugin loc folder.  The file is also called criteria-types.xml and is used to provide a translation for the criteria types label that appears the the Admin UI criteria type combo box.
+
+### Metadata Editor
+The Validation section in the new AngularJS Metadata Editor has been modified so that there are 3 types of reports.  Error, Pass, Warning.  
+
+* Schematrons with errors that are REQUIRED will have a red error count label and its error text will be red.
+* Schematrons with no errors will have a green error count label and the passing rules will be black.
+* Schematrons with errors that are REPORT_ONLY will have a blue error count label and its error text will be blue.
+
+The REPORT_ONLY schematrons will always be after the REQUIRED schematrons so that the important rules are surfaced more readily.
+
+Otherwise, the order that the schematron reports are shown will be the same order as defined in the Administration UI.  
 
 # Proposal Type:
 * Type: 
