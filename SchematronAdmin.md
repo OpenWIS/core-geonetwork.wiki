@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Jesse Eichar</td>
   </tr>
   <tr>
-      <td>Status</td><td>Under Development</td>
+      <td>Status</td><td>Complete</td>
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
