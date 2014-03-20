@@ -62,7 +62,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2014-03-14</td>
 		<td>2.12</td>
 		<td>Jesse Eichar</td>
-		<td>In Progress</td>
+		<td>Motion Passed - Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ValidationReport">Validation Report</a></td>
