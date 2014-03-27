@@ -72,6 +72,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>In Progress</td>
 	</tr>
 	<tr>
+		<td>[[Dynamic Geoserver nodes for geopublication]]</td>
+		<td>2014-02-05</td>
+		<td></td>
+		<td>Landry Breuil</td>
+		<td>In Progress</td>
+	</tr>
+	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Documentation-Improvement">Documentation improvement</a></td>
 		<td>2014-01-10</td>
 		<td>2.12</td>
@@ -133,13 +140,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td></td>
 		<td>François Prunayre</td>
 		<td>Motion passed - Done</td>
-	</tr>
-	<tr>
-		<td>[[Dynamic Geoserver nodes for geopublication]]</td>
-		<td>2014-02-05</td>
-		<td></td>
-		<td>Landry Breuil</td>
-		<td>In Progress</td>
 	</tr>
 </table>
 
