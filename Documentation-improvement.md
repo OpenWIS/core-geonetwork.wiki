@@ -8,7 +8,7 @@
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
-      <td>Resources</td><td>François, Jean Pommier, ?</td>
+      <td>Resources</td><td>François, Jean Pommier, Etienne Taffoureau</td>
       <td>Ticket #</td><td></td>
   </tr>
   <tr>
@@ -59,12 +59,14 @@ To be added to the doc:
 
 Format: 
 * rst ? for guides
-* jsdoc for JS level API
+* jsdoc for JS level API (eg. https://github.com/geonetwork/core-geonetwork/blob/develop/web-ui/src/main/resources/catalog/components/edit/FieldsDirective.js#L36)
+* small videos ?
 
 Build doc:
-* TODO: check maven plugin, grunt for JS API
- * http://maven.apache.org/doxia/
-
+ * Sphinx is used for RST format
+ * JS API : https://github.com/geonetwork/core-geonetwork/tree/develop/web-ui-docs
+ * Service level API : Use XSLT (https://github.com/geonetwork/core-geonetwork/blob/develop/web-ui-docs/generate-jeeves-services-doc.xsl) to extract documentation from WEB-INF/config/*.xml.
+ * To evaluate ? http://maven.apache.org/doxia/
  
 
 # Proposal Type
