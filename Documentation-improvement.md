@@ -49,15 +49,12 @@ Documentation access:
 
 
 
-To check:
-* https://read-the-docs.readthedocs.org/en/latest/getting_started.html
-
-To be added to the doc:
+Sections to be added to the doc:
 * https://github.com/geonetwork/core-geonetwork/wiki/Multinodes-mode
 * TODO
 
 
-Format: 
+Formats: 
 * rst ? for guides
 * jsdoc for JS level API (eg. https://github.com/geonetwork/core-geonetwork/blob/develop/web-ui/src/main/resources/catalog/components/edit/FieldsDirective.js#L36)
 * small videos ?
@@ -67,7 +64,9 @@ Build doc:
  * JS API : https://github.com/geonetwork/core-geonetwork/tree/develop/web-ui-docs
  * Service level API : Use XSLT (https://github.com/geonetwork/core-geonetwork/blob/develop/web-ui-docs/generate-jeeves-services-doc.xsl) to extract documentation from WEB-INF/config/*.xml.
  * To evaluate ? http://maven.apache.org/doxia/
- 
+ * To evaluate ? https://read-the-docs.readthedocs.org/en/latest/getting_started.html
+
+
 
 # Proposal Type
 * Type: Documentation
