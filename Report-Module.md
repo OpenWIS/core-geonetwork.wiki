@@ -31,6 +31,12 @@ This feature allows administrators to create the following reports in CSV format
 
 New reports can be added in the system in the future.
 
+
+![Dashboard option](https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/report-module/reports_admin.png)
+
+
+![Updated metadata report](https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/report-module/reports_form.png)
+
 # Technical Details:
 
 ## User interface
