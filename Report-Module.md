@@ -35,7 +35,32 @@ New reports can be added in the system in the future.
 
 ## User interface
 
-A new Report option has been added in the dashboard to access to the reporting UI.
+A new AngularJS `GnReportController` handles the reports UI and invocation of Java services to create the CSV files.
+
+To download the CSV as a file with Ajax POST is not that immediate/intuitive. When the Java service(s) that create the reports returns the responses, some "magic" is required to force the browser to download as a file. See `success` event in the following snippet:
+
+```
+     $scope.createReport = function (formId, service) {
+        $http({
+          method: 'POST',
+          url: service,
+          data: $(formId).serialize(),
+          headers: {
+            'Content-Type': 'application/x-www-form-urlencoded'
+          }
+        })
+          .success(function(data) {
+            var element = angular.element('<a/>');
+            element.attr({
+              href: 'data:attachment/csv;charset=utf-8,' + encodeURI(data),
+              target: '_blank',
+              download: service
+            })[0].click();
+
+          })
+      };
+```
+
 
 
 ## Users access
