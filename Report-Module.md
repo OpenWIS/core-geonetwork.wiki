@@ -88,7 +88,100 @@ Metadata file upload and download services have been extended to track this info
 * File uploaded/downloaded.
 * Date of upload/download.
 
+This data is stored in the database in 2 new tables: **metadatafileuploads** and **metadatafiledownloads**.
 
+When a file is removed or a metadata with files is removed, the upload/download related records are "removed" using a logical delete, setting the delete date field of the records. This allows to keep historical information for the reports. 
+
+The upload/download reports include a column _Expire Date_ with the file delete date to indicate that the file is not longer available.
+
+### Metadata file upload/download/remove service handlers
+
+Metadata file upload/download/remove services have been extended to allow execute custom functionality. To implement this, default handler classes as Spring beans. 
+
+These default handlers classes manage to store/retrieve the file(s) from the GeoNetwork data directory and store also the upload/download request in the database for the reports.
+
+Handlers configuration in Spring:
+
+```
+  <bean id="resourceUploadHandler" class="org.fao.geonet.services.resources.handler.DefaultResourceUploadHandler" />
+
+  <bean id="resourceDownloadHandler" class="org.fao.geonet.services.resources.handler.DefaultResourceDownloadHandler" />
+
+  <bean id="resourceRemoveHandler" class="org.fao.geonet.services.resources.handler.DefaultResourceRemoveHandler" />
+```
+
+Interface to implement for `IResourceUploadHandler`:
+
+```
+public interface IResourceUploadHandler {
+    /**
+     *
+     * @param context
+     * @param params
+     * @param metadataId
+     * @throws ResourceHandlerException
+     */
+    public void onUpload(ServiceContext context, Element params, int metadataId,
+                         String fileName, double fileSize) throws ResourceHandlerException;
+}
+```
+
+Default upload handler:
+
+```
+public class DefaultResourceUploadHandler implements IResourceUploadHandler {
+
+    public void onUpload(ServiceContext context, Element params,
+                         int metadataId, String fileName, double fileSize) throws ResourceHandlerException {
+        
+        try {
+            String uploadDir = context.getUploadDir();
+            String access = Util.getParam(params, Params.ACCESS, "private");
+            String overwrite = Util.getParam(params, Params.OVERWRITE, "no");
+
+            File dir = new File(Lib.resource.getDir(context, access, metadataId));
+            moveFile(context, uploadDir, fileName, dir, overwrite);
+
+            storeFileUploadRequest(context, metadataId, fileName, fileSize);
+
+        } catch (Exception ex) {
+            ex.printStackTrace();
+            throw new ResourceHandlerException(ex);
+        }
+    }
+```
+
+Usage of the upload handler in the service `org.fao.geonet.services.resources.Upload`:
+
+```
+  IResourceUploadHandler uploadHook = (IResourceUploadHandler) context.getApplicationContext().getBean("resourceUploadHandler");
+        uploadHook.onUpload(context, params, Integer.parseInt(id), fname, new Double(fsize).doubleValue());
+```
+
+This should allow to customise the metadata files storage and retrieval, implementing new handlers without changing the services. 
+
+An example of usage of these handlers is for Ontario Ministry of Natural Resources (OMNR), implementing custom handlers to user FME server for file storage.
+
+
+## Reports
+
+Some examples of reports output.
+
+#### Users access report
+
+```
+User name,Last name,First name,Email,Groups/User Roles,Last Login Date,
+admin,Doe,John,admin@mail.com,,2014-04-10T09:54:57,
+jose,García,Jose,test1@mail.com,Sample group/Editor-Sample group/Reviewer,2014-04-10T08:48:49,
+```
+
+### File uploads report
+
+```
+Uploader (Username),Uploader (Last name),Uploader (First name),Uploader (Email),Uploader (Role),Metadata uuid,Record Name,File Name,Product Name,Upload Date,Expiry Date,
+admin,Doe,John,admin@mail.com,Administrator,5e05356d-db78-42a8-9d7f-ff49024fc045,Test metadata,data.doc,Document,2014-04-10T12:26:59,2014-04-10T12:51:25,
+admin,Doe,John,admin@mail.com,Administrator,5e05356d-db78-42a8-9d7f-ff49024fc045,Test metadata,image.png,Graphic,2014-04-10T12:27:23,,
+```
 # Proposal Type:
 * Type: Admin-UI
 * Module: web-ui,domain,services,core
