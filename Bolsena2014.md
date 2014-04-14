@@ -6,6 +6,10 @@ Please add any idea you have here !
 
 ## Code Sprint Proposals
 
+### GeoNetwork 3.0 stabilization
+
+The roadmap says so...
+
 ### Optimisation of build process
 
 The actual complete build with `mvn clean install` takes about 13 minutes in a quite new computer (2013) with an SSD drive. For sure can be deferred the complete build to do it only before pushing the changes to git, but anyway such amount of time to build looks no much agile.
