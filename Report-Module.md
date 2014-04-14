@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Jose García</td>
   </tr>
   <tr>
-      <td>Status</td><td>In Progress</td>
+      <td>Status</td><td>Proposed for voting (14 April 2014)</td>
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
