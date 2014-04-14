@@ -1,0 +1,38 @@
+# Bolsena 2014 - draft agenda
+
+For the 7th time, the  [Bolsena OSGeo Hacking Event](http://wiki.osgeo.org/wiki/Bolsena_Code_Sprint_2014) is taking place. This page lists some ideas that can be discussed within the [GeoNetwork](http://geonetwork-opensource.org/) faction.
+
+Please add any idea you have here !
+
+## Code Sprint Proposals
+
+### Optimisation of build process
+
+The actual complete build with `mvn clean install` takes about 13 minutes in a quite new computer (2013) with an SSD drive. For sure can be deferred the complete build to do it only before pushing the changes to git, but anyway such amount of time to build looks no much agile.
+
+Should be good to work in possible optimisations of the build process.
+
+## Presentations
+
+## Progress reports
+
+## Where we Are
+
+## TODO This week
+
+## Future Direction
+
+### Define a plugable architecture for new features
+
+For now the development of a new features usually involves adding/changing code to several modules, create service definitions in web module, etc.
+
+I hope we can work part of the time in Bolsena on defining the requirements for a plugable architecture, where developers can create a new module with services/domain/security rules/web resources/etc. that can be package and deployed in a GeoNetwork instance.
+
+This will require some changes to analyse:
+
+1. Change services to Spring MVC: this should facilitate the definition of new services, without explicit declaration in `config-XXXX.xml` files.
+1. Adding new concepts like Metadata listeners for metadata operations like update, create, delete, indexing, etc. so new code can add a new listener instead of requiring to update the `DataManager` class. 
+1. Deployment of web resources.
+
+Also an advantage of this can be not really requiring to commit all the code in the core branch, but having them as optional modules, making the distribution and maintenance lighter (module creator should be responsible to maintain it).
+
