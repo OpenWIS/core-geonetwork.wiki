@@ -12,7 +12,7 @@
       <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/436">https://github.com/geonetwork/core-geonetwork/issues/436</a></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">coming soon</td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/449">https://github.com/geonetwork/core-geonetwork/pull/449</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Ontario Ministry of Natural Resources (OMNR)</td>
@@ -188,7 +188,8 @@ admin,Doe,John,admin@mail.com,Administrator,5e05356d-db78-42a8-9d7f-ff49024fc045
 
 
 # Voting History
- * Vote Proposed: TBA
+ * Vote Proposed: 14 april 2014
+
   *
   *
 
