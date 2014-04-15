@@ -9,7 +9,7 @@
   </tr>
   <tr>
       <td>Resources</td><td>Available</td>
-      <td>Ticket #</td><td>See PR</td>
+      <td>Ticket #</td><td>See https://github.com/geonetwork/core-geonetwork/pull/454</td>
   </tr>
   <tr>
       <td>Source code</td><td colspan="3">https://github.com/fxprunayre/core-geonetwork/tree/feature/extend-privileges-filter</td>
@@ -72,6 +72,7 @@ The filters are applied in XMLSerializer according to user privileges.
 
 Note: like current implementation it does not filter information returned by the search services. It only applies filters when user access a record in view mode, xml, csw, ...
 
+Also fix: https://github.com/geonetwork/core-geonetwork/issues/451
 
 # Proposal Type:
 
