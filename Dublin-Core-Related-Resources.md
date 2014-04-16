@@ -1,7 +1,7 @@
 <table>
   <tr>
       <td>Date</td><td>Apr 14 2014</td>
-      <td>Contacts</td><td>Jose García</td>
+      <td>Contacts</td><td>Jose García, Juan Luis Rodríguez</td>
   </tr>
   <tr>
       <td>Status</td><td>In Progress</td>
@@ -9,7 +9,7 @@
   </tr>
   <tr>
       <td>Resources</td><td>coming soon</td>
-      <td>Ticket #</td><td></td>
+      <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/457">https://github.com/geonetwork/core-geonetwork/issues/457</a></td>
   </tr>
   <tr>
       <td>Source code</td><td colspan="3">coming soon</td>
