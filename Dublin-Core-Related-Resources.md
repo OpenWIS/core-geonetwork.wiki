@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Jose García, Juan Luis Rodríguez</td>
   </tr>
   <tr>
-      <td>Status</td><td>In Progress</td>
+      <td>Status</td><td>Proposed for voting (17 April 2014)</td>
       <td>Release</td><td> 2.12 </td>
   </tr>
   <tr>
@@ -218,7 +218,7 @@ The `upload@` prefix is processed by `dublin-core/update-fixed-info.xsl` to add 
 * Module: web-ui, web
 
 # Voting History
- * Vote Proposed: TBA
+ * Vote Proposed: 17 april 2014
   *
   *
 
