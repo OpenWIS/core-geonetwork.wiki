@@ -12,7 +12,7 @@
       <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/457">https://github.com/geonetwork/core-geonetwork/issues/457</a></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">coming soon</td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/459">https://github.com/geonetwork/core-geonetwork/pull/459</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Ontario Ministry of Natural Resources (OMNR)</td>
