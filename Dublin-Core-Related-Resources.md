@@ -29,13 +29,25 @@ Online Resources option in Dublin Core metadata editor:
 
 ![Online Resources option in Dublin Core metadata editor](https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/dublin-core-related-resources/dublin-core-related-resources-options.png)
 
+Add url online resource for Dublin Core:
+
+![Add url online resource for Dublin Core](https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/dublin-core-related-resources/dublin-core-addonlineresource-url.png):
+
+Add file online resource for Dublin Core:
+
+![Add file online resource for Dublin Core](https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/dublin-core-related-resources/dublin-core-addonlineresource-file.png)
+
 Example of online resources added to Dublin Core metadata: 
 
 ![Example of online resources added to Dublin Core metadata](https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/dublin-core-related-resources/dublin-core-related-resources-list.png)
 
+
+
 The ExtJs search interface will be extended to display the download button for Dublin Core metadata records that have referenced files.
 
 # Technical Details:
+
+## Dublin Core profile
 
 Extended the Dublin Core profile with 2 processes to add/remove the online resources:
 
@@ -50,7 +62,7 @@ Extended the Dublin Core profile with 2 processes to add/remove the online resou
 
       <dct:references>
         <xsl:choose>
-          <xsl:when test="contains($url , 'resources.get') or contains($url, 'file.disclaimer')">
+          <xsl:when test="not(starts-with($url, 'http'))">
             upload@<xsl:value-of select="$url"/>
           </xsl:when>
           <xsl:otherwise>
@@ -100,11 +112,24 @@ The `upload@` prefix is processed by `dublin-core/update-fixed-info.xsl` to add 
 * Remove online resource: `dublin-core/process/onlinesrc-remove.xsl`
 
 ```
+<xsl:stylesheet version="2.0"
+                xmlns:dct="http://purl.org/dc/terms/"
+                xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+                xmlns:geonet="http://www.fao.org/geonetwork">
+
   <xsl:param name="url"/>
+
+  <!-- Do a copy of every nodes and attributes -->
+  <xsl:template match="@*|node()">
+    <xsl:copy>
+      <xsl:apply-templates select="@*|node()"/>
+    </xsl:copy>
+  </xsl:template>
 
   <!-- Remove geonet:* elements. -->
   <xsl:template match="geonet:*|dct:references[text() = $url]"
                 priority="2"/>
+</xsl:stylesheet>
 ```
 * To display the online resources in the relations panel added `dublin-core/extract-relations.xsl`
 
@@ -137,12 +162,57 @@ The `upload@` prefix is processed by `dublin-core/update-fixed-info.xsl` to add 
   </xsl:template>
 ```
 
-* Metadata editor template `dublin-core/present/layout/layout.xsl`: hide from the editor the dct:references pointing to uploaded files
+* Metadata editor template `dublin-core/present/layout/layout.xsl`: hide from the editor the `dct:references ` pointing to uploaded files
 
 ```
   <!-- Hide from the editor the dct:references pointing to uploaded files -->
   <xsl:template mode="mode-dublin-core" priority="101" match="dct:references[starts-with(., 'http') or contains(. , 'resources.get') or contains(., 'file.disclaimer')]" />
 ```
+
+## Metadata editor customisations
+
+* Updated the setting `metadata/editor/schemaConfig` to add the `onlinesrc` category to dublin core:
+
+```
+"dublin-core":{
+  "defaultTab":"default",
+  "related":{"display":true,
+             "readonly":false,
+             "categories":["parent","onlinesrc"]
+            }
+  }
+```
+
+* The Add online resource dialog has been customised to display the fields depending on the metadata profile. 
+
+`web-ui/src/main/resources/catalog/components/metadatamanager/EditorService.js`, add the schema identifier to `gnCurrentEdit`: 
+
+```
+ angular.extend(gnCurrentEdit, {
+               isService: getInputValue('isService') == 'true',
+               isTemplate: getInputValue('template'),
+               mdLanguage: getInputValue('language'),
+               mdOtherLanguages: getInputValue('otherLanguages'),
+               showValidationErrors: getInputValue('showvalidationerrors'),
+               uuid: getInputValue('uuid'),
+               schema: getInputValue('schema'),
+```
+
+`web-ui/src/main/resources/catalog/components/edit/onlinesrc/OnlineSrcDirective.js`, add the schema identifier to the add online resource dialog scope:
+
+```
+ gnOnlinesrc.register('onlinesrc', function() {
+                scope.metadataId = gnCurrentEdit.id;
+                scope.schema = gnCurrentEdit.schema;
+```
+
+`web-ui/src/main/resources/catalog/components/edit/onlinesrc/partials/addOnlinesrc.html`, disable add online resource form fields that doesn't apply to dublin core:
+
+```
+      <!-- Name text Field -->
+      <div class="form-group" data-ng-show="mode == 'url' && schema !== 'dublin-core'">
+````
+
 # Proposal Type:
 * Type:  Editor-UI
 * Module: web-ui, web
@@ -153,4 +223,5 @@ The `upload@` prefix is processed by `dublin-core/update-fixed-info.xsl` to add 
   *
 
 # Participants
- * All
+ * Jose García
+ * Juan Luis Rodríguez
