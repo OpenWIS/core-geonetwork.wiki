@@ -4,11 +4,11 @@
       <td>Contacts</td><td>Jose García</td>
   </tr>
   <tr>
-      <td>Status</td><td>Proposed for voting (14 April 2014)</td>
+      <td>Status</td><td>Motion passed - Done</td>
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
-      <td>Resources</td><td></td>
+      <td>Resources</td><td>Available</td>
       <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/436">https://github.com/geonetwork/core-geonetwork/issues/436</a></td>
   </tr>
   <tr>
@@ -189,9 +189,7 @@ admin,Doe,John,admin@mail.com,Administrator,5e05356d-db78-42a8-9d7f-ff49024fc045
 
 # Voting History
  * Vote Proposed: 14 april 2014
-
-  *
-  *
+   * +1 Francois Prunayre, Jesse Eichar, Jeroen Ticheler, Simon Pigot, Emmanuel Tajariol (PSC)
 
 # Participants
- * All
+ * Jose García
