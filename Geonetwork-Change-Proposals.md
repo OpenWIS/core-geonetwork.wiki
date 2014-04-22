@@ -106,7 +106,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2014-04-14</td>
 		<td>2.12</td>
 		<td>Francois Prunayre / Florent Gravin</td>
-		<td>Motion passed / Done</td>
+		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/SchematronAdmin">Schematron Administration</a></td>
