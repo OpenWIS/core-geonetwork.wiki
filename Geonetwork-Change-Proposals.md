@@ -66,13 +66,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>In Progress</td>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Report-Module">Report module</a></td>
-		<td>2014-04-04</td>
-		<td>2.12</td>
-		<td>Jose García</td>
-		<td>Motion passed - Done</td>
-	</tr>
-	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ValidationReport">Validation Report</a></td>
 		<td>2014-01-28</td>
 		<td>2.12</td>
@@ -99,6 +92,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2.12</td>
 		<td>François Prunayre</td>
 		<td>In Progress</td>
+	</tr>
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Report-Module">Report module</a></td>
+		<td>2014-04-04</td>
+		<td>2.12</td>
+		<td>Jose García</td>
+		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td><a href=https://github.com/geonetwork/core-geonetwork/wiki/Custom-Privileges-Filter
