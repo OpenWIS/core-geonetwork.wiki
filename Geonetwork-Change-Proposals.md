@@ -57,16 +57,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Author(s)</th>
 		<th>Status</th>
 	</tr>
-
-
-	<tr>
-		<td><a href=https://github.com/geonetwork/core-geonetwork/wiki/Custom-Privileges-Filter
-">Custom privileges filter</a></td>
-		<td>2014-04-14</td>
-		<td>2.12</td>
-		<td>Francois Prunayre / Florent Gravin</td>
-		<td>In Progress</td>
-	</tr>
 	<tr>
 		<td><a href=https://github.com/geonetwork/core-geonetwork/wiki/Dublin-Core-Related-Resources
 ">Dublin Core Related Resources</a></td>
@@ -109,6 +99,14 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2.12</td>
 		<td>François Prunayre</td>
 		<td>In Progress</td>
+	</tr>
+	<tr>
+		<td><a href=https://github.com/geonetwork/core-geonetwork/wiki/Custom-Privileges-Filter
+">Custom privileges filter</a></td>
+		<td>2014-04-14</td>
+		<td>2.12</td>
+		<td>Francois Prunayre / Florent Gravin</td>
+		<td>Motion passed / Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/SchematronAdmin">Schematron Administration</a></td>
