@@ -1,9 +1,16 @@
 Welcome to the core-geonetwork wiki!
 
-[[Git merge/branching good practices]]
+## Proposals
 
-[[GeoNetwork Change Proposals]]
+* [[GeoNetwork Change Proposals]]
 
-[[GeoNetwork and INSPIRE event November 2013]]
+## Documentation 
 
-[[IRC Dev Meeting Logs]]
+* [GeoNetwork website](http://geonetwork-opensource.org/)
+* [[Git merge/branching good practices]]
+* [[IRC Dev Meeting Logs]]
+
+## Events 
+
+* [Bolsena 2014](https://github.com/geonetwork/core-geonetwork/wiki/Bolsena2014)
+* [[GeoNetwork and INSPIRE event November 2013]]
