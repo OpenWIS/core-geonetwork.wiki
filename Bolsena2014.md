@@ -6,6 +6,8 @@ Please add any idea you have here !
 
 ## Code Sprint Proposals
 
+* Schema configuration (easier configuration, metadata101, ...)
+
 ### GeoNetwork 3.0 stabilization
 
 The roadmap says so...
