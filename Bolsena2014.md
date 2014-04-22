@@ -7,6 +7,10 @@ Please add any idea you have here !
 ## Code Sprint Proposals
 
 * Schema configuration (easier configuration, metadata101, ...)
+* Schema / reduce number of duplicated file (eg. all translations files which are copy of the english version)
+* Cleaning:
+ * Deprecate old (admin, ...) interface ?
+* Documentation
 
 ### GeoNetwork 3.0 stabilization
 
