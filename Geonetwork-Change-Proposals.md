@@ -68,7 +68,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Dublin-Core-Related-Resources">Dublin Core Related Resources</a></td>
 		<td>2014-04-14</td>
 		<td>2.12</td>
-		<td>Jose García</td>
+		<td>Jose García/Juan Luis Rodríguez</td>
 		<td>In Progress</td>
 	</tr>
 	<tr>
