@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Jose García</td>
   </tr>
   <tr>
-      <td>Status</td><td>In Progress</td>
+      <td>Status</td><td>Proposed for voting</td>
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
@@ -12,7 +12,7 @@
       <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/471">https://github.com/geonetwork/core-geonetwork/issues/471</a></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">coming soon</td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/472">https://github.com/geonetwork/core-geonetwork/pull/472</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Ontario Ministry of Natural Resources (OMNR), Environment Canada</td>
@@ -137,7 +137,7 @@ Here is a **simplified snippet of the replacement template** to highlight the ch
 * Module: services, web-client, web
 
 # Voting History
- * Vote Proposed: TBA
+ * Vote Proposed: 24 april 2014
   *
   *
 
