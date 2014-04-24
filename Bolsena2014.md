@@ -22,6 +22,9 @@ The actual complete build with `mvn clean install` takes about 13 minutes in a q
 
 Should be good to work in possible optimisations of the build process.
 
+### Continuous integration system 
+
+Discuss to use Travis (https://travis-ci.org/) or similar continuous integration system for GeoNetwork.
 ## Presentations
 
 ## Progress reports
