@@ -11,6 +11,7 @@ Please add any idea you have here !
 * Cleaning:
  * Deprecate old (admin, ...) interface ?
 * Documentation
+* 2.10.4 release?
 
 ### GeoNetwork 3.0 stabilization
 
