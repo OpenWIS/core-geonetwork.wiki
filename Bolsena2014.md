@@ -29,6 +29,11 @@ Should be good to work in possible optimisations of the build process.
 Discuss to use Travis (https://travis-ci.org/) or similar continuous integration system for GeoNetwork.
 ## Presentations
 
+ * Spring MVC
+ * Tufts Harvester ¿and Metadata Editor?
+ * Workflow EC
+ * Tufts Search Interface
+
 ## Progress reports
 
 ## Where we Are
