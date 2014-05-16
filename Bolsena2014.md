@@ -6,6 +6,7 @@ Please add any idea you have here !
 
 ## Code Sprint Proposals
 
+* Spring MVC merge (María)
 * Schema configuration (easier configuration, metadata101, ...)
 * Schema / reduce number of duplicated file (eg. all translations files which are copy of the english version)
 * Cleaning:
@@ -44,7 +45,7 @@ I hope we can work part of the time in Bolsena on defining the requirements for 
 
 This will require some changes to analyse:
 
-1. Change services to Spring MVC: this should facilitate the definition of new services, without explicit declaration in `config-XXXX.xml` files.
+1. Change services to Spring MVC: this should facilitate the definition of new services, without explicit declaration in `config-XXXX.xml` files. (María merge)
 1. Adding new concepts like Metadata listeners for metadata operations like update, create, delete, indexing, etc. so new code can add a new listener instead of requiring to update the `DataManager` class. 
 1. Deployment of web resources.
 
