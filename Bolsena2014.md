@@ -6,7 +6,7 @@ Please add any idea you have here !
 
 ## Code Sprint Proposals
 
-* Spring MVC merge (María)
+* Discussions/Presentations on new and planned developments
 * Schema configuration (easier configuration, metadata101, ...)
 * Schema / reduce number of duplicated file (eg. all translations files which are copy of the english version)
 * Cleaning:
