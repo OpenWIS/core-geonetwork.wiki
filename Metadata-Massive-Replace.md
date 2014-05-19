@@ -1,7 +1,7 @@
 <table>
   <tr>
       <td>Date</td><td>Apr 22 2014</td>
-      <td>Contacts</td><td>Jose García</td>
+      <td>Contacts</td><td>Jose García/Juan Luis Rodríguez</td>
   </tr>
   <tr>
       <td>Status</td><td>Proposed for voting</td>
@@ -25,6 +25,8 @@ This proposal adds a new feature to apply a massive replacement process in the c
 
 The user can select a set of metadata records and define the replacements to apply from a predefined list of fields classified in sections:
 
+## ExtJS widgets UI
+
 ![Metadata massive replace menu entry](https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/metadata-massive-replace/metadata-massive-replace-menu.png)
 
 ![Metadata massive replace form](https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/metadata-massive-replace/metadata-massive-replace-form.png)
@@ -36,11 +38,20 @@ The feature allows to test the replacements before applying them, getting a repo
 
 Other approach for massive update can be to use XLinks to reference contacts and other sections in the metadata that can require massive updates for example if a phone number changes or the responsible of the metadata leaves the organisation, but not always is an option for users to use XLinks.
 
+## AngularJS UI
+
+The Massive replacements have been integrated in the Administration panel, in Tools > Batch process:
+
+![Metadata massive replace form - Angular UI]
+(https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/metadata-massive-replace/metadata-massive-replace-form-angularui.png)
+
+The feature works as described in the previous section for the ExtJS widgets UI.
+
 # Technical Details:
 
-## User interface
+## ExtJS widgets UI
 
-The list of fields to replace is defined in a translations file using this format (field key, field label):
+The list of fields to replace is defined in a translations file using this format (field key, field label). These elements are used to build the user interface:
 
 ```
  <section id="Metadata">
@@ -58,6 +69,99 @@ The list of fields to replace is defined in a translations file using this forma
  </section>
 ```
 
+## AngularUI
+
+`web-ui/src/main/resources/catalog/config/batch-process-cfg.json`
+
+Added a new property `type` with these possible values:
+
+* fixed-params: value used for existing processes.
+
+```
+{
+    "key": "contact-updater",
+    "type": "fixed-params",
+    "params": [
+        {"name": "emailToSearch", "value": "", "type": "email"},
+        {"name": "contactAsXML", "value": "", "type": "textarea"}
+    ]
+}
+```
+
+* template: value used for the batch replacement process. This value allows to configure the templates that handle the UI for the process.
+
+```
+{
+    "key": "batch-replacer",
+    "type": "template",
+    "template": "../../catalog/templates/admin/tools/batch-replacer.html",
+    "reportTemplate": "../../catalog/templates/admin/tools/batch-replacer-report.html"
+}
+```
+
+`web-ui/src/main/resources/catalog/templates/admin/tools/batch.html`: Added code to handle the processes with custom templates:
+
+```
+<!-- Render the process UI -->
+<div data-ng-switch="selectedProcess.type">
+    <!-- fixed-params: render the parameters defined for the process -->
+	<div data-ng-switch-when="fixed-params">
+		<div data-ng-repeat="p in selectedProcess.params track by $index" data-ng-switch=""
+  			data-on="p.type" class="form-group">
+  			... 
+  		</div>
+  	</div>
+  	
+  	<!-- Render the template with the process UI --> 
+  	<div data-ng-switch-when="template">
+		<div data-ng-include="selectedProcess.template">
+		</div>
+  	</div>
+</div> 
+
+<!-- Render of the process report -->
+<div data-ng-switch="selectedProcess.type">
+    <div class="col-lg-12" data-ng-hide="!processing && !processReport" id="gn-batch-process-report" data-ng-switch-when="fixed-params">
+    	...
+    </div>
+    
+    <div data-ng-switch-when="template">
+      <div data-ng-include="selectedProcess.reportTemplate">
+      </div>
+	</div>
+</div>
+```
+
+`web-ui/src/main/resources/catalog/js/admin/AdminToolsController.js`: Defines the packages/elements for the replacements. 
+
+```
+$scope.batchReplacerGroups = {
+        "metadata": {
+            "elements": [
+              "id.contact.individualName",
+             ...
+        "data-identification": {
+            "elements": [
+              "id.dataid.abstract",
+              "id.dataid.purpose",
+              "id.dataid.keyword",
+              ...
+```
+
+Translations for the different packages/elements are defined in the translation files: `web-ui/src/main/resources/catalog/locales/en-admin.json`
+
+```
+    "batchreplacer-section-metadata": "Metadata",
+    "batchreplacer-section-data-identification": "Data Identification",
+    "batchreplacer-section-service-identification": "Service Identification",
+    "batchreplacer-section-maintenance-information": "Maintenance Information",
+    "batchreplacer-section-content-information": "Content Information",
+    "batchreplacer-section-distribution-information": "Distribution Information",
+
+    "batchreplacer-el-id.contact.individualName": "Contact > Individual Name",
+    "batchreplacer-el-id.contact.organisationName": "Contact > Organization Name",
+    "batchreplacer-el-id.contact.voicePhone": "Contact > Voice phone",
+```
 ## Replacement process
 
 In the iso19139 schema has been added a xslt ```massive-content-update.xsl``` in the ```process``` folder. This xslt receives an xml content with the list of replacements and applies it to the selected metadata:
@@ -143,3 +247,4 @@ Here is a **simplified snippet of the replacement template** to highlight the ch
 
 # Participants
  * Jose García
+ * Juan Luis Rodríguez
