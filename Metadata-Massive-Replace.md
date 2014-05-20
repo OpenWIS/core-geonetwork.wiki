@@ -45,6 +45,9 @@ The Massive replacements have been integrated in the Administration panel, in To
 ![Metadata massive replace form - Angular UI]
 (https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/metadata-massive-replace/metadata-massive-replace-form-angularui.png)
 
+![Metadata massive replace report - Angular UI]
+(https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/metadata-massive-replace/metadata-massive-replace-report-angularui.png)
+
 The feature works as described in the previous section for the ExtJS widgets UI.
 
 # Technical Details:
