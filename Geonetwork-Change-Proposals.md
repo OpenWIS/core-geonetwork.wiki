@@ -61,8 +61,8 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Massive-Replace">Metadata Massive Replace</a></td>
 		<td>2014-04-22</td>
 		<td>2.12</td>
-		<td>Jose García</td>
-		<td>Proposed for voting</td>
+		<td>Jose García/Juan Luis Rodríguez</td>
+		<td>Motion passed / Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Dublin-Core-Related-Resources">Dublin Core Related Resources</a></td>
