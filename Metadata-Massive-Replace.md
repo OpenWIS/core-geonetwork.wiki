@@ -4,11 +4,11 @@
       <td>Contacts</td><td>Jose García/Juan Luis Rodríguez</td>
   </tr>
   <tr>
-      <td>Status</td><td>Proposed for voting</td>
+      <td>Status</td><td>Motion passed / Done</td>
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
-      <td>Resources</td><td>coming soon</td>
+      <td>Resources</td><td>Available</td>
       <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/471">https://github.com/geonetwork/core-geonetwork/issues/471</a></td>
   </tr>
   <tr>
