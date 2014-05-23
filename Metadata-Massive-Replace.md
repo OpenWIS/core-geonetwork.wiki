@@ -245,8 +245,8 @@ Here is a **simplified snippet of the replacement template** to highlight the ch
 
 # Voting History
  * Vote Proposed: 24 april 2014
-  *
-  *
+  * +1 from Patrizia, Francois, Jose
+
 
 # Participants
  * Jose García
