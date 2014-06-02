@@ -15,6 +15,7 @@ Please add any idea you have here !
 * Solve Lucene concurrent use (Jose, Jesse)
 * User interface (Florent, ?)
 
+
 ### GeoNetwork 3.0 stabilization
 
 The roadmap says so... (see https://docs.google.com/spreadsheet/ccc?key=0AuAoDzvFLYB8dGJkREo1YURfdnhpeG1CazZqb3ZsMGc&usp=sharing)
