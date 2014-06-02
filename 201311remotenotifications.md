@@ -6,3 +6,5 @@ This service allows an administrator to configure a server that will be notified
 
 #Interest
 Michael
+
+Jose to investigate and possibly migrate to Angular.js
