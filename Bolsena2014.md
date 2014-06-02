@@ -13,7 +13,7 @@ Please add any idea you have here !
 * Documentation (Jean, Patrizia, Francois)
 * Release 2.10.4 (Simon, ?)
 * Solve Lucene concurrent use (Jose, Jesse)
-* User interface (Florent)
+* User interface (Florent, ?)
 
 ### GeoNetwork 3.0 stabilization
 
