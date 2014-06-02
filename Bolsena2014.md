@@ -9,7 +9,7 @@ Please add any idea you have here !
 * Discussions/Presentations on new and planned developments - plenary or GN only sessions (All)
 * Schema configuration (easier configuration, metadata101, define structure ...) (Maria, Simon, Francois)
  * Schema / reduce number of duplicated file (eg. all translations files which are copy of the english version)
-* Cleaning / Deprecate old (admin, ...) interface & Spring MVC ? (Maria, Jesse, Pierre, Francois)
+* Cleaning / Deprecate old (admin, ...) interface & Spring MVC ? (Maria, Jesse, Pierre, Paul, Francois)
 * Documentation (Jean, Patrizia, Francois)
 * Release 2.10.4 (Simon, ?)
 * Solve Lucene concurrent use (Jose, Jesse)
@@ -17,7 +17,7 @@ Please add any idea you have here !
 
 ### GeoNetwork 3.0 stabilization
 
-The roadmap says so...
+The roadmap says so... (see https://docs.google.com/spreadsheet/ccc?key=0AuAoDzvFLYB8dGJkREo1YURfdnhpeG1CazZqb3ZsMGc&usp=sharing)
 
 ### Optimisation of build process
 
@@ -57,4 +57,3 @@ This will require some changes to analyse:
 1. Deployment of web resources.
 
 Also an advantage of this can be not really requiring to commit all the code in the core branch, but having them as optional modules, making the distribution and maintenance lighter (module creator should be responsible to maintain it).
-
