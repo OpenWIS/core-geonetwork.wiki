@@ -1,3 +1,5 @@
+Jesse to make one sample how translation will be done using transifex.
+
 ## User interface translations facilities
 
 Right now, GeoNetwork language files are manually handled, which means that new string translations sometimes get lost on less used languages. 
