@@ -6,13 +6,14 @@ Please add any idea you have here !
 
 ## Code Sprint Proposals
 
-* Discussions/Presentations on new and planned developments
+* Discussions/Presentations on new and planned developments - plenary or GN only sessions (All)
 * Schema configuration (easier configuration, metadata101, define structure ...) (Maria, Simon, Francois)
  * Schema / reduce number of duplicated file (eg. all translations files which are copy of the english version)
 * Cleaning / Deprecate old (admin, ...) interface & Spring MVC ? (Maria, Jesse, Pierre, Francois)
 * Documentation (Jean, Patrizia, Francois)
-* 2.10.4 release?
-* Solve Lucene concurrent use
+* Release 2.10.4 (Simon, ?)
+* Solve Lucene concurrent use (Jose, Jesse)
+* User interface (Florent)
 
 ### GeoNetwork 3.0 stabilization
 
