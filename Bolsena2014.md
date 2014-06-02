@@ -14,6 +14,7 @@ Please add any idea you have here !
 * Release 2.10.4 (Simon, ?)
 * Solve Lucene concurrent use (Jose, Jesse)
 * User interface (Florent, ?)
+* Testing / Travis (Juan Luis)
 
 
 ### GeoNetwork 3.0 stabilization
