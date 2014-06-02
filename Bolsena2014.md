@@ -34,6 +34,7 @@ Discuss to use Travis (https://travis-ci.org/) or similar continuous integration
  * Tufts Harvester ¿and Metadata Editor?
  * Workflow EC
  * Tufts Search Interface
+ * ISO19115-3 (Francois)
 
 ## Progress reports
 
