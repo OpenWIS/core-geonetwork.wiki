@@ -61,7 +61,7 @@ Registering a new node is a 2 steps process. First declare the new node in web.x
 </servlet-mapping>
 ```
 
-Then define its configuration in config-node/<node_id>.xml. The configuration defines:
+Then define its configuration in config-node/{{node_id}}.xml. The configuration defines:
 * the node identifier (and if the node is the default one)
 * the db connection to use
 
