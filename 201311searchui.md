@@ -78,8 +78,11 @@ http://cartodb.com is a portal application with advanced visualization options f
 
 
 
+_Other examples_
 
-
+* http://diffusion.shom.fr/produits.html
+* https://donneespubliques.meteofrance.fr/?fond=rubrique
+* http://smartdata.grandlyon.com/
 
 
 
