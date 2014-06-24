@@ -37,6 +37,14 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Author(s)</th>
 		<th>Status</th>
 	</tr>
+<tr>
+<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/community-module">Community module</a></td>
+		<td>2014-06-23</td>
+		<td>future</td>
+		<td>Paul van Genuchten</td>
+		<td></td>
+</tr>
+
 	<tr>
 		<td></td>
 		<td></td>
