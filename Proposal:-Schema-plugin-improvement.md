@@ -32,7 +32,23 @@ Those changes will be required to add the ISO19115-3 plugin (https://github.com/
 
 # Technical Details:
 
+A new maven module named "schemas" is added. The following child modules are defined:
+* schema-core (depending on common): Define SchemaPlugin abstract class
+* one module for each schema plugin.
 
+![The schema module](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWWFV6bFlmY0lDRFk)
+
+Each schema plugin are migrated to a maven module having the following structure: 
+
+![A schema plugin in the module](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWUnd1NTk0QUtWSGc)
+
+The schema plugin bean is optional and needs to be defined only if the plugin support features like association of resources, multilingualism ...
+
+When running the application using mvn jetty:run use the following to update schema to the running web application:
+```
+cd web
+mvn process-resources
+```
 
 
 # Proposal Type:
