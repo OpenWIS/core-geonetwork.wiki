@@ -1,23 +1,9 @@
-Proposed New Functionailty
-==========================
+# Overview
 
-Overview
---------
+This proposal adds facet grouping support to the GeoNetwork search API.
 
-Vocab Extract
---------------
+The user can select a set of metadata records and define the replacements to apply from a predefined list of fields classified in sections:
 
-![Vocab Extract](images/vocabextract.png)
-
-Classification Indexing
------------------------
-
-![Vocab Extract](images/classificationindexing.png)
-
-Faceted search/Drilldown
-------------------------
-
-![Vocab Extract](images/facetedsearch.png)
 
 ### Lucene Index Configuration
 
