@@ -12,7 +12,9 @@
       <td>Ticket #</td><td></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">https://github.com/fxprunayre/core-geonetwork/tree/improvement/schema-plugin-bean</td>
+      <td>Source code</td><td colspan="3">
+<a href="https://github.com/fxprunayre/core-geonetwork/tree/improvement/schema-plugin-bean">https://github.com/fxprunayre/core-geonetwork/tree/improvement/schema-plugin-bean</a>
+</td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Wallonia region (metawal)</td>
@@ -23,7 +25,7 @@
 
 Currently, schema plugins are deployed in a GeoNetwork node by copying the folder in the schema_plugins directory. Therefore, some parts of the application expect to mainly deal with ISO19139 or ISO19139 profiles. Current schema plugin architecture cover most of the needs (viewing, editing, indexing, processing of metadata records) but some other aspects need improvements (eg. search for relations, multilingualism).
 
-The current proposal add a Java bean for each schema plugins which will take care of some actions on the metadata which are currently only working with ISO19139 and are not pluggable with the current mechanism. This covers:
+**The current proposal add a Java bean for each schema plugins which will take care of some actions on the metadata which are currently only working with ISO19139 and are not pluggable with the current mechanism**. This covers:
 * search for relation (https://github.com/geonetwork/core-geonetwork/blob/develop/services/src/main/java/org/fao/geonet/guiservices/metadata/GetRelated.java#L209)
 * multilingual editing (https://github.com/geonetwork/core-geonetwork/blob/develop/services/src/main/java/org/fao/geonet/services/metadata/EditUtils.java#L290)
 
