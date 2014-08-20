@@ -12,7 +12,7 @@
       <td>Ticket #</td><td></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3"></td>
+      <td>Source code</td><td colspan="3">https://github.com/fxprunayre/core-geonetwork/tree/improvement/schema-plugin-bean</td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Wallonia region (metawal)</td>
@@ -21,20 +21,20 @@
 
 # Overview
 
-Currently, schema plugin are deployed in a GeoNetwork instance by copying the folder in the schema_plugins directory. Therefore, some parts of the application expect to mainly deal with ISO19139 or ISO19139 profiles. Current schema plugin architecture cover viewing, editing, indexing, processing of metadata records but some other aspects need improvements.
+Currently, schema plugins are deployed in a GeoNetwork node by copying the folder in the schema_plugins directory. Therefore, some parts of the application expect to mainly deal with ISO19139 or ISO19139 profiles. Current schema plugin architecture cover most of the needs (viewing, editing, indexing, processing of metadata records) but some other aspects need improvements (eg. search for relations, multilingualism).
 
-The current proposal add a Java bean for each schema plugin which will take care of some actions on the metadata which are currently only working with ISO19139 and are not pluggable with the current mechanism. This covers:
+The current proposal add a Java bean for each schema plugins which will take care of some actions on the metadata which are currently only working with ISO19139 and are not pluggable with the current mechanism. This covers:
 * search for relation (https://github.com/geonetwork/core-geonetwork/blob/develop/services/src/main/java/org/fao/geonet/guiservices/metadata/GetRelated.java#L209)
 * multilingual editing (https://github.com/geonetwork/core-geonetwork/blob/develop/services/src/main/java/org/fao/geonet/services/metadata/EditUtils.java#L290)
 
-Those changes will be required to add the ISO19115-3 plugin (https://github.com/geonetwork/schema-plugins/tree/master/iso19115-3).
+**Those changes will be required to add the ISO19115-3 plugin** (https://github.com/geonetwork/schema-plugins/tree/master/iso19115-3).
 
 
 # Technical Details:
 
 A new maven module named "schemas" is added. The following child modules are defined:
 * schema-core (depending on common): Define SchemaPlugin abstract class
-* one module for each schema plugin.
+* one module for each schema plugins.
 
 ![The schema module](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWWFV6bFlmY0lDRFk)
 
@@ -44,6 +44,13 @@ Each schema plugin are migrated to a maven module having the following structure
 
 The schema plugin bean is optional and needs to be defined only if the plugin support features like association of resources, multilingualism ...
 
+To register a new schema to the build:
+* create the maven module (and the optional bean)
+* register it in the web module:
+ * in the copy-schemas execution https://github.com/fxprunayre/core-geonetwork/blob/improvement/schema-plugin-bean/web/pom.xml#L537
+ * (optional) as a dependency (https://github.com/fxprunayre/core-geonetwork/blob/improvement/schema-plugin-bean/web/pom.xml#L460) if the schema as a bean to be loaded.
+
+
 When running the application using mvn jetty:run use the following to update schema to the running web application:
 ```
 cd web
@@ -52,8 +59,8 @@ mvn process-resources
 
 
 # Proposal Type:
-* Type: 
-* Module:
+* Type: architecture
+* Module: schema plugins
 
 # Voting History
  * Vote Proposed: TBA
