@@ -48,8 +48,20 @@ Each schema plugin are migrated to a maven module having the following structure
 
 The schema plugin bean is optional and needs to be defined only if the plugin support features like association of resources, multilingualism ...
 
+For example, ISO19139 bean implements both MultilingualSchemaPlugin and AssociatedResourcesSchemaPlugin interface, and dublin core only implement AssociatedResourcesSchemaPlugin. 
+
+![A schema plugin classes and interface](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWcl91LWQ0cE5lWUU)
+
+
+The following approach can be used When user need to check if the plugin support an interface (eg. https://github.com/fxprunayre/core-geonetwork/blob/improvement/schema-plugin-bean/services/src/main/java/org/fao/geonet/services/metadata/EditUtils.java#L310):
+```
+SchemaPlugin schemaPlugin = SchemaManager.getSchemaPlugin(context, "iso19139");
+if (schemaPlugin instanceof MultilingualSchemaPlugin) {
+```
+
+
 To register a new schema to the build:
-* create the maven module (and the optional bean)
+* create the maven module (and the optional bean configuration https://github.com/fxprunayre/core-geonetwork/blob/improvement/schema-plugin-bean/schemas/iso19139/src/main/resources/config-spring-geonetwork.xml)
 * register it in the web module:
  * in the copy-schemas execution https://github.com/fxprunayre/core-geonetwork/blob/improvement/schema-plugin-bean/web/pom.xml#L537
  * (optional) as a dependency (https://github.com/fxprunayre/core-geonetwork/blob/improvement/schema-plugin-bean/web/pom.xml#L460) if the schema as a bean to be loaded.
@@ -65,6 +77,8 @@ mvn process-resources
 # Proposal Type:
 * Type: architecture
 * Module: schema plugins
+* Discussion on the ML: http://osgeo-org.1560.x6.nabble.com/Schema-plugin-changes-td5157329.html
+
 
 # Voting History
  * Vote Proposed: TBA
