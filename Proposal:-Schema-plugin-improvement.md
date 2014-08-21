@@ -83,6 +83,7 @@ Schema plugins migrated to the new structure:
  * iso19139
 * schema-plugins repository
  * iso19115-1
+ * iso19135
 
 In this proposal, the following changes to the schema-plugins repository (https://github.com/geonetwork/schema-plugins) should be applied:
 * create a 2.10.x branch in order to preserve current schema structure working with 2.10.x series
