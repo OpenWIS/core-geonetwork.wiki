@@ -85,5 +85,12 @@ mvn process-resources
   *
   *
 
+# Future improvements
+
+Other area of the application could also benefit of this change but require more work:
+* MCP profiles use custom creative commons licensing
+* CSW typenames/output schema parameter may be defined per schema
+
+
 # Participants
  * All
