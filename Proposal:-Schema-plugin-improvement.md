@@ -73,6 +73,19 @@ cd web
 mvn process-resources
 ```
 
+Schema plugins migrated to the new structure:
+* core-geonetwork repository (all)
+ * csw-record
+ * dublin-core
+ * fgdc-std
+ * iso19115
+ * iso19110
+ * iso19139
+* schema-plugins repository
+ * iso19115-1
+
+
+
 
 # Proposal Type:
 * Type: architecture
