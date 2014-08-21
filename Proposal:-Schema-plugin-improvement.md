@@ -84,6 +84,11 @@ Schema plugins migrated to the new structure:
 * schema-plugins repository
  * iso19115-1
 
+In this proposal, the following changes to the schema-plugins repository (https://github.com/geonetwork/schema-plugins) should be applied:
+* create a 2.10.x branch in order to preserve current schema structure working with 2.10.x series
+* rename master branch to develop (to have same naming as in core-geonetwork repository)
+* in develop branch, remove the first draft implementation of iso19115-1 (https://github.com/geonetwork/schema-plugins/tree/master/iso19115-1-2013) - iso19115-3 replace it
+* 
 
 
 
@@ -103,6 +108,8 @@ Schema plugins migrated to the new structure:
 Other area of the application could also benefit of this change but require more work:
 * MCP profiles use custom creative commons licensing
 * CSW typenames/output schema parameter may be defined per schema
+* Dynamic loading of schema are not supported for schema having a bean (require to load a JAR after schema upload)
+
 
 
 # Participants
