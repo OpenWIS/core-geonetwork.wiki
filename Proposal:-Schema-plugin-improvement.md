@@ -82,7 +82,7 @@ Schema plugins migrated to the new structure:
  * iso19110
  * iso19139
 * schema-plugins repository
- * iso19115-1
+ * iso19115-3
  * iso19135
 
 In this proposal, the following changes to the schema-plugins repository (https://github.com/geonetwork/schema-plugins) should be applied:
