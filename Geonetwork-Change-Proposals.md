@@ -95,7 +95,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 	</tr>
 
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ProposalSchemaPlugins">Schema plugin improvement</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal:-Schema-plugin-improvement">Schema plugin improvement</a></td>
 		<td>2014-08-20</td>
 		<td>2.12</td>
 		<td>François Prunayre</td>
