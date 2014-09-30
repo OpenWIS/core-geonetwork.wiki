@@ -22,17 +22,28 @@ For optimal accessibility we better introduce a no-javascript interface besides 
 # Technical Details:
 
 A set of url's is defined that manage display of the relevant items
-/geonetwork/home 
-/geonetwork/advanced (advanced search form)
-/geonetwork/browse (search results)
-/geonetwork/metadata/{acronym} (display metadata)
-/geonetwork/map/{acronym}/{layer} (view a layer on a map)
-/geonetwork/group/{acronym} (show group page) (and/or organisation)
-/geonetwork/user/{username} (show user page) (and/or contactpoint)
-/geonetwork/feedback/{acronym}
-/geonetwork/login
-/geonetwork/register 
-/geonetwork/restorepassword 
+
+`/geonetwork/home `
+
+`/geonetwork/advanced (advanced search form)`
+
+`/geonetwork/browse (search results)`
+
+`/geonetwork/metadata/{acronym} (display metadata)`
+
+`/geonetwork/map/{acronym}/{layer} (view a layer on a map)`
+
+`/geonetwork/group/{groupname} (show group page) (and/or organisation)`
+
+`/geonetwork/user/{username} (show user page) (and/or contactpoint)`
+
+`/geonetwork/feedback/{acronym}`
+
+`/geonetwork/login`
+
+`/geonetwork/register `
+
+`/geonetwork/restorepassword `
 
 Language is initially defined by header: accept-language but override by a query/post parameter.
 The use of acronym (in stead of uuid) for dataset-identifier in url is based on web best practices, this probably needs a separate change proposal though.
