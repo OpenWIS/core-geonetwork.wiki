@@ -48,7 +48,7 @@ A set of url's is defined that manage display of the relevant items
 Language is initially defined by header: accept-language but override by a query/post parameter.
 The use of acronym (in stead of uuid) for dataset-identifier in url is based on web best practices, this probably needs a separate change proposal though.
 
-We have implemented the current version using xslt (is this still available in 2.12?). It would be interesting to research if over time we can use some of the angular-templates and render them serverside. In the xslt folder a folder 'skins' is created in which a default skin is defined. This skin can by overriden by duplicating the default skin folder. The default skin is based on Bootstrap css. Some javascript is used for layout optimisation, but it is validated that the javascript degrades well in no-javascript browsers.
+We have implemented the current version using xslt (is this still available in 2.12?). It would be interesting to research if over time we can use some of the angular-templates and render them serverside. In the xslt folder a folder 'skins' is created in which a default skin is defined. This skin can by overriden by duplicating the default skin folder. The default skin will be based on Bootstrap css. For EC we have a skin based on http://wet-boew.github.io, which facilitates WCAG compatibility. Some javascript is used for layout optimisation, but it is validated that the javascript degrades well in no-javascript browsers.
 
 The geonetwork homepage can detect with <noscript> (or with javascript to detect <IE9) if scripting is available and if not offer a user a link to the no-javascript interface. Administrators should also be ale to set the no-javascript interface as default (redirect).
 
