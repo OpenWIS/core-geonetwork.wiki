@@ -77,7 +77,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2014-01-28</td>
 		<td>2.12</td>
 		<td>Jesse Eichar</td>
-		<td>Motion Passed - Done</td>
+		<td>In Progress</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Spring-MVC">Spring MVC</a></td>
