@@ -34,6 +34,7 @@ Resources on formatters:
 
 * [Geonetwork Formatter Documentation](http://www.geonetwork-opensource.org/manuals/2.8.0/eng/users/managing_metadata/formatter/index.html)
 * [Formatter Java comments](https://github.com/geonetwork/core-geonetwork/blob/develop/services/src/main/java/org/fao/geonet/services/metadata/format/Format.java#L47)
+[Original Formatter Proposal](http://trac.osgeo.org/geonetwork/wiki/CustomFormatting)
 
 # Technical Details:
 
