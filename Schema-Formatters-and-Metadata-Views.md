@@ -75,11 +75,15 @@ For parsing the metadata the [Groovy XmlSlurper](http://groovy.codehaus.org/Read
 The following is a simple example of a formatter. Remember `view.groovy` files are script so all programming techniques apply (if, when, methods, classes).
 
 ```groovy
+import org.opengis.metadata.quality.DataQuality
+
 // the handlers.roots method allows you to select the elements in the document where the recursive processing
 // of the xml should begin.  If this is not present then there will be a single root which is
 // root element of the metadata.
 // The strings in the roots method are XPath selectors as take by org.fao.geonet.utils.Xml#selectNodes()
-// All nodes selected by the selectors will be the root nodes 
+// All nodes selected by the selectors will be the root nodes
+//
+// the method roots will set the roots, the method root will add to the existing roots
 handlers.roots ('gmd:identificationInfo/*', 'gmd:distributionInfo//*[gco:CharacterString]')
 
 // According to Groovy the brackets in a method call are optional (in many cases) so roots can be written:
@@ -96,7 +100,11 @@ handlers.root 'gmd:DataQuality'
 // as mentioned above a handle function can return a string, file or XML
 // in the case below it returns a string which will be parsed into XML
 // groovy has multi-line strings with interpolation (see below)
-handlers.add 'gmd:abstract' { el -> 
+//
+// exact name have a default priority of 1 where as matchers that use functions to do the matching have a priority of 0
+// the matchers are checked to see if they are applied first by priority and then in the order that they are defined.
+
+handlers.add 'gmd:abstract' { el ->
     // Don't need a return because last expression of a function is 
     // always returned in groovy
     """<p>
@@ -104,6 +112,21 @@ handlers.add 'gmd:abstract' { el ->
          <span class="value">${el.'gco:CharacterString'.text()}</span>
        </p>"""
 }
+
+// In addition to matching an element name exactly a regexp can be used for the matching
+// Like Javascript regular expression in groovy start and end with /
+handlers.add /...:name/ { el ->
+    """<p>
+         <span class="label">${translate(el.name())}</span>
+         <span class="value">${el.'gco:CharacterString'.text()}</span>
+       </p>"""
+}
+
+// it is also possible to match on the path of the node.  When matching against a path the path separator is
+// > instead of / because / is the terminator of a regular expression in Groovy
+// The function in this case turns a static method in the class GroovySharedFunctions into a function (done by the & operator)
+// and passes that function as the handler.
+handlers.withPath /gmd:identificationInfo>.*extent/ Iso19139Functions.&handleExtent
 
 // Methods can be defined which can used anywhere in the script.
 // This method will take an element which has gco:CharacterString and/or gmd:PT_FreeText
@@ -125,8 +148,8 @@ def isoText = { el ->
 // passed in.  You can either simply use it in the function or define a parameter like el ->
 handlers.add {el -> el.'**'.find{it.name() == 'gmd:PT_FreeText'}} { el, html ->
     html.p {
-      span ('class' : 'label', translate(el.name())) // translate is a method provided by framework
-      span ('class' : 'value', isoText(el))
+        span ('class' : 'label', translate(el.name())) // translate is a method provided by framework
+        span ('class' : 'value', isoText(el))
     }
 }
 
@@ -142,7 +165,7 @@ handlers.add select: { it.name().children.size > 0 }, priority: 10, processChild
     // (UTF-8 by default) and all parts of the file with the pattern: ${key} will be replaced with the
     // the value in the replacement map.  So in this example ${label} will be replaced with the 
     // translated node name and ${children} will be replaced with the children XML.
-    handlers.fileResult("block.html", [label: translate(el.name()), children: children]) 
+    handlers.fileResult("block.html", [label: translate(el.name()), children: children])
 }
 ```
 **Groovy Strings**
