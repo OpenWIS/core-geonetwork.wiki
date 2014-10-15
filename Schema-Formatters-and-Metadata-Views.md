@@ -1,14 +1,14 @@
 <table>
   <tr>
       <td>Date</td><td>Oct 15, 2014</td>
-      <td>Contacts</td><td>Jesse Eichar</td>
+      <td>Contacts</td><td><a href="https://github.com/jesseeichar">Jesse Eichar</a></td>
   </tr>
   <tr>
       <td>Status</td><td>In Progress</td>
       <td>Release</td><td>3.0</td>
   </tr>
   <tr>
-      <td>Resources</td><td>@jesseeichar</td>
+      <td>Resources</td><td><a href="https://github.com/jesseeichar">Jesse Eichar</a></td>
       <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/650">650</a></td>
   </tr>
   <tr>
