@@ -30,6 +30,11 @@ This proposal will change the formatter api:
 
 This proposal will also provide default metadata views based on the formatters framework for the default schemas.
 
+Resources on formatters:
+
+* [Geonetwork Formatter Documentation](http://www.geonetwork-opensource.org/manuals/2.8.0/eng/users/managing_metadata/formatter/index.html)
+* [Formatter Java comments](https://github.com/geonetwork/core-geonetwork/blob/develop/services/src/main/java/org/fao/geonet/services/metadata/format/Format.java#L47)
+
 # Technical Details:
 
 ### Schema Plugin Formatters
@@ -56,8 +61,64 @@ Each formatter in a group will be assigned an id with a `/` separator separating
 ### Shared files
 Since most views in a schema plugin will share much of its configuration configuration files like `config.properties` and localization files can be put in the root of the `formatter` directory of the schema plugin and all formatters in that schema plugin will share those files.  In the case of `config.properties` a particular plugin can override the common properties by including its own `config.properties` file.  The two files will be merged with the formatter specific file take priority.
 
-### Groovy based formatter
+### Groovy Based Formatter
 
+XSLT is rather verbose and many people find it extremely intimidating to approach.  As an alternative syntax this proposal will provide a Groovy based DSL for defining the formatter.  
+
+A note about Groovy.  Groovy is based on Java and virtually all Java syntax is also Groovy syntax so if you are a Java developer it should be extremely easy for you to write Groovy code.  Groovy adds to Java many forms for syntax sugar like not having to declare variable types.  In the case of XML processing, the dynamic nature of Groovy makes for a very clean API for creating and parsing XML.  In addition it is a fairly popular language in the Java community.
+
+The Groovy formatter API will at its most simple allow one to define element handlers and when the element is parsed the handler will be called to produce HTML.  The handler can either return a file, a string or html using the HtmlBuilder class.
+
+For parsing the metadata the [Groovy XmlSlurper](http://groovy.codehaus.org/Reading+XML+using+Groovy%27s+XmlSlurper) will be used and the syntax for selecting elements and processing elements will be similar, although extra options will be added to make the task of implementing a formatters simpler and cleaner.
+
+The following is a simple example of a formatter.
+
+    // the roots method allows you to select the elements in the document where the recursive processing
+    // of the xml should begin.  If this is not present then there will be a single root which is
+    // root element of the metadata.
+    roots (md.'gmd:identificationInfo', md.'gmd:distributionInfo', md.'gmd:referenceSystemInfo')
+    // According to Groovy the brackets in a method call are optional (in many cases) so roots can be written:
+    // roots md.'gmd:identificationInfo', md.'gmd:distributionInfo', md.'gmd:referenceSystemInfo'
+
+    // a root can also be added by calling: root md.'gmd:distributionInfo'
+
+    // the handle method registers and handler for the identified elements
+    // there are a few ways to specify what a handler can handle.  
+    // The first and most performant is to specify the name of the element
+    // in the following any time a gmd:abstract element is encountered the 
+    // function/closer will be executed passing in the selected element
+    // as mentioned above a handle function can return a string, file or XML
+    // in the case below it returns a string which will be parsed into XML
+    // groovy has multi-line strings with interpolation (see below)
+    handle 'gmd:abstract' { el -> 
+        // Don't need a return because last expression of a function is 
+        // always returned in groovy
+        """<p>
+             <span class="label">${translate('gmd:abstract')}</span>
+             <span class="value">${el.'gco:CharacterString'.text()}</span>
+           </p>"""
+    }
+
+    // A second way to define a handler is to provide a function as the first parameter which returns a 
+    // boolean. (Again you don't need a return because return is implicit) 
+    handle {el -> el.'**'.
+
+
+**Groovy Strings**
+A note about strings in Groovy.  both `'` and `"` create strings in Groovy (like Javascript).  However `'` creates a literal string where `"` creates a string allowing interpolation. Interpolation is where the variables and methods are executed within the string and the results are placed in the string. For example if there was a variable `count = 5` you could make a string: `"There are $count boxes"` which would result in `There are 5 boxes`.  It is important to realize that if you use ' instead of " you will not get interpolation.
+
+To call methods you can use the `${...}` form around the code and the result from the code execution will be put in the string.  For example `"The max is ${Math.max(2,3)}"` will result in `The max is 3`.  
+
+Multiline String:  3 `"` or 3 `'` together starts a multiline string.  As with normal strings `"""..."""` allows interpolation where '''...''' will not use interpolation and what is written is literally what you get.
+
+**Shared Functions**
+Since there are likely to be many shared functions between formatters, any `functions.groovy` or 'functions-*.groovy` files defined in the root `formatter` directory will automatically be included on the classpath when executing a groovy formatter
+
+XmlSlurper Resources:
+* [http://www.javaworld.com/article/2073128/slurping-xml-with-groovy.html](http://www.javaworld.com/article/2073128/slurping-xml-with-groovy.html)
+* [http://groovy.codehaus.org/Reading+XML+using+Groovy%27s+XmlSlurper](http://groovy.codehaus.org/Reading+XML+using+Groovy%27s+XmlSlurper)
+* [http://groovy.codehaus.org/api/groovy/util/XmlSlurper.html](http://groovy.codehaus.org/api/groovy/util/XmlSlurper.html)
+* [http://groovy.codehaus.org/api/groovy/util/slurpersupport/GPathResult.html](http://groovy.codehaus.org/api/groovy/util/slurpersupport/GPathResult.html)
 # Proposal Type:
 * Type: Metadata Viewer
 * Module: services, schemas
