@@ -17,7 +17,7 @@
 
 # Overview
 
-For optimal accessibility we better introduce a no-javascript interface besides the angular interface, this interface can potentially also be used for <IE9 users (angularjs officially not support <IE9 browsers). The idea is to create a no-javascript interface for the search/display pages (no admin/editor for now).
+For optimal accessibility we could introduce a no-javascript interface besides the angular interface, this interface can potentially also be used for <IE9 users (angularjs officially not support <IE9 browsers). The idea is to create a no-javascript interface for the search/display pages (no admin/editor for now).
 
 # Technical Details:
 
