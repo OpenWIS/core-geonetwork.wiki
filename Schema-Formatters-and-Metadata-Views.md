@@ -120,9 +120,9 @@ def isoText = { el ->
 // boolean. (Again you don't need a return because return is implicit) 
 //  In groovy functions there is a _magic_ it variable which refers to the single parameter
 // passed in.  You can either simply use it in the function or define a parameter like el ->
-handlers.add {el -> el.'**'.find{it.name() == 'gmd:PT_FreeText'} { el, html ->
+handlers.add {el -> el.'**'.find{it.name() == 'gmd:PT_FreeText'}} { el, html ->
     html.p {
-      span ('class' : 'label', translate(el.name()) // translate is a method provided by framework
+      span ('class' : 'label', translate(el.name())) // translate is a method provided by framework
       span ('class' : 'value', isoText(el))
     }
 }
@@ -139,7 +139,7 @@ handlers.add select: { it.name().children.size > 0 }, priority: 10, processChild
     // (UTF-8 by default) and all parts of the file with the pattern: ${key} will be replaced with the
     // the value in the replacement map.  So in this example ${label} will be replaced with the 
     // translated node name and ${children} will be replaced with the children XML.
-    new FileResult("block.html", [label: translate(el.name()), children: children]) 
+    handlers.fileResult("block.html", [label: translate(el.name()), children: children]) 
 }
 ```
 **Groovy Strings**
