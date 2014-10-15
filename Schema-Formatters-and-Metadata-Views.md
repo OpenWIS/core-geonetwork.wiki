@@ -9,10 +9,10 @@
   </tr>
   <tr>
       <td>Resources</td><td>@jesseeichar</td>
-      <td>Ticket #</td><td>[650](https://github.com/geonetwork/core-geonetwork/issues/650)</td>
+      <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/650">650</a></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">[https://github.com/jesseeichar/core-geonetwork/tree/formatter-function](https://github.com/jesseeichar/core-geonetwork/tree/formatter-function)s</td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/jesseeichar/core-geonetwork/tree/formatter-functions">https://github.com/jesseeichar/core-geonetwork/tree/formatter-functions</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Swisstopo/Camptocamp</td>
