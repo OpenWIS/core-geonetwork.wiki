@@ -152,7 +152,8 @@ Multiline String:  3 `"` or 3 `'` together starts a multiline string.  As with n
 
 **Shared Functions**
 
-Since there are likely to be many shared functions between formatters, any `functions.groovy` or 'functions-*.groovy` files defined in the root `formatter` directory will automatically be included on the classpath when executing a groovy formatter
+Since there are likely to be many shared functions between formatters, the paths `schema_plugins/<plugin>/formatter/groovy` and `<formatterDir>/groovy' will automatically be included on the classpath when executing a groovy formatter.  All files in those directories are assumed to be correctly written
+groovy files and not simple groovy scripts.  So all code should be encapsulated within classes.
 
 XmlSlurper Resources:
 * [http://www.javaworld.com/article/2073128/slurping-xml-with-groovy.html](http://www.javaworld.com/article/2073128/slurping-xml-with-groovy.html)
