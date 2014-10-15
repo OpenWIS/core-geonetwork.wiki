@@ -143,6 +143,7 @@ handle select: { it.name().children.size > 0 }, priority: 10, processChildren: t
 }
 ```
 **Groovy Strings**
+
 A note about strings in Groovy.  both `'` and `"` create strings in Groovy (like Javascript).  However `'` creates a literal string where `"` creates a string allowing interpolation. Interpolation is where the variables and methods are executed within the string and the results are placed in the string. For example if there was a variable `count = 5` you could make a string: `"There are $count boxes"` which would result in `There are 5 boxes`.  It is important to realize that if you use ' instead of " you will not get interpolation.
 
 To call methods you can use the `${...}` form around the code and the result from the code execution will be put in the string.  For example `"The max is ${Math.max(2,3)}"` will result in `The max is 3`.  
@@ -150,6 +151,7 @@ To call methods you can use the `${...}` form around the code and the result fro
 Multiline String:  3 `"` or 3 `'` together starts a multiline string.  As with normal strings `"""..."""` allows interpolation where '''...''' will not use interpolation and what is written is literally what you get.
 
 **Shared Functions**
+
 Since there are likely to be many shared functions between formatters, any `functions.groovy` or 'functions-*.groovy` files defined in the root `formatter` directory will automatically be included on the classpath when executing a groovy formatter
 
 XmlSlurper Resources:
