@@ -75,17 +75,17 @@ For parsing the metadata the [Groovy XmlSlurper](http://groovy.codehaus.org/Read
 The following is a simple example of a formatter. Remember `view.groovy` files are script so all programming techniques apply (if, when, methods, classes).
 
 ```groovy
-// the roots method allows you to select the elements in the document where the recursive processing
+// the handlers.roots method allows you to select the elements in the document where the recursive processing
 // of the xml should begin.  If this is not present then there will be a single root which is
 // root element of the metadata.
-roots (md.'gmd:identificationInfo', md.'gmd:distributionInfo', md.'gmd:referenceSystemInfo')
+handlers.roots (md.'gmd:identificationInfo', md.'gmd:distributionInfo', md.'gmd:referenceSystemInfo')
 
 // According to Groovy the brackets in a method call are optional (in many cases) so roots can be written:
-// roots md.'gmd:identificationInfo', md.'gmd:distributionInfo', md.'gmd:referenceSystemInfo'
+// handlers.roots md.'gmd:identificationInfo', md.'gmd:distributionInfo', md.'gmd:referenceSystemInfo'
 
 // a root can also be added by calling: root md.'gmd:distributionInfo'
 
-// the handle method registers and handler for the identified elements
+// the handlers object is used to register handlers for the identified elements
 // there are a few ways to specify what a handler can handle.  
 // The first and most performant is to specify the name of the element
 // in the following any time a gmd:abstract element is encountered the 
@@ -93,7 +93,7 @@ roots (md.'gmd:identificationInfo', md.'gmd:distributionInfo', md.'gmd:reference
 // as mentioned above a handle function can return a string, file or XML
 // in the case below it returns a string which will be parsed into XML
 // groovy has multi-line strings with interpolation (see below)
-handle 'gmd:abstract' { el -> 
+handlers.add 'gmd:abstract' { el -> 
     // Don't need a return because last expression of a function is 
     // always returned in groovy
     """<p>
@@ -120,7 +120,7 @@ def isoText = { el ->
 // boolean. (Again you don't need a return because return is implicit) 
 //  In groovy functions there is a _magic_ it variable which refers to the single parameter
 // passed in.  You can either simply use it in the function or define a parameter like el ->
-handle {el -> el.'**'.find{it.name() == 'gmd:PT_FreeText'} { el, html ->
+handlers.add {el -> el.'**'.find{it.name() == 'gmd:PT_FreeText'} { el, html ->
     html.p {
       span ('class' : 'label', translate(el.name()) // translate is a method provided by framework
       span ('class' : 'value', isoText(el))
@@ -131,7 +131,7 @@ handle {el -> el.'**'.find{it.name() == 'gmd:PT_FreeText'} { el, html ->
 // handlers with a lower priority.  The priority only makes sense when dealing with handlers that have a 
 // selector function (as opposed to handlers with element id).
 // this example also shows the parameter called processChildren by default it is fail but if it is true
-handle select: { it.name().children.size > 0 }, priority: 10, processChildren: true { el, html, children ->
+handlers.add select: { it.name().children.size > 0 }, priority: 10, processChildren: true { el, html, children ->
     // children is Future which will contain the children once they have been processed
     // this allows the children to be inserted into the results
     // we are returning a FileResult which has a path to the file as first parameter and takes a map
