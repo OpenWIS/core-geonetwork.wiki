@@ -78,12 +78,15 @@ The following is a simple example of a formatter. Remember `view.groovy` files a
 // the handlers.roots method allows you to select the elements in the document where the recursive processing
 // of the xml should begin.  If this is not present then there will be a single root which is
 // root element of the metadata.
-handlers.roots (md.'gmd:identificationInfo', md.'gmd:distributionInfo', md.'gmd:referenceSystemInfo')
+// The strings in the roots method are XPath selectors as take by org.fao.geonet.utils.Xml#selectNodes()
+// All nodes selected by the selectors will be the root nodes 
+handlers.roots ('gmd:identificationInfo/*', 'gmd:distributionInfo//*[gco:CharacterString]')
 
 // According to Groovy the brackets in a method call are optional (in many cases) so roots can be written:
-// handlers.roots md.'gmd:identificationInfo', md.'gmd:distributionInfo', md.'gmd:referenceSystemInfo'
+// handlers.roots 'gmd:identificationInfo/*', 'gmd:distributionInfo//*[gco:CharacterString]'
 
-// a root can also be added by calling: root md.'gmd:distributionInfo'
+// a root can also be added by calling: 
+handlers.root 'gmd:DataQuality'
 
 // the handlers object is used to register handlers for the identified elements
 // there are a few ways to specify what a handler can handle.  
