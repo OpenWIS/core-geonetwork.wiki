@@ -186,6 +186,18 @@ XmlSlurper Resources:
 * [http://groovy.codehaus.org/Reading+XML+using+Groovy%27s+XmlSlurper](http://groovy.codehaus.org/Reading+XML+using+Groovy%27s+XmlSlurper)
 * [http://groovy.codehaus.org/api/groovy/util/XmlSlurper.html](http://groovy.codehaus.org/api/groovy/util/XmlSlurper.html)
 * [http://groovy.codehaus.org/api/groovy/util/slurpersupport/GPathResult.html](http://groovy.codehaus.org/api/groovy/util/slurpersupport/GPathResult.html)
+
+
+### Groovy DSL Advantages
+
+* More terse.  Less code is required to do the same amount of work this means it is easier to determine the intent of the code
+* Groovy is a full programming language which means that developers are not limited to the by the functionality of xslt.  It also means that it is easy to use third party libraries like Geotools or Joda time directly
+* Debugging is much easier since you can actually put break points in the files and step through the execution.
+* Stack traces take you directly to the correct file and line.  The error messages are also very mature.
+* The performance should be quite excellent once the scripts are cached
+* Performance tuning is easier since normal Java performance analysis tools will work.
+
+
 # Proposal Type:
 * Type: Metadata Viewer
 * Module: services, schemas
