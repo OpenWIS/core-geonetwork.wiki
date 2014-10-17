@@ -40,7 +40,7 @@ A list of concepts previously navigated is maintained and accessible via the **P
 
 New services:
 
-* **thesaurus.topconcepts:** selects the top concepts from a thesaurus. These need to be listed as top concepts in the concept scheme of the thesaurus. eg for gemet:
+* **thesaurus.topconcept:** selects the top concepts from a thesaurus. These need to be listed as top concepts in the concept scheme of the thesaurus. eg for gemet:
 
 ```
     <skos:ConceptScheme rdf:about="http://geonetwork-opensource.org/gemet">
@@ -56,7 +56,9 @@ New services:
     </skos:ConceptScheme>
 ```
 
-* **thesaurus.keyword.jskos:** search for a term/concept by URI, return term/concept plus linked terms/concepts (broader, narrower, related) in [JSKOS](http://gbv.github.io/jskos/jskos.html) format.
+A single concept is created by this service with the top concepts linked as children.
+
+* **thesaurus.concept:** search for a term/concept by URI, return term/concept plus linked terms/concepts (broader, narrower, related) in [JSKOS](http://gbv.github.io/jskos/jskos.html) format.
 
 New angular directives:
 
