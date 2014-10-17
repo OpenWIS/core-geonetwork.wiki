@@ -56,7 +56,7 @@ New services:
     </skos:ConceptScheme>
 ```
 
-* **thesaurus.keyword.jskos:** search for a term/concept by URI, return term/concept plus linked terms/concepts (broader, narrower, related) in JSKOS format.
+* **thesaurus.keyword.jskos:** search for a term/concept by URI, return term/concept plus linked terms/concepts (broader, narrower, related) in [JSKOS](http://gbv.github.io/jskos/jskos.html) format.
 
 New angular directives:
 
