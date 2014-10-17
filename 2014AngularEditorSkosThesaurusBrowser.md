@@ -28,7 +28,11 @@ Current methods of selecting terms/concepts from thesauri to use as keywords in 
 
 When the user selects a thesaurus in the editor, a new section is added to the editor form. The section currently contains a box from which the user can use typeahead or select from a dropdown list. As a result of this proposal the user will **also** be able to navigate the hierarchy of concepts starting with from the top concepts (initially). Screenshot follows:
 
+![](https://github.com/geonetwork/wiki_images/blob/master/proposals/angulareditorskosthesaurusbrowser/editor-with-skos-hierarchy.png)
+
 Navigation between concepts is done by clicking on the relationship icon next to the term/concept (down arrow for narrower, up arrow for broader, right arrow for related concept). Selecting a concept for use as a keyword is done by clicking on the concept. Screenshot follows:
+
+![](https://github.com/geonetwork/wiki_images/blob/master/proposals/angulareditorskosthesaurusbrowser/editor-with-skos-hierarchy-selecting-terms.png)
 
 A list of concepts previously navigated is maintained and accessible via the **Previous** button. The user can return to the top concept at any time by choosing the refresh icon.
 
