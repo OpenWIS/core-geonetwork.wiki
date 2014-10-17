@@ -65,12 +65,19 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Author(s)</th>
 		<th>Status</th>
 	</tr>
+        <tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/2014AngularEditorSkosThesaurusBrowser">Angular Editor SKOS Thesaurus browser</a></td>
+		<td>2014-10-15</td>
+		<td>2.12</td>
+		<td>Simon Pigot</td>
+		<td>In Progress<td>
+	</tr>
 	<tr>
 		<td>[[Schema Formatters and Metadata Views]]</td>
 		<td>2014-10-15</td>
 		<td>3.0</td>
 		<td>Jesse Eichar</td>
-		<td>In Progresstd>
+		<td>In Progress<td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ValidationReport">Validation Report</a></td>
