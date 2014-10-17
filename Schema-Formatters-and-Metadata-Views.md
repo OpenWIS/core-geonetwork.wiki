@@ -74,6 +74,7 @@ For parsing the metadata the [Groovy XmlSlurper](http://groovy.codehaus.org/Read
 
 The following is a simple example of a formatter. Remember `view.groovy` files are script so all programming techniques apply (if, when, methods, classes).
 
+This example is the file used in the tests that verify the correctness of the framework.  
 ```groovy
 /*
  * The view.groovy script is a groovy script which must configure the handlers object
