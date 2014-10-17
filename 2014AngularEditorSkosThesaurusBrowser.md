@@ -12,7 +12,7 @@
       <td>Ticket #</td><td>{A link to a ticket or issue related to this proposal}</td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">{A link to the source code}</td>
+      <td>Source code</td><td colspan="3"><a href="</td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">CSIRO Oceans and Atmosphere (O&A), Australia</td>
@@ -38,18 +38,18 @@ New services:
 
 * thesaurus.topconcepts: selects the top concepts from a thesaurus. These need to be listed as top concepts in the concept scheme of the thesaurus. eg for gemet:
 
-`
-<skos:ConceptScheme rdf:about="http://geonetwork-opensource.org/gemet">
-   <dc:title>GEMET - Concepts, version 2.4</dc:title>
-   <dc:description>GEMET thesaurus for GeoNetwork opensource.</dc:description>
-   <dc:uri>http://www.eionet.europa.eu/gemet/about?langcode=en</dc:uri>
-   <dc:rights>http://www.eionet.europa.eu/gemet/about?langcode=en</dc:rights>
-   <dcterms:issued>2010-01-13</dcterms:issued>
-   <dcterms:modified>2010-01-13</dcterms:modified>
-   <skos:hasTopConcept rdf:resource="http://www.eionet.europa.eu/gemet/concept/1063"/>
-   ....
-</skos:ConceptScheme>
-`
+    <skos:ConceptScheme rdf:about="http://geonetwork-opensource.org/gemet">
+       <dc:title>GEMET - Concepts, version 2.4</dc:title>
+       <dc:description>GEMET thesaurus for GeoNetwork opensource.</dc:description>
+       <dc:uri>http://www.eionet.europa.eu/gemet/about?langcode=en</dc:uri>
+       <dc:rights>http://www.eionet.europa.eu/gemet/about?langcode=en</dc:rights>
+       ....
+       <dcterms:issued>2010-01-13</dcterms:issued>
+       <dcterms:modified>2010-01-13</dcterms:modified>
+       <skos:hasTopConcept rdf:resource="http://www.eionet.europa.eu/gemet/concept/1063"/>
+       ....
+    </skos:ConceptScheme>
+
 * thesaurus.keyword.jskos: search for a term/concept by URI, return term/concept plus linked terms/concepts (broader, narrower, related) in JSKOS format.
 
 New angular directives:
