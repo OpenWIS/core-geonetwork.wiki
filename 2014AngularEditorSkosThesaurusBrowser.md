@@ -40,7 +40,7 @@ A list of concepts previously navigated is maintained and accessible via the **P
 
 New services:
 
-* thesaurus.topconcepts: selects the top concepts from a thesaurus. These need to be listed as top concepts in the concept scheme of the thesaurus. eg for gemet:
+* **thesaurus.topconcepts:** selects the top concepts from a thesaurus. These need to be listed as top concepts in the concept scheme of the thesaurus. eg for gemet:
 
 ```
     <skos:ConceptScheme rdf:about="http://geonetwork-opensource.org/gemet">
@@ -56,15 +56,15 @@ New services:
     </skos:ConceptScheme>
 ```
 
-* thesaurus.keyword.jskos: search for a term/concept by URI, return term/concept plus linked terms/concepts (broader, narrower, related) in JSKOS format.
+* **thesaurus.keyword.jskos:** search for a term/concept by URI, return term/concept plus linked terms/concepts (broader, narrower, related) in JSKOS format.
 
 New angular directives:
 
 Modified ngSKOS angular directives in `web-ui/src/main/resources/catalog/ng-skos`. 
 
-* ngSkosBrowserDirective: handles skos hierarchy browsing - looks like `<skos-browser ....>` in html
-* ngSkosConceptDirective: displays a concept, linkages
-* ngSkosConceptLabel: displays a label of the concept using current language (if available, otherwise eng)
+* **ngSkosBrowserDirective**: handles skos hierarchy browsing - looks like `<skos-browser ....>` in html
+* **ngSkosConceptDirective**: displays a concept, linkages
+* **ngSkosConceptLabel**: displays a label of the concept using current language (if available, otherwise eng)
 
 Additional services to gnThesaurusServices.js and functions in gnThesaurusDirective.js.
  
