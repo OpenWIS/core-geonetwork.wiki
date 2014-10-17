@@ -23,8 +23,8 @@
 
 Current methods of selecting terms/concepts from thesauri to use as keywords in metadata records rely on typeahead or search. There are no methods/widgets in the metadata editor that allow a user to browse the hierarchy of terms/concepts in the thesaurus. This proposal adds:
 
-* services that retrieve a term/concept and its narrower/broader/related terms/concepts in JSKOS
-* angular directives and services (based on ngSKOS) that allow the user to traverse the hierarchy of concepts/terms and select concepts/terms for use as keywords
+* services that retrieve a term/concept and its narrower/broader/related terms/concepts in [JSKOS](http://gbv.github.io/jskos/jskos.html)
+* angular directives and services (based on [ng-skos](https://github.com/gbv/ng-skos)) that allow the user to traverse the hierarchy of concepts/terms and select concepts/terms for use as keywords
 
 When the user selects a thesaurus in the editor, a new section is added to the editor form. The section currently contains a box from which the user can use typeahead or select from a dropdown list. As a result of this proposal the user will **also** be able to navigate the hierarchy of concepts starting with from the top concepts (initially). Screenshot follows:
 
@@ -60,7 +60,7 @@ New services:
 
 New angular directives:
 
-Modified ngSKOS angular directives in `web-ui/src/main/resources/catalog/ng-skos`. 
+Modified [ng-skos](https://github.com/gbv/ng-skos) angular directives in `web-ui/src/main/resources/catalog/ng-skos`. 
 
 * **ngSkosBrowserDirective**: handles skos hierarchy browsing - looks like `<skos-browser ....>` in html
 * **ngSkosConceptDirective**: displays a concept, linkages
