@@ -38,6 +38,7 @@ New services:
 
 * thesaurus.topconcepts: selects the top concepts from a thesaurus. These need to be listed as top concepts in the concept scheme of the thesaurus. eg for gemet:
 
+```
     <skos:ConceptScheme rdf:about="http://geonetwork-opensource.org/gemet">
        <dc:title>GEMET - Concepts, version 2.4</dc:title>
        <dc:description>GEMET thesaurus for GeoNetwork opensource.</dc:description>
@@ -49,6 +50,7 @@ New services:
        <skos:hasTopConcept rdf:resource="http://www.eionet.europa.eu/gemet/concept/1063"/>
        ....
     </skos:ConceptScheme>
+```
 
 * thesaurus.keyword.jskos: search for a term/concept by URI, return term/concept plus linked terms/concepts (broader, narrower, related) in JSKOS format.
 
