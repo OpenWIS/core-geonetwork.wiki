@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Simon Pigot</td>
   </tr>
   <tr>
-      <td>Status</td><td>Ready for pull request from [anzmest](https://github.com/anzmest/core-geonetwork.git)</td>
+      <td>Status</td><td>Ready for pull request from <a href="https://github.com/anzmest/core-geonetwork.git">anzmest</a>)</td>
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
