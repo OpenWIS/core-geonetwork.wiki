@@ -60,7 +60,7 @@ New services:
 
 New angular directives:
 
-Modified [ng-skos](https://github.com/gbv/ng-skos) angular directives in `web-ui/src/main/resources/catalog/components//ng-skos`. 
+Modified [ng-skos](https://github.com/gbv/ng-skos) angular directives in `web-ui/src/main/resources/catalog/components/ng-skos`. 
 
 * **ngSkosBrowserDirective.js**: handles skos hierarchy browsing - looks like `<skos-browser ....>` in html
 * **ngSkosConceptDirective.js**: displays a concept, linkages
