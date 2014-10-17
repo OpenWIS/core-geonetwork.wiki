@@ -12,7 +12,7 @@
       <td>Ticket #</td><td>{A link to a ticket or issue related to this proposal}</td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3"><a href="</td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/anzmest/core-geonetwork.git">anzmest</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">CSIRO Oceans and Atmosphere (O&A), Australia</td>
