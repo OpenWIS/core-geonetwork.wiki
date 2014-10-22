@@ -44,7 +44,7 @@ Currently the `<data_dir>/data/formatter` directory is searched for directories 
 
 ### Grouped Formatters
 
-In some cases it makes sense to group related formatters.  For example ISO19139 original viewer had a group of views based on the sections of the ISO19139 schema: metadata, identification, distribution, etc...  This proposal will allow formatters to be grouped in a similar way by putting them together in a directory:
+In some cases it makes sense to group related formatters.  For example ISO19139 original viewer had a group of views based on the sections of the ISO19139 schema: metadata, identification, distribution, etc`..  This proposal will allow formatters to be grouped in a similar way by putting them together in a directory:
 
     schema_plugins
         iso19139
@@ -139,12 +139,8 @@ handlers.root 'gmd:DataQuality'
  *
  * The parameters passed to the handler are:
  * - the GPathResult representing the current node
- * - a groovy.xml.MarkupBuilder - if null any data is written to this then all other return values are ignored
- * - A string representing the data obtained from processing all child data.
- *   Children are processed only if
- *     1. There are at least 2 parameters in the handler
- *     2. processChildren is true (the default) (see later example for configuring extra parameters on the handlers)
- *   If the child parameter is present but the handler is configured with processChildren as false then "" will be passed as childData
+ * - the current TransformationContext.  This contains information about the current state of the transformation.  it is not
+ *   normally of use in the closures.
  *
  * Like Javascript you only need to specify as many parameters as needed.
  *
@@ -154,7 +150,7 @@ handlers.add 'gmd:abstract', { el ->
     // Don't need a return because last expression of a function is
     // always returned in groovy
     """<p class="abstract">
-         <span class="label">${f.label('gmd:abstract')}</span>
+         <span class="label">${f.nodeLabel('gmd:abstract')}</span>
          <span class="value">${el.'gco:CharacterString'.text()}</span>
        </p>"""
 }
@@ -191,7 +187,7 @@ handlers.end {
  */
 handlers.add ~/...:title/, { el ->
     """<p class="title">
-         <span class="label">${f.label(el)}</span>
+         <span class="label">${f.nodeLabel(el)}</span>
          <span class="value">${el.'gco:CharacterString'.text()}</span>
        </p>"""
 }
@@ -258,7 +254,7 @@ handlers.add isRefSysCode, { el ->
      */
     f.html { html ->
         html.p('class': 'code') {
-            span('class': 'label', f.label(el.name())) // translate is a method provided by framework
+            span('class': 'label', f.nodeLabel(el.name())) // translate is a method provided by framework
             span('class': 'value', isoText(el))
         }
     }
@@ -266,14 +262,15 @@ handlers.add isRefSysCode, { el ->
 
 /*
  * This example illustrates another way of configuring a handler. this add method take a map of values and
- * constructs a handler from them.  The values that will be used from the map are:
+ * constructs a handler from them.  The values that will be used from the map are, select and any JavaBean properties
+ * in the object.  For example:
  *
- * - select - the function for determining if this handler should be applied
+ * - name - a name to help with logging and debugging
  * - priority - handlers with a higher priority will be evaluated before handlers with a lower priority
- * - processChildren - if true the handler function takes at least 2 parameters then all children of this node will be processed
- *                     and that data passed to the function for use by the handler
  */
-handlers.add select: { it.children().size() > 0 }, priority: -1, processChildren: true, { el, childData ->
+handlers.add name: 'container el', select: { it.children().size() > 0 }, priority: -1, { el ->
+    def childData = handlers.processElements(el.children(), el)
+
     /*
      * we are returning a FileResult which has a path to the file as first parameter and takes a map
      * of String -> Object which are the replacements.  When this is returned the file will be loaded
@@ -287,7 +284,7 @@ handlers.add select: { it.children().size() > 0 }, priority: -1, processChildren
      * - Finally look in the formatter directory for the file
      */
     if (!childData.isEmpty()) {
-        return handlers.fileResult("block.html", [label: f.label(el.name()), childData: childData])
+        return handlers.fileResult("block.html", [label: f.nodeLabel(el.name()), childData: childData])
     }
 
     // return null if we don't want to add this element, just because it matches doesn't mean it has to produce data
@@ -310,13 +307,13 @@ handlers.add 'gmd:CI_OnlineResource', { el ->
     if (!linkage.trim().isEmpty()) {
         linkage = f.html {html ->
             html.div ('class':'linkage') {
-                span ('class': 'label', f.label(el.'gmd:linkage'.'gmd:URL') + ":")
+                span ('class': 'label', f.nodeLabel(el.'gmd:linkage'.'gmd:URL') + ":")
                 span ('class': 'value', linkage)
             }
         }
     }
     handlers.fileResult ("groovy/online-resource.html",[
-                    resourceLabel: f.label(el),
+                    resourceLabel: f.nodeLabel(el),
                     name:  isoText(el.'gmd:name'), // get text of name child
                     desc: isoText(el.'gmd:description'), // get text of description child
                     linkage: linkage,
@@ -329,11 +326,13 @@ handlers.add 'gmd:CI_OnlineResource', { el ->
  *
  * The env (org.fao.geonet.services.metadata.format.groovy.Environment) object has a method for getting the parameters
  */
-handlers.add select: {el -> el.name() == 'gmd:MD_DataIdentification' && env.param('h2IdentInfo').toBool()},
-             processChildren: true, { el, childData ->
+handlers.add name: 'h2IdentInfo option',
+             select: {el -> el.name() == 'gmd:MD_DataIdentification' && env.param('h2IdentInfo').toBool()}, { el ->
+    def childData = handlers.processElements(el.children(), el)
+
     f.html {
         it.div('class':'identificationInfo') {
-            h2 (f.label(el))
+            h2 (f.nodeLabel(el))
             // mkp.yield and mkp.yieldUnescaped addes data to the body of the current tag.  You can also add text
             // as the last parameter of the tag params but that will be escaped.
             //
@@ -354,12 +353,12 @@ handlers.add select: {el -> el.name() == 'gmd:MD_DataIdentification' && env.para
  *
  * The data passed to be sorted are org.fao.geonet.services.metadata.format.groovy.SortData objects.
  */
-handlers.sort ~/.*/, {sd1, sd2 ->
-    sd1.el.name().compareTo(sd2.el.name())
+handlers.sort ~/.*/, {el1, el2 ->
+    el1.name().compareTo(el2.name())
 }
 
-def sortVal = { sd ->
-    switch (sd.el.name()) {
+def sortVal = { el ->
+    switch (el.name()) {
         case "gmd:abstract":
         case "gmd:pointOfContact":
             return 0
@@ -367,8 +366,17 @@ def sortVal = { sd ->
             return 1;
     }
 }
-handlers.sort select: 'gmd:MD_DataIdentification', priority: 5, {sd1, sd2 ->
-    sortVal(sd1) - sortVal(sd2)
+
+/*
+ * As with handlers sorters have priority and can be created using the map form
+ *
+ * Note:  Both handlers and sorters have a name parameter that is used during debugging and logging.  It does not
+ * have a functional function.
+ *
+ * For the map form of handler and handlers any
+ */
+handlers.sort name:'Sort data identification children', select: 'gmd:MD_DataIdentification', priority: 5, {el1, el2 ->
+    sortVal(el1) - sortVal(el2)
 }
 ```
 **Groovy Strings**
