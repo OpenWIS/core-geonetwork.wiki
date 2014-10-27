@@ -26,6 +26,7 @@ In the current version GeoNetwork, if a user wants to find the status of metadat
 This proposed change would allow a user to select several metadata and then do a "special" search which displays the selected metadata in the search view with the validation status of each schematron file in each search result.
 
 Two other possible solutions are (we will have a discussion to determine which solution the community prefers):
+
 1. Add a checkbox/selector in the UI which allows the user to set if the validation status should be displayed in the results.  A user would be able to do a search then toggle the selector and all the validation statuses would be shown (without needing to do a search).
 Additionally if the selector is enabled when a user does the search the validation status will be displayed without user intervention.
 2. Modify the search results so that each search result has an expandable section containing the validation status of the metadata it represents.  A user would simply expand a result to see the status.  
