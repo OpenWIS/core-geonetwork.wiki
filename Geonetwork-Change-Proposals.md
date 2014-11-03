@@ -65,6 +65,15 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Author(s)</th>
 		<th>Status</th>
 	</tr>
+
+
+        <tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Inspire-Download-Service-As-Atom">Inspire Download Service As Atom</a></td>
+		<td>2014-11-3</td>
+		<td>2.12</td>
+		<td>Paul van Genuchten</td>
+		<td>In Progress<td>
+	</tr>
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/2014AngularEditorSkosThesaurusBrowser">Angular Editor SKOS Thesaurus browser</a></td>
 		<td>2014-10-15</td>
@@ -220,15 +229,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Paul van Genuchten</td>
 		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/proposals/OpenWMCfromCatalogue">proposals/OpenWMCfromCatalogue</a></td>
 		<td>Ability to load an attached WMC document in the map </td>
-		<td> Ongoing </td>
-		<td> 2.9.x </td>
-		<td> </td>
-	</tr>
-	<tr>
-		<td>18 Sept 2012</td>
-		<td>Paul van Genuchten</td>
-		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/proposals/InspireDownloadServiceAsAtom">proposals/InspireDownloadServiceAsAtom</a></td>
-		<td>Support for Inspire Download Service As Atom </td>
 		<td> Ongoing </td>
 		<td> 2.9.x </td>
 		<td> </td>
