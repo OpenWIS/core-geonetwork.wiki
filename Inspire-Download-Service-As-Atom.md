@@ -9,11 +9,9 @@
   </tr>
   <tr>
       <td>Resources</td><td></td>
-      <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/pull/666">#666</td>
+      <td>Source code </td><td><a href="https://github.com/geonetwork/core-geonetwork/pull/666">#666</td>
   </tr>
-  <tr>
-      <td>Source code</td><td colspan="3"></td>
-  </tr>
+
   <tr>
       <td>Funding</td><td colspan="3">GeoNovum, Nordic countries</td>
   </tr>
@@ -21,7 +19,7 @@
 
 # Overview
 
-Inspire requires either WFS service or OpenSerach (an Atom-format with link to the download) for downloading datasets. More info can be read in technical guidence for download services doc 3.0  http://inspire.jrc.ec.europa.eu/documents/Network_Services/Technical_Guidance_Download_Services_3.0.pdf and/or  http://wiki.geonovum.nl/index.php/Download_Service_via_Atom_feed (in dutch).
+Inspire requires either WFS service or OpenSearch (an Atom-format with link to the download) for downloading datasets. More info can be read in technical guidence for download services doc 3.1  http://inspire.jrc.ec.europa.eu/documents/Network_Services/Technical_Guidance_Download_Services_v3.1.pdf 
 
 These days quite some data providers are creating Atom-documents for downloads they provide and link to the Atom document from an iso19115 onlineresource section. The Atom document contains roughly the same information as the actual Inspire iso19115 record in GN. So it seems quite usefull to generate this feed document as an output format for Geonetwork (most of this is already implemented in current opensearch gn-implementation). 
 
