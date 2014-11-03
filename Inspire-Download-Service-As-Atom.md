@@ -21,17 +21,24 @@
 
 # Overview
 
-Inspire requires either WFS service or Atom xml with link to the download for downloading datasets. More info can be read in technical guidence for download services doc 3.0  http://inspire.jrc.ec.europa.eu/documents/Network_Services/Technical_Guidance_Download_Services_3.0.pdf and/or  http://wiki.geonovum.nl/index.php/Download_Service_via_Atom_feed (in dutch).
+Inspire requires either WFS service or OpenSerach (an Atom-format with link to the download) for downloading datasets. More info can be read in technical guidence for download services doc 3.0  http://inspire.jrc.ec.europa.eu/documents/Network_Services/Technical_Guidance_Download_Services_3.0.pdf and/or  http://wiki.geonovum.nl/index.php/Download_Service_via_Atom_feed (in dutch).
 
-These days data owners are creating Atom-documents for downloads they provide and link to the Atom document from an iso19115 onlineresource section. The Atom document contains roughly the same information as the actual Inspire iso19115 record in GN. So seems quite usefull to generate this feed document as an output format for Geonetwork (most of this is already implemented in current opensearch gn-implementation). However we've also got some requests from governments that from a legal point of view geonetwork can not create these documents, but should link to and include their content from the original location in the lucene index. The Atom specification is part of the "Inspire Download services", where the geonetwork catalogue is part of the "Inspire Discovery service". In a country responsibility for either one of these services can be delegated to different legal entities.
+These days quite some data providers are creating Atom-documents for downloads they provide and link to the Atom document from an iso19115 onlineresource section. The Atom document contains roughly the same information as the actual Inspire iso19115 record in GN. So it seems quite usefull to generate this feed document as an output format for Geonetwork (most of this is already implemented in current opensearch gn-implementation). 
 
-So I propose to make a setting in a config-override to support both use cases
+However some commented that from a legal point of view geonetwork should not create these documents, the provider is the legal owner of the download service and should thus provide the Atom documents. But since quite some providers were having difficulties providing an OpenSearch interface on these documents. They requested to extend GeoNetwork to provide the Opensearch functionality on top of the external Atom documents.
+The implementation suggested was to harvest the external Atom documents and keeps make them searchable. 
+
+So I propose to make a setting in a config-override to support either one of the use cases:
+- Atom documents are harvested from external sources 
+- Atom documents are generated from metadata-content
 
 Shared functionality for the implementations will have these features:
 
-* Atom search queries the standard lucene index (by configuration limited to only records complying to the Inspire standard) and presents the results in an atom document, from this document the individual Atom documents can be accessed. 
+* Atom search queries the standard lucene index (by configuration limited to only records complying to the Inspire standard) and presents the results in an atom document, from this document the individual Atom documents can be accessed.
 
-* If an iso19119 metadata record identifier is provided in the url, the search will be limited to this document plus all the related datasets to this document (the download service) * For each iso19119 record an OpenSearch? Description document should be available listing all the dataset-identifiers available in the Atom feed. 
+* If an iso19119 metadata record identifier is provided in the url, the search will be limited to this document plus all the related datasets to this document (the download service), as specified by the INSPIRE OpenSearch specification 
+
+* For each iso19119 record an OpenSearch Description document should be available listing all the dataset-identifiers available in the Atom feed. 
 
 * "Describe Spatial Data Set"-operation will provide a single Atom document for a dataset (inputs are identifier, language) 
 
