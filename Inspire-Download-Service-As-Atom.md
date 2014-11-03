@@ -9,7 +9,7 @@
   </tr>
   <tr>
       <td>Resources</td><td></td>
-      <td>Ticket #</td><td></td>
+      <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/pull/666">#666</td>
   </tr>
   <tr>
       <td>Source code</td><td colspan="3"></td>
