@@ -19,9 +19,13 @@
 
 This change replaces the use of java.io.File with java.nio.file.Path.  The Java 7 API is much more flexible and powerful than the java.io.File API for example the paths do not have to on the local file system but can be in zip files, in memory, in database, etc...
 
-Currently running the full build takes nearly an hour.  Largely because the integration tests require a great deal of time during setup and teardown of each test.  Using the Path API instead of java.io.File allows the tests to use an in memory filesystem instead of one on disk.  This has two effects.
+Currently running the full build between 30 minutes and an hour.  Largely because the integration tests require a great deal of time during setup and teardown of each test.  
 
-1. It greatly decreases the time to do a build.  After this change the building the services module only takes: `FILL IN HERE` instead of `FILL IN HERE` required by the current build
+As a result geonetwork trunk has had failing tests for the last 6 months or more.
+
+Using the Path API instead of java.io.File allows the tests to use an in memory filesystem instead of one on disk.  This has two effects.
+
+1. It greatly decreases the time to do a build.  After this change the building the core module only takes: `3 minutes` instead of `> 10 minutes' required by the current build.  A full build takes 5-10 minutes.
 2. It reduces the wear of hard drives that need to perform tens or hundreds of thousands of copies during a Geonetwork build.
 
 This is the primary drive for this change however there are secondary benefits of this change.  For example:
