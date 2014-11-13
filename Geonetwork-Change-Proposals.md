@@ -68,6 +68,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 
 
         <tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Java7Path">Java NIO File Path</a></td>
+		<td>2014-11-13</td>
+		<td>3.0</td>
+		<td>Jesse Eichar</td>
+		<td>Ready for Vote<td>
+	</tr>
+        <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Inspire-Download-Service-As-Atom">Inspire Download Service As Atom</a></td>
 		<td>2014-11-3</td>
 		<td>2.12</td>
@@ -93,7 +100,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2014-01-28</td>
 		<td>2.12</td>
 		<td>Jesse Eichar</td>
-		<td>In Progress</td>
+		<td>In Discussion</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Spring-MVC">Spring MVC</a></td>
