@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Craig Jones</td>
   </tr>
   <tr>
-      <td>Status</td><td>Under development</td>
+      <td>Status</td><td>Coding completed</td>
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
@@ -12,7 +12,7 @@
       <td>Ticket #</td><td>{A link to a ticket or issue related to this proposal}</td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">{A link to the source code}</td>
+      <td>Source code</td><td colspan="3">https://github.com/aodn/core-geonetwork/compare/aodn:develop...hierarchical-facets-forward-fit-staging</td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Integrated Marine Observing System</td>
@@ -81,7 +81,6 @@ Each facet included in the summary type is configured in item children using the
 | attribute | description |
 | --------- | ----------- |
 | facet | the name of the facet to include |
-
 sortBy  | (optional) the ordering for the facet. Default is by count.
 sortorder (optional) | asc or desc. Defaults is descendant.
 max  |  (optional) the number of values to be returned for the facet. Default is 10.
