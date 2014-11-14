@@ -82,7 +82,7 @@ Each facet included in the summary type is configured in item children using the
 | --------- | ----------- |
 | facet | the name of the facet to include |
 sortBy  | (optional) the ordering for the facet. Default is by count.
-sortorder (optional) | asc or desc. Defaults is descendant.
+sortorder (optional) | asc or desc. Default is descending.
 max  |  (optional) the number of values to be returned for the facet. Default is 10.
  depth |  (optional) the maximum depth to which sub categories should be returned.  Default is 1.  Other values only make sense for multi-level facets
 translator | (optional) code of translator to use to translate facet values into language specific labels.  See language translation below for configuring the new translator included in this proposal for classification scheme terms.
