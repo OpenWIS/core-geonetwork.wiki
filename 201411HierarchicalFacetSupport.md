@@ -12,7 +12,7 @@
       <td>Ticket #</td><td>{A link to a ticket or issue related to this proposal}</td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">https://github.com/aodn/core-geonetwork/compare/aodn:develop...hierarchical-facets-forward-fit-staging</td>
+      <td>Source code</td><td colspan="3">https://github.com/aodn/core-geonetwork/compare/aodn:develop...add-hierarchical-facets-to-core</td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3"><a href="http://www.imos.org.au">Integrated Marine Observing System</a></td>
