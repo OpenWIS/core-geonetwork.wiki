@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Craig Jones</td>
   </tr>
   <tr>
-      <td>Status</td><td>Coding completed</td>
+      <td>Status</td><td>Available for inclusion</td>
       <td>Release</td><td>2.12</td>
   </tr>
   <tr>
