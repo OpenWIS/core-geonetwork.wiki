@@ -204,7 +204,7 @@ langCode | java.lang.String | the language of preferred labels passed to the cla
 Arguments | Type | Description
 --- | --- | ---
 finder | org.fao.geonet.kernal.ThesaurusFinder | the thesausus finder to use to find the classification scheme
-classificationScheme | java.lang.String | the identifier (URI) of the classification scheme to be used for term classification
+conceptScheme | java.lang.String | the identifier (URI) of the classification scheme to be used for term classification
 
 
 # Proposal Type:
