@@ -15,7 +15,7 @@
       <td>Source code</td><td colspan="3">https://github.com/aodn/core-geonetwork/compare/aodn:develop...hierarchical-facets-forward-fit-staging</td>
   </tr>
   <tr>
-      <td>Funding</td><td colspan="3">Integrated Marine Observing System</td>
+      <td>Funding</td><td colspan="3"><a href="http://www.imos.org.au">Integrated Marine Observing System</a></td>
   </tr>
 </table>
 
