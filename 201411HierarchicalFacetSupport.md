@@ -195,7 +195,7 @@ For example, to return labels in French for region keywords indexed above use th
 
 Arguments | Type | Description
 --- | --- | ---
-finder | org.fao.geonet.kernal.ThesaurusFinder | the thesausus finder to use to find the classification scheme
+finder | org.fao.geonet.kernel.ThesaurusFinder | the thesausus finder to use to find the classification scheme
 conceptScheme | java.lang.String | the identifier (URI) of the classification scheme to be used for term classification
 langCode | java.lang.String | the language of preferred labels passed to the classify method
 
@@ -203,7 +203,7 @@ langCode | java.lang.String | the language of preferred labels passed to the cla
 
 Arguments | Type | Description
 --- | --- | ---
-finder | org.fao.geonet.kernal.ThesaurusFinder | the thesausus finder to use to find the classification scheme
+finder | org.fao.geonet.kernel.ThesaurusFinder | the thesausus finder to use to find the classification scheme
 conceptScheme | java.lang.String | the identifier (URI) of the classification scheme to be used for term classification
 
 
