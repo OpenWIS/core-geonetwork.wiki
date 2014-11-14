@@ -43,7 +43,7 @@ An example application utilising this support in a customised 2.10 instance can 
 # Technical Details:
 
 ### Configuration
-Configuration of available facets and the content of summary responses is now specified separately.  Configuration is still performed in WEB-INF/config-summary.xml although it is now performed using custom spring elements.
+Configuration of available facets and the content of summary responses is now specified separately.  Configuration is still performed in WEB-INF/config-summary.xml although custom spring elements are now utilised.
 
 #### Facet Configuration
 
