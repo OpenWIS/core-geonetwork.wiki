@@ -69,7 +69,7 @@ Example:
 #### Summary Types
 The content and format of predefined summary types are now configured using the summaryTypes element. 
 
-Each available summary type is configured in a summaryType children using the following attributes:
+Each available summary type is configured in summaryType children using the following attributes:
 
 | attribute | description |
 | --- | --- |
