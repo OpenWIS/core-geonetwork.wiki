@@ -159,7 +159,7 @@ Classifiers are configured using spring bean configuration e.g.
 
 The bean reference is used when configuring the facet to use this classifier:
 
-      <facet name="region" label="regions" indexKey="region" regionKeywordClassifier"/>
+      <facet name="region" label="regions" indexKey="region" classifier="regionKeywordClassifier"/>
 
 Note: the above assumes region keywords are passed to the indexing engine using the region field.
 
