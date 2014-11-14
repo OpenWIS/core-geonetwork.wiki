@@ -127,7 +127,9 @@ Example:
 #### Drilldown Search Request
 
 A new search parameter 'facet.q' has been added that allows drill down queries to be added to a search 
-request.   A drill down path is specified as follows:
+request.   A drill down path is constructed as follows:
+
+    <dimension_name>{"/"<category_value>}
 
 For example to drill down on the country category above:
 
