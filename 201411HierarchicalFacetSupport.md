@@ -33,7 +33,7 @@ It includes support for:
  - plugging in custom classification methods using spring
  - language translation for categories sourced from GeoNetwork classification schemes
 
-This proposal, does not include:
+This proposal does not include:
 
  -  user interface support for display of hierarchical facet summaries/drill-down.  The existing simple faceted searching functionality (indexing, summarisation and search) is still supported and no changes to the GeoNetwork client code have been made or are required to continue using this functionality.  
  - hierarchical facet drilldown or summaries as a custom extension to the CSW service
