@@ -104,9 +104,9 @@ Example:
 
 #### Dimension Response Format
 
-A new summary response format has been added for summarising hierarchical facet counts.  This format can be used to simplify creation of drill down search requests.   It can be configured for a service by specifying 'DIMENSION' for the format attribute of the summaryType element used for that service.
+A new summary response format has been added for summarising hierarchical facet counts.  This format can be used to simplify creation of drill down search requests.   It can be configured for a service by specifying 'DIMENSION' for the format attribute of the summaryType element used for that service as shown above for the "hierarchical_facets" summaryType.
 
-Example:
+Example response for this format:
 
     <response from="1" to="5" selected="0">
       <summary count="5" type="local">
