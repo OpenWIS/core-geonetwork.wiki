@@ -68,6 +68,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 
 
         <tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/201411HierarchicalFacetSupport">Support for Hierarchical Faceted Search</a></td>
+		<td>2014-11-13</td>
+		<td>2.12</td>
+		<td>Craig Jones</td>
+		<td>Ready for Vote<td>
+	</tr>
+        <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Java7Path">Java NIO File Path</a></td>
 		<td>2014-11-13</td>
 		<td>3.0</td>
