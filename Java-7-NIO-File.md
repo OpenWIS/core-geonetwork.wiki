@@ -17,7 +17,7 @@
 
 # Overview
 
-This change replaces the use of java.io.File with java.nio.file.Path.  The Java 7 API is much more flexible and powerful than the java.io.File API for example the paths do not have to on the local file system but can be in zip files, in memory, in database, etc...
+This change replaces the use of java.io.File with java.nio.file.Path.  The Java 7 API is much more flexible and powerful than the java.io.File API. For example, the paths do not have to on the local file system but can be in zip files, in memory, in database, etc...
 
 Currently running the full build between 30 minutes and an hour.  Largely because the integration tests require a great deal of time during setup and teardown of each test.  
 
