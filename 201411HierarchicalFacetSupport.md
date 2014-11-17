@@ -12,7 +12,7 @@
       <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/679">679</a></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3"><a href="https://github.com/aodn/core-geonetwork/compare/aodn:develop...add-hierarchical-facets-to-core">Code changes</a></td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/aodn/core-geonetwork/pull/28">Pull request</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3"><a href="http://www.imos.org.au">Integrated Marine Observing System</a></td>
