@@ -79,7 +79,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2014-11-13</td>
 		<td>3.0</td>
 		<td>Jesse Eichar</td>
-		<td>Ready for Vote<td>
+		<td>Committed<td>
 	</tr>
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Inspire-Download-Service-As-Atom">Inspire Download Service As Atom</a></td>
