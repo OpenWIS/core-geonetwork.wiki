@@ -43,7 +43,7 @@ We will use this custom filter support to plug in a resource availability filter
 
 # Technical Details:
 
-Custom filters to implement the org.fao.geonet.kernel.search.filter.CustomFilter interface which will require implementation of the following methods:
+Custom filters to implement the org.fao.geonet.kernel.search.filter.Filter interface which will require implementation of the following methods:
 ```
 public List<String> getAcceptedFilters();
 
