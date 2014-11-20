@@ -74,7 +74,7 @@ For example, we will then be able to implement a resource availability filter as
 
 The implementation details of the resource availability filter are currently being fleshed out at: 
 
-
+https://github.com/aodn/internal_discussions/wiki/Geonetwork-Layer-Monitor
 
 # Proposal Type:
 * Type: 
