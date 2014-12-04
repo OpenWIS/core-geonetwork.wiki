@@ -38,8 +38,7 @@ This proposal focus on a complete review of the admin interface.
 
 #### On going task:
 
-* Transfert ownership
-* i18n: Other languages
+* Settings: to be loaded from DB (and injected in the XSL for fast load) Cf. https://github.com/geonetwork/core-geonetwork/blob/refactor_search/web-ui/src/main/resources/catalog/js/custom/default/config.js#L14
 
 # Participants
 
