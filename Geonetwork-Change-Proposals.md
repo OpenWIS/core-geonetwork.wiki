@@ -66,6 +66,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 
+	<tr>
+		<td>[[Refactoring Search]]</td>
+		<td>2014-12-01</td>
+		<td>3.0</td>
+		<td>Florent Gravin</td>
+		<td>OnGoing</td>
+	</tr>
 
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/201411HierarchicalFacetSupport">Support for Hierarchical Faceted Search</a></td>
