@@ -23,7 +23,7 @@
 
 # Overview
 
-This proposal focus on a complete review of the admin interface.
+This proposal focus on a complete review of the search interface.
 
 # Proposal Type
 
@@ -35,6 +35,8 @@ This proposal focus on a complete review of the admin interface.
  * ...
 
 # Proposal
+
+New search service : /geonetwork/srv/eng/catalog.search
 
 #### On going task:
 
