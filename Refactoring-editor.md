@@ -12,7 +12,7 @@
       <td>Ticket</td><td></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/tree/refactor_ui">https://github.com/geonetwork/core-geonetwork/tree/refactor_editorui</a></td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/tree/refactor_editorui">https://github.com/geonetwork/core-geonetwork/tree/refactor_editorui</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Mainly supported by GéoSource project</td>
