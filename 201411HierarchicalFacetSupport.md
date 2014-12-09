@@ -5,8 +5,7 @@
   </tr>
   <tr>
       <td>Status</td><td>Approved</td>
-      <td>Release</td><td>2.12</td>Write Preview
-h1 h2 h3   B i   Edit mode:  
+      <td>Release</td><td>2.12</td>
   </tr>
   <tr>
       <td>Resources</td><td>Resources available</td>
