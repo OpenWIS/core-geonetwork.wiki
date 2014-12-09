@@ -5,7 +5,8 @@
   </tr>
   <tr>
       <td>Status</td><td>Available for inclusion</td>
-      <td>Release</td><td>2.12</td>
+      <td>Release</td><td>2.12</td>Write Preview
+h1 h2 h3   B i   Edit mode:  
   </tr>
   <tr>
       <td>Resources</td><td>Resources available</td>
@@ -212,8 +213,8 @@ conceptScheme | java.lang.String | the identifier (URI) of the classification sc
 * Module:
 
 # Voting History
- * Vote Proposed: TBA
-  *
+ * Vote Proposed: 2/12/14
+  * +1 Patrizia, +1 Francois, +1 Jose, +1 Jesse
   *
 
 # Participants
