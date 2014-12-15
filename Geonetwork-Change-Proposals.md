@@ -12,7 +12,7 @@ Proposals are developed on the [WIKI](../wiki) so others can get a better unders
 Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/wiki/PSC) approval before they can be accepted. 
 
 * [Future releases](#future-releases)
-* [2.12.0 Stable release](#a2.12.0release)
+* [3.0.0 Stable release](#a3.0.0release)
 * [2.11.x Development release](#a2.11.xrelease)
 * [2.10.0 Stable release](#a2.10.0release)
 * [2.8.1 Stable release](#a2.8.1release)
@@ -45,6 +45,35 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td></td>
 </tr>
 
+        <tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/2014AngularEditorSkosThesaurusBrowser">Angular Editor SKOS Thesaurus browser</a></td>
+		<td>2014-10-15</td>
+		<td>2.12</td>
+		<td>Simon Pigot</td>
+		<td>In Progress<td>
+	</tr>
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ValidationReport">Validation Report</a></td>
+		<td>2014-01-28</td>
+		<td>2.12</td>
+		<td>Jesse Eichar</td>
+		<td>In Discussion</td>
+	</tr>
+	<tr>
+		<td>[[Dynamic Geoserver nodes for geopublication]]</td>
+		<td>2014-02-05</td>
+		<td></td>
+		<td>Landry Breuil</td>
+		<td>In Progress</td>
+	</tr>
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Documentation-Improvement">Documentation improvement</a></td>
+		<td>2014-01-10</td>
+		<td>2.12</td>
+		<td>François Prunayre</td>
+		<td>In Progress</td>
+	</tr>
+
 	<tr>
 		<td></td>
 		<td></td>
@@ -54,8 +83,8 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 	</tr>
 </table>
 
-<a name="a2.12.0release"/>
-## 2.12.0 release
+<a name="a3.0.0release"/>
+## 3.0.0 release
 
 <table>
 	<tr>
@@ -95,26 +124,12 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Paul van Genuchten</td>
 		<td>In Progress<td>
 	</tr>
-        <tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/2014AngularEditorSkosThesaurusBrowser">Angular Editor SKOS Thesaurus browser</a></td>
-		<td>2014-10-15</td>
-		<td>2.12</td>
-		<td>Simon Pigot</td>
-		<td>In Progress<td>
-	</tr>
 	<tr>
 		<td>[[Schema Formatters and Metadata Views]]</td>
 		<td>2014-10-15</td>
 		<td>3.0</td>
 		<td>Jesse Eichar</td>
 		<td>In Progress<td>
-	</tr>
-	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ValidationReport">Validation Report</a></td>
-		<td>2014-01-28</td>
-		<td>2.12</td>
-		<td>Jesse Eichar</td>
-		<td>In Discussion</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Spring-MVC">Spring MVC</a></td>
@@ -124,27 +139,28 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Motion Passed - Done</td>
 	</tr>
 	<tr>
-		<td>[[Dynamic Geoserver nodes for geopublication]]</td>
-		<td>2014-02-05</td>
-		<td></td>
-		<td>Landry Breuil</td>
-		<td>In Progress</td>
-	</tr>
-	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Documentation-Improvement">Documentation improvement</a></td>
-		<td>2014-01-10</td>
-		<td>2.12</td>
-		<td>François Prunayre</td>
-		<td>In Progress</td>
-	</tr>
-
-	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal:-Schema-plugin-improvement">Schema plugin improvement</a></td>
 		<td>2014-08-20</td>
 		<td>2.12</td>
 		<td>François Prunayre</td>
 		<td>Motion passed - Done</td>
 	</tr>
+</table>
+
+<a name="a2.11.xrelease"/>
+## 2.11.x release
+
+<table>
+	<tr>
+		<th>Date</th>
+		<th>Author</th>
+		<th>Proposal</th>
+		<th>Comment</th>
+		<th>Status</th>
+		<th>Release target</th>
+		<th>Ticket#</th>
+	</tr>
+
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Massive-Replace">Metadata Massive Replace</a></td>
 		<td>2014-04-22</td>
@@ -229,21 +245,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td></td>
 		<td>François Prunayre</td>
 		<td>Motion passed - Done</td>
-	</tr>
-</table>
-
-<a name="a2.11.xrelease"/>
-## 2.11.x release
-
-<table>
-	<tr>
-		<th>Date</th>
-		<th>Author</th>
-		<th>Proposal</th>
-		<th>Comment</th>
-		<th>Status</th>
-		<th>Release target</th>
-		<th>Ticket#</th>
 	</tr>
 	<tr>
 		<td>21 Nov 2012</td>
