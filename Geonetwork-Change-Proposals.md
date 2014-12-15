@@ -178,21 +178,21 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Massive-Replace">Metadata Massive Replace</a></td>
 		<td>2014-04-22</td>
-		<td>2.12</td>
+		<td>2.11</td>
 		<td>Jose García/Juan Luis Rodríguez</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Dublin-Core-Related-Resources">Dublin Core Related Resources</a></td>
 		<td>2014-04-14</td>
-		<td>2.12</td>
+		<td>2.11</td>
 		<td>Jose García/Juan Luis Rodríguez</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Report-Module">Report module</a></td>
 		<td>2014-04-04</td>
-		<td>2.12</td>
+		<td>2.11</td>
 		<td>Jose García</td>
 		<td>Motion passed - Done</td>
 	</tr>
@@ -200,100 +200,101 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td><a href=https://github.com/geonetwork/core-geonetwork/wiki/Custom-Privileges-Filter
 ">Custom privileges filter</a></td>
 		<td>2014-04-14</td>
-		<td>2.12</td>
+		<td>2.11</td>
 		<td>Francois Prunayre / Florent Gravin</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/SchematronAdmin">Schematron Administration</a></td>
 		<td>2014-03-14</td>
-		<td>2.12</td>
+		<td>2.11</td>
 		<td>Jesse Eichar</td>
 		<td>Motion Passed - Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Wro4J-Integration">Wro4J Integration / <br/>Javascript/CSS minification</a></td>
 		<td>2014-01-06</td>
-		<td>2.12</td>
+		<td>2.11</td>
 		<td>Jesse Eichar</td>
 		<td>Motion Passed - Done</td>
 	</tr>
 	<tr>
 		<td>[[Multinodes mode]]</td>
 		<td>2014-01-15</td>
-		<td>2.12</td>
+		<td>2.11</td>
 		<td>François Prunayre/Jesse Eichar</td>
 		<td>Motion Passed - Done</td>
 	</tr>
 	<tr>
 		<td>[[Refactoring editor]]</td>
 		<td>2014-02-25</td>
-		<td>2.12</td>
+		<td>2.11</td>
 		<td>François Prunayre</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td>[[JPA Data Layer]]</td>
 		<td>2013-10-05</td>
-		<td>2.12</td>
+		<td>2.11</td>
 		<td>Jesse Eichar</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td>Florent Gravin as GeoNetwork committer</td>
 		<td>2013-10-30</td>
-		<td></td>
+		<td>2.11</td>
 		<td>François Prunayre</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td>[[Refactoring Admin console]]</td>
 		<td>2013-10-28</td>
-		<td>2.12</td>
+		<td>2.11</td>
 		<td>François Prunayre</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td>Maria Arias de Reyna as GeoNetwork committer</td>
 		<td>2013-09-24</td>
-		<td></td>
+		<td>2.11</td>
 		<td>François Prunayre</td>
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td>Ability to load an attached WMC document in the map <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/proposals/OpenWMCfromCatalogue">proposals/OpenWMCfromCatalogue</a></td>
 		<td>21 Nov 2012</td>
-		<td></td>
+		<td>2.11</td>
 		<td>Paul van Genuchten</td>
 		<td>Done</td>
 	</tr>
 	<tr>
-		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/DependencyInjection">DependencyInjection</a></td>
-		<td> Use Spring Dependency injection to wire components together in system</td>
+		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/DependencyInjection">DependencyInjection</a> - Use Spring Dependency injection to wire components together in system</td>
 		<td>8 July 2012</td>
-		<td></td>
+		<td>2.11</td>
 		<td>Jesse Eichar</td>
 		<td>Done</td>
 	</tr>
 	<tr>
-		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/registers">Adding Register support to GeoNetwork</a></td>
+		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/registers">Adding Register support to GeoNetwork</a> - Adding Register support via ISO19135</td>
 		<td>26 Oct 2011</td>
+		<td>2.11</td>
 		<td><a class="ext-link" href="http://wiki.osgeo.org/wiki/User:simonp"><span class="icon"> </span>Simon Pigot</a></td>
-		<td> Adding Register support via ISO19135 to <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/GeoNetwork">GeoNetwork</a> </td>
 		<td> Under development </td>
 	</tr>
 	<tr>
 		<td> <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/LoadBalanceable">LoadBalanceable</a> </td>
 		<td>22 Mar 2012</td>
+
+		<td>2.11</td>
 		<td> <a class="ext-link" href="http://wiki.osgeo.org/wiki/User:Heikki"><span class="icon"> </span>Heikki Doeleman</a> </td>
-		<td> Make it possible to cluster </td>
 		<td> Proposed for vote </td>
 	</tr>
 	<tr>
 		<td> <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/ImprovedWorkflow">ImprovedWorkflow</a> </td>
 		<td>21 Sept 2012</td>
 		<td> <a class="ext-link" href="http://wiki.osgeo.org/wiki/User:Heikki"><span class="icon"> </span>Heikki Doeleman</a> </td>
-		<td> Improved workflow </td>
+		<td>2.11</td>
+		<td> Pending </td>
 	</tr>
 </table>
 
