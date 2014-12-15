@@ -83,6 +83,22 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 	</tr>
 </table>
 
+
+
+<a name="a3.0.1release"/>
+## 3.0.1 release
+
+<table>
+	<tr>
+		<th>Proposal</th>
+		<th>Date</th>
+		<th>Target version</th>
+		<th>Author(s)</th>
+		<th>Status</th>
+	</tr>
+</table>
+
+
 <a name="a3.0.0release"/>
 ## 3.0.0 release
 
@@ -152,13 +168,11 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 
 <table>
 	<tr>
-		<th>Date</th>
-		<th>Author</th>
 		<th>Proposal</th>
-		<th>Comment</th>
+		<th>Date</th>
+		<th>Target version</th>
+		<th>Author(s)</th>
 		<th>Status</th>
-		<th>Release target</th>
-		<th>Ticket#</th>
 	</tr>
 
         <tr>
@@ -247,49 +261,39 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
+		<td>Ability to load an attached WMC document in the map <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/proposals/OpenWMCfromCatalogue">proposals/OpenWMCfromCatalogue</a></td>
 		<td>21 Nov 2012</td>
+		<td></td>
 		<td>Paul van Genuchten</td>
-		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/proposals/OpenWMCfromCatalogue">proposals/OpenWMCfromCatalogue</a></td>
-		<td>Ability to load an attached WMC document in the map </td>
-		<td> Ongoing </td>
-		<td> 2.9.x </td>
-		<td> </td>
+		<td>Done</td>
 	</tr>
 	<tr>
-		<td>8 July 2012</td>
-		<td>Jesse Eichar</td>
 		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/DependencyInjection">DependencyInjection</a></td>
 		<td> Use Spring Dependency injection to wire components together in system</td>
-		<td> Ongoing </td>
-		<td> 2.9.x</td>
-		<td> </td>
+		<td>8 July 2012</td>
+		<td></td>
+		<td>Jesse Eichar</td>
+		<td>Done</td>
 	</tr>
 	<tr>
+		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/registers">Adding Register support to GeoNetwork</a></td>
 		<td>26 Oct 2011</td>
 		<td><a class="ext-link" href="http://wiki.osgeo.org/wiki/User:simonp"><span class="icon"> </span>Simon Pigot</a></td>
-		<td><a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/registers">Adding Register support to GeoNetwork</a></td>
 		<td> Adding Register support via ISO19135 to <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/GeoNetwork">GeoNetwork</a> </td>
 		<td> Under development </td>
-		<td> 2.8.x </td>
-		<td> </td>
 	</tr>
 	<tr>
+		<td> <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/LoadBalanceable">LoadBalanceable</a> </td>
 		<td>22 Mar 2012</td>
 		<td> <a class="ext-link" href="http://wiki.osgeo.org/wiki/User:Heikki"><span class="icon"> </span>Heikki Doeleman</a> </td>
-		<td> <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/LoadBalanceable">LoadBalanceable</a> </td>
 		<td> Make it possible to cluster </td>
 		<td> Proposed for vote </td>
-		<td> 2.9 </td>
-		<td> <a class="new ticket" href="http://trac.osgeo.org/geonetwork/ticket/432" title="enhancement: Make it possible to run multiple instances of GeoNetwork (new)">#432</a> </td>
 	</tr>
 	<tr>
+		<td> <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/ImprovedWorkflow">ImprovedWorkflow</a> </td>
 		<td>21 Sept 2012</td>
 		<td> <a class="ext-link" href="http://wiki.osgeo.org/wiki/User:Heikki"><span class="icon"> </span>Heikki Doeleman</a> </td>
-		<td> <a class="wiki" href="http://trac.osgeo.org/geonetwork/wiki/ImprovedWorkflow">ImprovedWorkflow</a> </td>
 		<td> Improved workflow </td>
-		<td> Proposed for vote </td>
-		<td> 2.9 </td>
-		<td> TBD </td>
 	</tr>
 </table>
 
