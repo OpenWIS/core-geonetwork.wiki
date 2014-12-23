@@ -1,7 +1,7 @@
 To create a proposal:
 
 1. copy the markdown in the proposal template page: [[proposal-template]] 
-2. Add a link to think page
+2. Add a link to this page
 3. Paste the Markdown copied in step one in your new page (You can create it by clicking on the link you created on this page in the table column Proposal)
 4. Fill out proposal.
 
