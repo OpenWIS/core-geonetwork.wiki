@@ -16,7 +16,7 @@
       <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/tree/refactor_ui">https://github.com/geonetwork/core-geonetwork/tree/refactor_search</a></td>
   </tr>
   <tr>
-      <td>Funding</td><td colspan="3">Mainly supported by Ifremer, Swisstopo, GrandLyon projects</td>
+      <td>Funding</td><td colspan="3">Mainly supported by Ifremer, Swisstopo, GrandLyon</td>
   </tr>
 </table>
 
@@ -41,6 +41,8 @@ New search service : /geonetwork/srv/eng/catalog.search
 #### On going task:
 
 * Settings: to be loaded from DB (and injected in the XSL for fast load) Cf. https://github.com/geonetwork/core-geonetwork/blob/refactor_search/web-ui/src/main/resources/catalog/js/custom/default/config.js#L14
+* Number of hits configuration using the pagination directive (remove https://github.com/geonetwork/core-geonetwork/blob/refactor_search/web-ui/src/main/resources/catalog/components/search/formfields/partials/hitsperpageCombo.html ?)
+
 
 # Participants
 
@@ -48,4 +50,4 @@ New search service : /geonetwork/srv/eng/catalog.search
 * Antoine Abt
 * François Prunayre
 
-This work was mainly supported by Metawal project.
+This work was mainly supported by geocat.ch, ifremer & GrandLyon
