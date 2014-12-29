@@ -35,36 +35,25 @@ Here are my proposals to be able to accomplish that.
 ### Nesting
 Currently it is still some nesting visible from the XML file:
 
-Current
-Proposal
-
+![Alignment](https://lh4.googleusercontent.com/-eipJrDo68h0/VKFctgE7-pI/AAAAAAAAAG4/ASGYd1psl1Y/w1258-h590-no/01-aligment.png)
 
 ### Cleaning
 The amount of lines separating the div fields is very distracting and unnecessary.
 the form.gn-editor fieldset > div.form-group.gn-field doesn’t need a line.:
 
-Current
-Proposal
-
-
+![fieldlines](https://lh3.googleusercontent.com/-ccJ3KEg8pig/VKFdKmo_7zI/AAAAAAAAAHQ/fYPXxNfl2aw/w1258-h588-no/02-fieldlines.png)
 
 ### Reorder fields
 The reorder interaction of field sets should be similar to the fields interaction. Don’t float the controls to the right.
 
-Current
-Proposal
-
-
-
+![Reorder](https://lh5.googleusercontent.com/-o7wlXXUPwNY/VKFe4HCoh_I/AAAAAAAAAH4/dRsWdkgMmcA/w1258-h598-no/05-reorder.png)
 
 ### Label vs Value
 It has been widely extended the use of black-bold-strong labels in forms. This probably comes from spreadsheet where the column titles needed to be clearly differentiated from the values and it didn’t make any sense to put values in bold.
 In a form like we we are showing the label must be clear but the value is most important.
 My suggestion is to use a single mid grey color in a normal font for labels and dark normal font for the values. 
 
-Current
-Proposal
-
+![label vs value](https://lh3.googleusercontent.com/-ZMWz0xbL7os/VKFeS_c-5CI/AAAAAAAAAHg/8EOb9fpid94/w1073-h785-no/03-label-value.png)
 
 Change label color from #333333 and # 858585 to #999999
 Change label weight from Bold to Normal
