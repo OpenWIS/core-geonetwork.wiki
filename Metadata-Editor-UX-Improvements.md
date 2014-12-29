@@ -98,19 +98,21 @@ Unfortunately this is not good enough specially when deleting a complete set sin
 ### Contextual actions.
 Currently each deletable field or fieldset shows an “x” at the far right. My proposal is to clean this visualization by showing contextual actions on hover giving a clear indication over which element or groups of elements will the action be performed to.
 
-![Contextual delete](https://lh4.googleusercontent.com/-xMEBdoF7_UA/VKFpL0bQC7I/AAAAAAAAAKI/kaAo3PyK81s/w664-h785-no/07-Contextual-delete.png)
-
 This approach relies on changing the labels of the affected fields to red which is also the visualization of required values and/or validation error and is not very evident since the change occurs at the left of the screen when I’m looking at the right.
+
+![Contextual delete](https://lh6.googleusercontent.com/LVvjmYmu5js-HX9jIYgkoAg4L-MN2CEPnRyMsxRmWVY=w1026-h785-no)
 
 In this proposal hovering the whole fieldset will change the background color and show the deleting contextual icon.
 
 The use of a tooltip is recommended when hovering the action icon.
 
+![proposed-delete-tooltip](https://lh4.googleusercontent.com/-ZMGWCZ1oD-A/VJmRjFYEe5I/AAAAAAAAAE8/BKohYsmhy9M/w228-h160-no/07-proposed-delete-tooltip.png)
+
 `<button type="button" class="btn btn-default" data-toggle="tooltip" data-placement="top" title="Tooltip on top">Tooltip on top</button>`
 
 Also the DIVs for the fields should have this type of interaction.
 
-![Contextual 2](https://lh4.googleusercontent.com/-HRPqLdtdBwM/VKFpMftVgdI/AAAAAAAAAKU/NX0nrNloHM8/w1260-h640-no/07-contextual-2.png)
+![proposed-delete-field](https://lh4.googleusercontent.com/-sFVuLDuOREE/VJmRjC51UAI/AAAAAAAAAFQ/SD4nOzPg3mw/w691-h190-no/07-proposed-delete-field.png)
 
 As an alternative from hovering, it would be nice to have interaction consistency when the field is on-focus. Also for small screen interaction it should be possible to touch the area to have it pre-selected and then perform the contextual action.
 
@@ -128,22 +130,24 @@ My proposal for the full view is basically applying all the Simple View improvem
 
 ![proposed-xml-nesting](https://lh6.googleusercontent.com/-yZOW0pywvLg/VJmRjix3ItI/AAAAAAAAAFg/r59-VHxqnGM/w378-h309-no/08-proposed-xml-nesting.png)
 
-`fieldset {
-    padding: 5px;
-    border: 1px solid #ebebeb;
-    border-radius: 3px;
-}`
+`    fieldset {
+        padding: 5px;
+        border: 1px solid #ebebeb;
+        border-radius: 3px;
+    }`
+
 This icons are `fa-caret-right` and `fa-caret-down`
 I was able to mock the hovering areas up with `stopPropagation`:
-`        $(function() {
-            $('fieldset').on('mouseover', function(e){
-                e.stopPropagation();
-                $(this).addClass('field-bg');
+
+`    $(function() {
+        $('fieldset').on('mouseover', function(e){
+            e.stopPropagation();
+            $(this).addClass('field-bg');
                 
-            }).on('mouseout', function(e){
-                $(this).removeClass('field-bg');
-            })
-        });`
+        }).on('mouseout', function(e){
+            $(this).removeClass('field-bg');
+        })
+    });`
 
 hovering color:
 `.field-bg { background-color: #f7f7f7; }`
@@ -167,7 +171,7 @@ Expand / Collapse would be nice but I can imagine the technical difficulties in 
 I see that the use of columns is not optimal for the labels nor for the contextual actions.
 Another layout should be considered with a fixed size for the labels and contextual action icons and adaptable for the fields.
 
-
+![columns](https://lh4.googleusercontent.com/QgrlVlpJDW3IjBwlDnww1gBvuA44i0UDyiiTcUKKXaE=w940-h78-no)
 
 ### Spacing
 The toolbar needs space on the right.
@@ -182,7 +186,7 @@ The secondary .navbar contents are a bit awkwardly placed in a container. This p
 
 ### Button colors
 The use of the button styles are a bit random. The styling should have a meaning.
-
+![button-meaning](https://lh4.googleusercontent.com/-GBs_dAhfodk/VKFyolMadYI/AAAAAAAAALY/Yz4iHaLgnPE/w459-h50-no/11-button-meaning.png)
 
 I don’t think we should abuse the use of them. For example there should be only one Primary.
 We should also question the order of the buttons. Save should be next to Save and close.
@@ -195,8 +199,7 @@ What if I changed my mind and I would like to “Cancel” the edition?
 Maybe the “Cancel” button should be renamed to “Revert changes”
 I’m not positive on the need of a “Cancel” cancel button but there should probably be a way to exit the editing mode like a “Back” button at the left of the secondary toolbar.
 
- 
-
+![back button](https://lh3.googleusercontent.com/-LyBQcItGr584mX50vAIAG6viCKuzcYGUrplbPpgStI=w221-h107-no)
 
 Hitting the Back button having made changes, should prompt a dialog asking if to save changes or to leave reverting them.
 
