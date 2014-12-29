@@ -43,6 +43,8 @@ New search service : /geonetwork/srv/eng/catalog.search
 * Settings: to be loaded from DB (and injected in the XSL for fast load) Cf. https://github.com/geonetwork/core-geonetwork/blob/refactor_search/web-ui/src/main/resources/catalog/js/custom/default/config.js#L14
 * Number of hits configuration using the pagination directive (remove https://github.com/geonetwork/core-geonetwork/blob/refactor_search/web-ui/src/main/resources/catalog/components/search/formfields/partials/hitsperpageCombo.html ?)
 * Need a fix https://github.com/geonetwork/core-geonetwork/blob/refactor_search/web-ui/src/main/resources/catalog/components/search/resultsview/partials/templateswitcher.html#L2
+* Why not importing table.less https://github.com/geonetwork/core-geonetwork/blob/refactor_search/web-ui/src/main/resources/catalog/style/gn_bootstrap.less#L14 ?
+
 
 # Participants
 
