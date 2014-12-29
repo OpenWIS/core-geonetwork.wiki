@@ -9,7 +9,7 @@
   </tr>
   <tr>
       <td>Resources</td><td>{If the resources are available or more are needed to finish work}</td>
-      <td>Ticket #</td><td>{A link to a ticket or issue related to this proposal}</td>
+      <td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/709">#709</a></td>
   </tr>
   <tr>
       <td>Source code</td><td colspan="3">{A link to the source code}</td>
