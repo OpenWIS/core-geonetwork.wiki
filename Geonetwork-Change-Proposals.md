@@ -37,20 +37,19 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Author(s)</th>
 		<th>Status</th>
 	</tr>
-<tr>
-<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/community-module">Community module</a></td>
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/community-module">Community module</a></td>
 		<td>2014-06-23</td>
 		<td>future</td>
 		<td>Paul van Genuchten</td>
 		<td></td>
-</tr>
-
+	</tr>
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/2014AngularEditorSkosThesaurusBrowser">Angular Editor SKOS Thesaurus browser</a></td>
 		<td>2014-10-15</td>
 		<td>2.12</td>
 		<td>Simon Pigot</td>
-		<td>In Progress<td>
+		<td>In Progress</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/ValidationReport">Validation Report</a></td>
@@ -72,14 +71,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2.12</td>
 		<td>François Prunayre</td>
 		<td>In Progress</td>
-	</tr>
-
-	<tr>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
 	</tr>
 </table>
 
@@ -110,7 +101,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Author(s)</th>
 		<th>Status</th>
 	</tr>
-
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Editor-UX-Improvements">Metadata Editor UX Improvements</a></td>
+		<td>2014-12-29</td>
+		<td>3.0</td>
+		<td>Max Martinez</td>
+		<td>Proposal</td>
+	</tr>
 	<tr>
 		<td>[[Refactoring Search]]</td>
 		<td>2014-12-01</td>
@@ -124,28 +121,28 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2014-11-13</td>
 		<td>2.12</td>
 		<td>Craig Jones/Angus Scheibner</td>
-		<td>Ready for Vote<td>
+		<td>Ready for Vote</td>
 	</tr>
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Java7Path">Java NIO File Path</a></td>
 		<td>2014-11-13</td>
 		<td>3.0</td>
 		<td>Jesse Eichar</td>
-		<td>Committed<td>
+		<td>Committed</td>
 	</tr>
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Inspire-Download-Service-As-Atom">Inspire Download Service As Atom</a></td>
 		<td>2014-11-3</td>
 		<td>2.12</td>
 		<td>Paul van Genuchten</td>
-		<td>In Progress<td>
+		<td>In Progress</td>
 	</tr>
 	<tr>
 		<td>[[Schema Formatters and Metadata Views]]</td>
 		<td>2014-10-15</td>
 		<td>3.0</td>
 		<td>Jesse Eichar</td>
-		<td>In Progress<td>
+		<td>In Progress</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Spring-MVC">Spring MVC</a></td>
