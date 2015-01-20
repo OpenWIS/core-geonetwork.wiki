@@ -23,7 +23,19 @@
 
 # Overview
 
-This proposal focus on a complete review of the search interface.
+This proposal focus on a complete review of the search interface using the AngularJS and Boostrap.
+
+The home page
+
+![Home](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWYi1HSlhDRjNGZ1k)
+
+![Search](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWUThBM0pLZnlmRFk)
+
+![Map](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWZGt6QXBrczdGOEE)
+
+![Metadata view](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWVGUzQVVOWXlQRDg)
+
+
 
 # Proposal Type
 
@@ -36,20 +48,11 @@ This proposal focus on a complete review of the search interface.
 
 # Proposal
 
-New search service : /geonetwork/srv/eng/catalog.search
-
-#### On going task:
-
-* Settings: to be loaded from DB (and injected in the XSL for fast load) Cf. https://github.com/geonetwork/core-geonetwork/blob/refactor_search/web-ui/src/main/resources/catalog/js/custom/default/config.js#L14
-* Number of hits configuration using the pagination directive (remove https://github.com/geonetwork/core-geonetwork/blob/refactor_search/web-ui/src/main/resources/catalog/components/search/formfields/partials/hitsperpageCombo.html ?)
-* Need a fix https://github.com/geonetwork/core-geonetwork/blob/refactor_search/web-ui/src/main/resources/catalog/components/search/resultsview/partials/templateswitcher.html#L2
-* Why not importing table.less https://github.com/geonetwork/core-geonetwork/blob/refactor_search/web-ui/src/main/resources/catalog/style/gn_bootstrap.less#L14 ?
-
-
 # Participants
 
 * Florent Gravin
 * Antoine Abt
 * François Prunayre
+
 
 This work was mainly supported by geocat.ch, ifremer & GrandLyon
