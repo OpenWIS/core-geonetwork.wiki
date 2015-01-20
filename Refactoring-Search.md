@@ -25,13 +25,29 @@
 
 This proposal focus on a complete review of the search interface using the AngularJS and Boostrap.
 
-The home page
+The home page provides main information about the catalog
 
 ![Home](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWYi1HSlhDRjNGZ1k)
 
+The search provides similar features as the ExtJS interface:
+* facets
+* templates for rendering results
+* selection
+* sorting, paging
+
+
 ![Search](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWUThBM0pLZnlmRFk)
 
+The map viewer is using OpenLayers 3 and provides similar features as the actual viewer.
+
+
 ![Map](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWZGt6QXBrczdGOEE)
+
+The metadata view could be created using different rendering engine:
+* Angular template
+* XSLT formatter
+* Groovy formatter
+
 
 ![Metadata view](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWVGUzQVVOWXlQRDg)
 
@@ -43,16 +59,22 @@ The home page
 * App: GeoNetwork client / Admin
 
 # Voting History
-* CFV ... : results are 
+* CFV 2015-01-20 : results are 
  * ...
 
 # Proposal
+
+The search interface is using Bootstrap, AngularJS and OL3.
+
+The 
+
 
 # Participants
 
 * Florent Gravin
 * Antoine Abt
 * François Prunayre
+* Jesse Eichar
 
 
 This work was mainly supported by geocat.ch, ifremer & GrandLyon
