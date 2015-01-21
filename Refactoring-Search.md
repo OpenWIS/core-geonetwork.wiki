@@ -56,7 +56,7 @@ The metadata view could be created using different rendering engine:
 # Proposal Type
 
 * Type: User interface
-* App: GeoNetwork client / Admin
+* App: GeoNetwork client / Search interface
 
 # Voting History
 * CFV 2015-01-20 : results are 
