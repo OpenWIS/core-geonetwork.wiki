@@ -77,4 +77,4 @@ The search interface is using Bootstrap, AngularJS and OL3.
 * Max Martínez Rivera
 * Maria Arias de Reyna
 
-This work was mainly supported by geocat.ch, ifremer & GrandLyon
+This work was mainly supported by geocat.ch, ifremer, GrandLyon, Cobweb
