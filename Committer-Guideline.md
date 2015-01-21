@@ -1,4 +1,3 @@
-# GeoNetwork Committer Guidelines
 
 ## Adding new committers
 
