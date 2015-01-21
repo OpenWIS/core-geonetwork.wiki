@@ -46,7 +46,7 @@ The map viewer is using OpenLayers 3 and provides similar features as the actual
 The metadata view could be created using different rendering engine:
 * Angular template
 * XSLT formatter
-* Groovy formatter
+* Groovy formatter see https://github.com/geonetwork/core-geonetwork/wiki/Schema-Formatters-and-Metadata-Views
 
 
 ![Metadata view](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWVGUzQVVOWXlQRDg)
@@ -66,7 +66,6 @@ The metadata view could be created using different rendering engine:
 
 The search interface is using Bootstrap, AngularJS and OL3.
 
-The 
 
 
 # Participants
@@ -75,6 +74,7 @@ The
 * Antoine Abt
 * François Prunayre
 * Jesse Eichar
-
+* Max Martínez Rivera
+* Maria Arias de Reyna
 
 This work was mainly supported by geocat.ch, ifremer & GrandLyon
