@@ -195,7 +195,8 @@ A reference should be made from the ATOM feed to a SKOS/RDF thesaurus on the JRC
 * Module: Inspire
 
 # Voting History
- * Vote Proposed: TBA
+ * Vote Proposed: 03/11/2014
+  * +1 from Jose, Francois
 
 
 # Participants
