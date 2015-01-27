@@ -133,9 +133,9 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Inspire-Download-Service-As-Atom">Inspire Download Service As Atom</a></td>
 		<td>2014-11-3</td>
-		<td>2.12</td>
+		<td>3.0</td>
 		<td>Paul van Genuchten</td>
-		<td>In Progress</td>
+		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td>[[Schema Formatters and Metadata Views]]</td>
