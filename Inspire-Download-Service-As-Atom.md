@@ -4,14 +4,16 @@
       <td>Contacts</td><td>Paul van Genuchten, Jose García</td>
   </tr>
   <tr>
-      <td>Status</td><td>OnGoing</td>
-      <td>Release</td><td>2.12</td>
+      <td>Status</td><td>Motion passed - Done</td>
+      <td>Release</td><td>3.0</td>
   </tr>
   <tr>
-      <td>Resources</td><td></td>
-      <td>Source code </td><td><a href="https://github.com/geonetwork/core-geonetwork/pull/666">#666</td>
+      <td>Resources</td><td>Available</td>
+<td>Ticket #</td><td><a href="https://github.com/geonetwork/core-geonetwork/issues/666">Ticket #666</a></td>
   </tr>
-
+ <tr>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/667">PR #667</a></td>
+  </tr>
   <tr>
       <td>Funding</td><td colspan="3">GeoNovum, Nordic countries</td>
   </tr>
