@@ -31,7 +31,7 @@ Currently, schema plugins are deployed in a GeoNetwork node by copying the folde
 
 **There is no changes to the schema configuration folder**. It only needs to be moved to a maven module. 
 
-**Those changes will be required to add the ISO19115-3 plugin** (https://github.com/geonetwork/schema-plugins/tree/master/iso19115-3).
+**Those changes will be required to add the ISO19115-3 plugin** (https://github.com/geonetwork/schema-plugins/tree/develop/iso19115-3).
 
 
 # Technical Details:
