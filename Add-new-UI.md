@@ -51,7 +51,9 @@ You need to check the following sections:
                   <directory>${project.basedir}/../myStyle/src/main/resources</directory>
             </resource>
 
- <plugin>
+On the jetty plugin, to be able to do mvn jetty:run
+
+     <plugin>
         <groupId>org.mortbay.jetty</groupId>
         <artifactId>jetty-maven-plugin</artifactId>
         <configuration>
@@ -60,6 +62,8 @@ You need to check the following sections:
               ${project.basedir}/src/main/webapp,
               ${rootProjectDir}/web-ui/src/main/resources/,
               ${rootProjectDir}/myStyle/src/main/resources/,
+
+And, optionally, maybe you have some Java source files you want to add by adding your new maven project as a maven dependency.
 
 ### Activate by default
 
