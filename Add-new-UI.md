@@ -12,4 +12,4 @@ The source code will have the same structure as in the catalog. The views have t
 
 ### Activate by default
 
-To activate this new UI by default, make sure there is a row on the settings table with the identifier "system/ui/defaultView". FOr example: "system/ui/defaultView";0;"n";10100;"myNewUI"
+To activate this new UI by default, make sure there is a row on the settings table with the identifier **system/ui/defaultView**. For example: "system/ui/defaultView";0;"n";10100;"myNewUI"
