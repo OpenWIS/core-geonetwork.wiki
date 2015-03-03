@@ -6,6 +6,8 @@ The source code will have the same structure as in the catalog. The views have t
 
 ## Configuration
 
+Even with an external project, you have to make geoNetwork know there is a new view that can be used.
+
 ### web-ui-wro-sources.xml
 
 You have to add your folders to this file so wro4j knows they are there:
@@ -58,9 +60,6 @@ You need to check the following sections:
               ${project.basedir}/src/main/webapp,
               ${rootProjectDir}/web-ui/src/main/resources/,
               ${rootProjectDir}/myStyle/src/main/resources/,
-
-
-### jetty plugin configuration
 
 ### Activate by default
 
