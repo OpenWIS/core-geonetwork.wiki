@@ -29,6 +29,37 @@ You have to add your folders to this file so wro4j knows they are there:
 
 ### web/pom.xml
 
+You need to check the following sections:
+
+      <plugin>
+        <artifactId>maven-war-plugin</artifactId>
+        <configuration>
+          <archiveClasses>true</archiveClasses>
+          <!-- Filter resources according to current profile properties
+              (see src/main/filters) and copy them to the webapp -->
+          <webResources>
+            <resource>
+              <directory>${project.basedir}/../schemas</directory>
+              <includes>
+               [...]
+            <resource>
+                  <directory>${project.basedir}/../web-ui/src/main/resources</directory>
+            </resource>
+            <resource>
+                  <directory>${project.basedir}/../myStyle/src/main/resources</directory>
+            </resource>
+
+ <plugin>
+        <groupId>org.mortbay.jetty</groupId>
+        <artifactId>jetty-maven-plugin</artifactId>
+        <configuration>
+            [...]
+            <resourcesAsCSV>
+              ${project.basedir}/src/main/webapp,
+              ${rootProjectDir}/web-ui/src/main/resources/,
+              ${rootProjectDir}/myStyle/src/main/resources/,
+
+
 ### jetty plugin configuration
 
 ### Activate by default
