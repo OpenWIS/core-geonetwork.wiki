@@ -4,6 +4,8 @@ The cleanest way to add a new UI is with an external maven project.
 
 The source code will have the same structure as in the catalog. The views have to be placed inside a catalog/views folder on src/main/resources
 
+Example: https://github.com/cobweb-eu/core-geonetwork/commit/f2724be0787565d3203afcbc20b92dfeb70e8e55
+
 ## Configuration
 
 Even with an external project, you have to make geoNetwork know there is a new view that can be used.
