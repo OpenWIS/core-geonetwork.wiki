@@ -10,7 +10,7 @@ Welcome to the core-geonetwork wiki!
 * [GeoNetwork website](http://geonetwork-opensource.org/)
 * [[Git merge/branching good practices]]
 * [[IRC Dev Meeting Logs]]
-* [[Add-your-own-customized-user-interface]]
+* [[Add your own customized user interface]]
 
 ## Events 
 
