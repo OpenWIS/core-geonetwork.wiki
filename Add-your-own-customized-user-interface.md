@@ -22,13 +22,10 @@ You have to add your folders to this file so wro4j knows they are there:
         <jsSource webappPath="catalog/views" pathOnDisk="${project.basedir}/../web-ui/src/main/resources" />
         <jsSource webappPath="catalog/components" pathOnDisk="${project.basedir}/../web-ui/src/main/resources"     />
     
-        <jsSource webappPath="catalog/views/myStyle"  pathOnDisk="${project.basedir}/../myStyle/src/main/resources" />
-    
         <cssSource webappPath="catalog/views" pathOnDisk="${project.basedir}/../web-ui/src/main/resources" />
         <cssSource webappPath="catalog/style" pathOnDisk="${project.basedir}/../web-ui/src/main/resources" />
     
         <cssSource webappPath="myStyle/style" pathOnDisk="${project.basedir}/../myStyle/src/main/resources" />
-        <cssSource webappPath="catalog/views/myStyle" pathOnDisk="${project.basedir}/../myStyle/src/main/resources" />
       </require>
 
 ### web/pom.xml
