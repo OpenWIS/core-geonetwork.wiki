@@ -10,6 +10,8 @@ Example: https://github.com/cobweb-eu/core-geonetwork/commit/f2724be0787565d3203
 
 Even with an external project, you have to make geoNetwork know there is a new view that can be used.
 
+You can either modify some config files as described below, or make your pom.xml copy all your resources to the web-ui/src/main/resources folder.
+
 ### web-ui-wro-sources.xml
 
 You have to add your folders to this file so wro4j knows they are there:
