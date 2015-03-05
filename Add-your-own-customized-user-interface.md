@@ -52,7 +52,14 @@ You need to check the following sections:
                   <directory>${project.basedir}/../myStyle/src/main/resources</directory>
             </resource>
 
-On the jetty plugin, to be able to do mvn jetty:run
+## Jetty plugin
+
+There is some inconsistency on how the jetty plugin and tomcat load resources. So, you have to add two more lines on the web-ui-wro-sources.xml to make mvn jetty:run work. But this breaks the building of the war, so remember to remove them before the final build:
+
+    <jsSource webappPath="catalog/views/myStyle"  pathOnDisk="${project.basedir}/../myStyle/src/main/resources" />
+    <cssSource webappPath="catalog/views/myStyle" pathOnDisk="${project.basedir}/../myStyle/src/main/resources" />
+ 
+On the jetty plugin description, to be able to do mvn jetty:run
 
      <plugin>
         <groupId>org.mortbay.jetty</groupId>
@@ -63,6 +70,7 @@ On the jetty plugin, to be able to do mvn jetty:run
               ${project.basedir}/src/main/webapp,
               ${rootProjectDir}/web-ui/src/main/resources/,
               ${rootProjectDir}/myStyle/src/main/resources/,
+           [...]
 
 And, optionally, maybe you have some Java source files you want to add by adding your new maven project as a maven dependency.
 
