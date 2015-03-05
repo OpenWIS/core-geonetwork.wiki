@@ -52,6 +52,8 @@ You need to check the following sections:
                   <directory>${project.basedir}/../myStyle/src/main/resources</directory>
             </resource>
 
+And, optionally, maybe you have some Java source files you want to add by adding your new maven project as a maven dependency.
+
 ## Jetty plugin
 
 There is some inconsistency on how the jetty plugin and tomcat load resources. So, you have to add two more lines on the web-ui-wro-sources.xml to make mvn jetty:run work. But this breaks the building of the war, so remember to remove them before the final build:
@@ -71,8 +73,6 @@ On the jetty plugin description, to be able to do mvn jetty:run
               ${rootProjectDir}/web-ui/src/main/resources/,
               ${rootProjectDir}/myStyle/src/main/resources/,
            [...]
-
-And, optionally, maybe you have some Java source files you want to add by adding your new maven project as a maven dependency.
 
 ### Activate by default
 
