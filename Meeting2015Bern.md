@@ -1,21 +1,47 @@
 # GeoNetwork Meeting 2015
 
-## Wednesday Morning
+## Wednesday
 
-* 8:30 - 9:00 : Arrival - Coffee
-* 9:00 : Official Begin - Welcome
-* 9:05 : Presentations
- * 9:05 : Geonetwork 3.0 overview (Florent Gravin, François Prunayre, Jesse Eichar)
- * 9:45 : geocat.ch3 (Carla Sieber, Michel Quinquis, André Schneider)
- * 10:05 : The flemisch GeoNetwork  branch and the flow into the Flemish Geoportal (Geraldine Nolf)
- * 10:25 : Why or why not moving to ISO19115-3 ? Status of implementation in GeoNetwork3 - Use case in Wallonia (François Prunayre)
- * 10:45 : Coffee break
- * 11:05 : PDOK light, it’s about low level use of the portal for open data requirements of local governments. (Ine de Visser)
- * 11:15 : (Maria Arias de Reyna)
-  * Opendata: DCAT, linked-data, RDF, SPARQL, CKAN,... how to merge with that universe
-  * Cobweb: Citizen science, Sensor Services and Crowd-data
-  * Social Features: Extending the catalog with social features like comments, suggest/upload data, forums,...
- * 11:45 : The Open Geoportal (Patrick Florance, Tufts University, USA, Christopher Barnett, Tufts University, USA)
- * 12:10 : Dynamic reporting and analysis of your catalogue - Use cases: INSPIRE Dashboard for EEA, MedSea project at Ifremer (François Prunayre)
+* 08:30 - 9:00 : Arrival - Coffee
+* 09:00 : Official Begin - Welcome
+* 09:05 : Presentations
+* 09:05 : Geonetwork 3.0 overview (Florent Gravin, François Prunayre, Jesse Eichar)
+* 09:45 : geocat.ch3 (Carla Sieber, Michel Quinquis, André Schneider)
+* 10:05 : The flemisch GeoNetwork  branch and the flow into the Flemish Geoportal (Geraldine Nolf)
+* 10:25 : Why or why not moving to ISO19115-3 ? Status of implementation in GeoNetwork3 - Use case in Wallonia (François Prunayre)
+* 10:45 : Coffee break
+* 11:05 : PDOK light, it’s about low level use of the portal for open data requirements of local governments. (Ine de Visser)
+* 11:15 : (Maria Arias de Reyna)
+ * Opendata: DCAT, linked-data, RDF, SPARQL, CKAN,... how to merge with that universe
+ * Cobweb: Citizen science, Sensor Services and Crowd-data
+ * Social Features: Extending the catalog with social features like comments, suggest/upload data, forums,...
+* 11:45 : The Open Geoportal (Patrick Florance, Tufts University, USA, Christopher Barnett, Tufts University, USA)
+* 12:10 : Dynamic reporting and analysis of your catalogue - Use cases: INSPIRE Dashboard for EEA, MedSea project at Ifremer (François Prunayre)
 * 12:35 : Lunch
 * 13:40 : Formatter (Jesse Eichar) 
+* ...
+ * more presentations ?
+ * topics to discuss in groups ?
+
+* 19:00 : Dinner in town of Berne
+ 
+## Thursday
+
+* 08:30 : Work in groups
+* 10:30 : Presentations of group results for all
+* 12:00 : Work in groups
+* 12:40 : Lunch
+* 13:40 : Work in groups
+* 15:00 : Presentations of group results for all
+* 16:30 : final discussion
+* 17:30 : official end of meeting
+ 
+
+## Friday
+
+No official program.
+
+People who wants to stay may use the rooms for:
+* Sprint code
+* Specifications of points discussed during the meeting
+* Discussions
