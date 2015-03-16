@@ -1,8 +1,8 @@
 # GeoNetwork Meeting 2015
 
-When ? 18-20 March 2015
-Where ? Swisstopo - Seftigenstrasse 264, CH-3084 Wabern http://www.swisstopo.admin.ch/internet/swisstopo/en/home/swisstopo/contact.html
-Who ? TODO
+* When ? 18-20 March 2015
+* Where ? Swisstopo - Seftigenstrasse 264, CH-3084 Wabern http://www.swisstopo.admin.ch/internet/swisstopo/en/home/swisstopo/contact.html
+* Who ? TODO
 
 
 ## Wednesday
