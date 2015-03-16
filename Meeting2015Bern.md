@@ -1,5 +1,9 @@
 # GeoNetwork Meeting 2015
 
+Place: Swisstopo - Seftigenstrasse 264, CH-3084 Wabern http://www.swisstopo.admin.ch/internet/swisstopo/en/home/swisstopo/contact.html
+Participants: TODO
+
+
 ## Wednesday
 
 * 08:30 - 9:00 : Arrival - Coffee
