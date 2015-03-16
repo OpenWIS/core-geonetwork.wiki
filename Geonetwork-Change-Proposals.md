@@ -158,20 +158,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>François Prunayre</td>
 		<td>Motion passed - Done</td>
 	</tr>
-</table>
-
-<a name="a2.11.xrelease"/>
-## 2.11.x release
-
-<table>
-	<tr>
-		<th>Proposal</th>
-		<th>Date</th>
-		<th>Target version</th>
-		<th>Author(s)</th>
-		<th>Status</th>
-	</tr>
-
         <tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Massive-Replace">Metadata Massive Replace</a></td>
 		<td>2014-04-22</td>
