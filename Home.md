@@ -14,5 +14,6 @@ Welcome to the core-geonetwork wiki!
 
 ## Events 
 
+* [GeoNetwork Bern meeting 2015](https://github.com/geonetwork/core-geonetwork/wiki/Meeting2015Bern)
 * [Bolsena 2014](https://github.com/geonetwork/core-geonetwork/wiki/Bolsena2014)
 * [[GeoNetwork and INSPIRE event November 2013]]
