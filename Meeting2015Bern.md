@@ -46,6 +46,8 @@
 
 No official program.
 
+Paricipants: ?
+
 People who wants to stay may use the rooms for:
 * Sprint code
 * Specifications of points discussed during the meeting
