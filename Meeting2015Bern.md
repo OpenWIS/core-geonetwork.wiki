@@ -11,6 +11,7 @@
 * 09:00 : Official Begin - Welcome
 * 09:05 : Presentations
 * 09:05 : Geonetwork 3.0 overview (Florent Gravin, François Prunayre, Jesse Eichar)
+ * Presentation:
  * Download: https://sourceforge.net/projects/geonetwork/files/GeoNetwork_unstable_development_versions/3.0.0RC0/
  * Online demo: http://apps.titellus.net/geonetwork/
 * 09:45 : geocat.ch3 (Carla Sieber, Michel Quinquis, André Schneider)
