@@ -2,7 +2,7 @@
 
 * When ? 18-20 March 2015
 * Where ? Swisstopo - Seftigenstrasse 264, CH-3084 Wabern http://www.swisstopo.admin.ch/internet/swisstopo/en/home/swisstopo/contact.html
-* Who ? TODO
+* Who ? https://docs.google.com/spreadsheets/d/1QoxyL98tPlOIRwBaaJiMaqzdY740ClEma9L8eaGj0KA/edit?pli=1#gid=0
 
 
 ## Wednesday
