@@ -31,6 +31,7 @@
 * ...
  * more presentations ?
  * topics to discuss in groups ?
+ * [Roadmap](https://docs.google.com/spreadsheets/d/1ZKr7ycv0PYHxIv2B2qKt0hZ5d6VRqb_iYQkJPg-LLjw/edit?usp=sharing)
 
 * 19:00 : Dinner in town of Berne
  
