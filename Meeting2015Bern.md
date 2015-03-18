@@ -10,13 +10,12 @@
 * 08:30 - 9:00 : Arrival - Coffee
 * 09:00 : Official Begin - Welcome
 * 09:05 : Presentations
-* 09:05 : Geonetwork 3.0 overview (Florent Gravin, François Prunayre, Jesse Eichar)
- * Presentation: https://drive.google.com/file/d/0BwyvNKYgG4ZWR2U3U3F1X1R1Y2c/view?usp=sharing
+* 09:05 : [Geonetwork 3.0 overview (Florent Gravin, François Prunayre, Jesse Eichar)](https://drive.google.com/file/d/0BwyvNKYgG4ZWR2U3U3F1X1R1Y2c/view?usp=sharing)
  * Download: https://sourceforge.net/projects/geonetwork/files/GeoNetwork_unstable_development_versions/3.0.0RC0/
  * Online demo: http://apps.titellus.net/geonetwork/
 * 09:45 : geocat.ch3 (Carla Sieber, Michel Quinquis, André Schneider)
 * 10:05 : The flemisch GeoNetwork  branch and the flow into the Flemish Geoportal (Geraldine Nolf)
-* 10:25 : Why or why not moving to ISO19115-3 ? Status of implementation in GeoNetwork3 - Use case in Wallonia (François Prunayre)
+* 10:25 : [Why or why not moving to ISO19115-3 ? Status of implementation in GeoNetwork3 - Use case in Wallonia (François Prunayre)](https://drive.google.com/file/d/0BwyvNKYgG4ZWYWpnY01qeXd1MWM/view?usp=sharing)
 * 10:45 : Coffee break
 * 11:05 : PDOK light, it’s about low level use of the portal for open data requirements of local governments. (Ine de Visser)
 * 11:15 : (Maria Arias de Reyna)
