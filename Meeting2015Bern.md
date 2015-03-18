@@ -23,7 +23,7 @@
  * [Cobweb](http://delawen.github.io/slides/201503-GeoNetwork3/cobweb.html#/): Citizen science, Sensor Services and Crowd-data
  * [Social Features](http://delawen.github.io/slides/201503-GeoNetwork3/socialFeatures.html#/): Extending the catalog with social features like comments, suggest/upload data, forums,...
 * 11:45 : The Open Geoportal (Patrick Florance, Tufts University, USA, Christopher Barnett, Tufts University, USA)
-* 12:10 : Dynamic reporting and analysis of your catalogue - Use cases: INSPIRE Dashboard for EEA, MedSea project at Ifremer (François Prunayre)
+* 12:10 : [Dynamic reporting and analysis of your catalogue - Use cases: INSPIRE Dashboard for EEA, MedSea project at Ifremer (François Prunayre)](https://drive.google.com/file/d/0BwyvNKYgG4ZWelNmNThLcjJMclU/view?usp=sharing)
 * 12:35 : Lunch
 * 13:40 : Formatter (Jesse Eichar) 
 * * : UX@GN3 (Max Martinez Riviera) 
