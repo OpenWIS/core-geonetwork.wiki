@@ -15,7 +15,7 @@
  * Online demo: http://apps.titellus.net/geonetwork/
 * 09:45 : geocat.ch3 (Carla Sieber, Michel Quinquis, André Schneider)
 * 10:05 : The flemisch GeoNetwork  branch and the flow into the Flemish Geoportal (Geraldine Nolf)
-* 10:25 : [Why or why not moving to ISO19115-3 ? Status of implementation in GeoNetwork3 - Use case in Wallonia (François Prunayre)](https://drive.google.com/file/d/0BwyvNKYgG4ZWYWpnY01qeXd1MWM/view?usp=sharing)
+* 10:25 : [Why or why not moving to ISO19115-3 ? Status of implementation in GeoNetwork3 - Use case in Wallonia (François Prunayre)](https://drive.google.com/file/d/0BwyvNKYgG4ZWc2h5Rl9tZVVGSnc/view?usp=sharing)
 * 10:45 : Coffee break
 * 11:05 : PDOK light, it’s about low level use of the portal for open data requirements of local governments. (Ine de Visser)
 * 11:15 : (Maria Arias de Reyna)
