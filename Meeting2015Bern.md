@@ -27,6 +27,7 @@
 * 12:10 : Dynamic reporting and analysis of your catalogue - Use cases: INSPIRE Dashboard for EEA, MedSea project at Ifremer (François Prunayre)
 * 12:35 : Lunch
 * 13:40 : Formatter (Jesse Eichar) 
+* * : UX@GN3 (Max Martinez Riviera) 
 * ...
  * more presentations ?
  * topics to discuss in groups ?
