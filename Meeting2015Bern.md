@@ -28,6 +28,7 @@
 * 12:35 : Lunch
 * 13:40 : Formatter (Jesse Eichar) 
 * * : UX@GN3 (Max Martinez Riviera) 
+ * Presentation: [UX @ GN3](http://slides.com/cicuta33/uxgn3/fullscreen#/)
 * ...
  * more presentations ?
  * topics to discuss in groups ?
