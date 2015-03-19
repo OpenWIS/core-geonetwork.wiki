@@ -1,3 +1,5 @@
+# Wizards
+
 ## UI / Editing Wizard editor mode
 
 https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizard-to-create-metadata
@@ -27,6 +29,9 @@ https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizar
 
  * Admin interface to define: **link to schematron error** and the wizard to solve the error
  * Have default suggestions for GeoNetwork, ISO and INSPIRE schematrons
+ * We hope that many errors that need wizards are solved with the completeness wizards
+
+# Social
 
 ## UI / Search Storing queries, favorites. Extended User Profile, Suggest content based on user actions
 
