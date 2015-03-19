@@ -3,3 +3,4 @@
 - Only public
 - In tomcat/varnish cache?
 - SCO tuning is important
+- How do we warm up cache?
