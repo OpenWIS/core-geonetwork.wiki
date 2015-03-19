@@ -49,3 +49,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizar
 
 ## Social network User comments & feedback, Report errors - a Social extension
 
+ * Like button (using facebook?)
+ * Send complementary information about (meta)data
+ * Send emails to the data provider (if there is an email defined in the metadata and a mail server defined on GeoNetwork)?
+ * Add troll-blocking tools
