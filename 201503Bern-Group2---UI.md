@@ -18,6 +18,8 @@ https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizar
  * Being able to look for related elements as suggestions (dictionary?)
  * Add rules/XSLT transformations linked to a step of the wizard
  * Very simple UX, not for experts
+ * For defining wizards we can reuse other wizards (from components, maybe, or completeness)
+ * Limited time to complete wizard (max 15m min p.e.)
 
 ## UI / Editing Completeness indicator
 
