@@ -10,3 +10,8 @@ Other considerations are
 * If harvester execution is sharded, what happens when an instance is shutdown
 * What tool would be used to coordinate between instances
 * etc...
+
+* Use Path backed by DB for scaling so all data goes to DB and can be shared, duplicated, etc...  Maybe sharded?
+* Thesaurus is bound to disk because of the RDF library we are using we need to move to a new thesaurus technology
+* Keeping index in sync across all instances can be difficult.
+* Maybe put full MD in solr and rendering only from solr so read-only doesn't use DB.  Only writes/updates uses DB (except for download resources)
