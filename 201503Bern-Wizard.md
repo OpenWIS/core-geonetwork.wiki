@@ -1,1 +1,1 @@
-UI / Editing Wizard editor mode
+Just redirects to [[Proposal:-introduce-a-wizard-to-create-metadata]] But keep this page so we know we discussed this in Bern.
