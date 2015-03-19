@@ -33,10 +33,19 @@ https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizar
  * Have default suggestions for GeoNetwork, ISO and INSPIRE schematrons
  * We hope that many errors that need wizards are solved with the completeness wizards
 
+ * Check about current suggestions!!!!!!!!!!!!!
+
 # Social
 
 ## UI / Search Storing queries, favorites. Extended User Profile, Suggest content based on user actions
 
+ * Be notified of actions from other users on the same groups
+ * Be affected by actions from other users on the same groups
+ * Show related metadata based on previously metadata seen (keywords, categories, related on the metadata, operateson, object catalog, organizations, ...?)
+ * Like Amazon, store if A looks at md1 and then md2, offer md2 to people looking at md1
+ * Research search engines algorithms
+ * Personal profile attribute to activate or deactive suggestions
+ * Semantic database?
 
 ## Social network User comments & feedback, Report errors - a Social extension
 
