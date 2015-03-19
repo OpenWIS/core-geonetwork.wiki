@@ -46,6 +46,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizar
  * Research search engines algorithms
  * Personal profile attribute to activate or deactive suggestions
  * Semantic database?
+ * Calculated attributes on the public user profile showing general completeness on their own metadata
 
 ## Social network User comments & feedback, Report errors - a Social extension
 
