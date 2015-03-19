@@ -37,6 +37,7 @@
  
 ## Thursday
 
+* http://www.planitpoker.com/board/#/room/339666cd75ce4a539301e3867a8fbaec
 * 08:30 : Work in groups
 * 10:30 : Presentations of group results for all
 * 12:00 : Work in groups
