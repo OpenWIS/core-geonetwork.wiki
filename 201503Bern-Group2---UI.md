@@ -1,6 +1,25 @@
-# Wizards
+# Size
 
-## UI / Editing Wizard editor mode
+## Wizards
+
+### UI / Editing Wizard editor mode
+
+### UI / Editing Completeness indicator
+
+### UI / Editing Fixing errors - suggestions
+
+## Social
+
+### UI / Search Storing queries, favorites. Extended User Profile, Suggest content based on user actions
+
+### Social network User comments & feedback, Report errors - a Social extension
+
+
+# Description of tasks
+
+## Wizards
+
+### UI / Editing Wizard editor mode
 
 https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizard-to-create-metadata
 
@@ -22,13 +41,13 @@ https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizar
  * Limited time to complete wizard (max 15m min p.e.)
  * On the search add a parameter to filter on completeness
 
-## UI / Editing Completeness indicator
+### UI / Editing Completeness indicator
 
  * Open wizard for this specific indicator
  * Admin interface to define: XSLT rule to trigger completeness indicator, wizard, numeric percentage
  * Have default indicators for GeoNetwork, ISO and INSPIRE schematrons
 
-## UI / Editing Fixing errors - suggestions
+### UI / Editing Fixing errors - suggestions
 
  * Admin interface to define: **link to schematron error** and the wizard to solve the error
  * Have default suggestions for GeoNetwork, ISO and INSPIRE schematrons
@@ -36,9 +55,9 @@ https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizar
 
  * Check about current suggestions!!!!!!!!!!!!!
 
-# Social
+## Social
 
-## UI / Search Storing queries, favorites. Extended User Profile, Suggest content based on user actions
+### UI / Search Storing queries, favorites. Extended User Profile, Suggest content based on user actions
 
  * Be notified of actions from other users on the same groups
  * Be affected by actions from other users on the same groups
@@ -49,7 +68,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizar
  * Semantic database?
  * Calculated attributes on the public user profile showing general completeness on their own metadata
 
-## Social network User comments & feedback, Report errors - a Social extension
+### Social network User comments & feedback, Report errors - a Social extension
 
  * Like button (using facebook?)
  * Send complementary information about (meta)data
