@@ -4,16 +4,25 @@
 
 ### UI / Editing Wizard editor mode
 
+Difficulties: user interface to define wizards, framework for wizards.
+
 ### UI / Editing Completeness indicator
 
+Once we have the previous one, the difficult is the UI to define the triggers of the wizards.
+
 ### UI / Editing Fixing errors - suggestions
+
+Once we have the previous one, the only difficult is linking to the schematron error.
 
 ## Social
 
 ### UI / Search Storing queries, favorites. Extended User Profile, Suggest content based on user actions
 
+Difficult here: relation algorithm for suggest metadata.
+
 ### Social network User comments & feedback, Report errors - a Social extension
 
+The basic is very basic, but a good messaging, liking and notifying system have to be built from scratch.
 
 # Description of tasks
 
