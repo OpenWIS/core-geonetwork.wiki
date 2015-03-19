@@ -25,7 +25,8 @@ https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizar
 
 ## UI / Editing Fixing errors - suggestions
 
-
+ * Admin interface to define: **link to schematron error** and the wizard to solve the error
+ * Have default suggestions for GeoNetwork, ISO and INSPIRE schematrons
 
 ## UI / Search Storing queries, favorites. Extended User Profile, Suggest content based on user actions
 
