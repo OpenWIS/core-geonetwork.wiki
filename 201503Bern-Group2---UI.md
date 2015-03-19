@@ -20,6 +20,7 @@ https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizar
  * Very simple UX, not for experts
  * For defining wizards we can reuse other wizards (from components, maybe, or completeness)
  * Limited time to complete wizard (max 15m min p.e.)
+ * On the search add a parameter to filter on completeness
 
 ## UI / Editing Completeness indicator
 
