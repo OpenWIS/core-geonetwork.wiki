@@ -59,8 +59,8 @@ https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizar
 
 # Authors
 
-Geraldine Nolf geraldine.nolf@agiv.be
+Geraldine Nolf geraldine.nolf at agiv.be
 
-Arnaud De Groof arnaud.degroof@spacebel.be
+Arnaud De Groof arnaud.degroof at spacebel.be
 
-María Arias de Reyna maria.arias@geocat.net
+María Arias de Reyna maria.arias at geocat.net
