@@ -10,3 +10,4 @@ Consideration:
 * Migrating spring MVC will simplify because config & resources code, etc.. can be in single module
 * Wro4j configuration files to be auto-discoverable within a jar or within the webapp
  * convention based lookup for the configuration
+
