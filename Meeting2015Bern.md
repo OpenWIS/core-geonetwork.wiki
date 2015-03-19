@@ -13,7 +13,7 @@
 * 09:05 : [Geonetwork 3.0 overview (Florent Gravin, François Prunayre, Jesse Eichar)](https://drive.google.com/file/d/0BwyvNKYgG4ZWR2U3U3F1X1R1Y2c/view?usp=sharing)
  * Download: https://sourceforge.net/projects/geonetwork/files/GeoNetwork_unstable_development_versions/3.0.0RC0/
  * Online demo: http://apps.titellus.net/geonetwork/
-* 09:45 : geocat.ch3 (Carla Sieber, Michel Quinquis, André Schneider) (https://docs.google.com/presentation/d/1L-mksugw3UrEbjWTPwHIaQUj2c7hkUuwJ4z5_Fkp3GA/edit#slide=id.ga94183ece_2_33)
+* 09:45 : [geocat.ch3 (Carla Sieber, Michel Quinquis, André Schneider)](https://docs.google.com/presentation/d/1L-mksugw3UrEbjWTPwHIaQUj2c7hkUuwJ4z5_Fkp3GA/edit#slide=id.ga94183ece_2_33)
 * 10:05 : The flemisch GeoNetwork  branch and the flow into the Flemish Geoportal (Geraldine Nolf)
 * 10:25 : [Why or why not moving to ISO19115-3 ? Status of implementation in GeoNetwork3 - Use case in Wallonia (François Prunayre)](https://drive.google.com/file/d/0BwyvNKYgG4ZWc2h5Rl9tZVVGSnc/view?usp=sharing)
 * 10:45 : Coffee break
