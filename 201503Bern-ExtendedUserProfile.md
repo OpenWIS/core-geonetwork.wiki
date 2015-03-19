@@ -1,0 +1,1 @@
+UI / Search Storing queries, favorites. Extended User Profile, Suggest content based on user actions
