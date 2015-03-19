@@ -1,0 +1,5 @@
+- Need building of cached webpages to indexing
+- Make it friendly for google to crawl
+- Only public
+- In tomcat/varnish cache?
+- SCO tuning is important
