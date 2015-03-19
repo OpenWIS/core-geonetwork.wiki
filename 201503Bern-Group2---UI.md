@@ -1,5 +1,34 @@
-UI / Editing Wizard editor mode
-UI / Editing Completness indicator
-UI / Editing Fixing errors - suggestions
-UI / Search Storing queries, favorites. Extended User Profile, Suggest content based on user actions
-Social network User comments & feedback, Report errors - a Social extension
+## UI / Editing Wizard editor mode
+
+https://github.com/geonetwork/core-geonetwork/wiki/Proposal%3A-introduce-a-wizard-to-create-metadata
+
+ * Next-next wizard with very simple fields
+ * Author details are the user that is creating the metadata
+ * Redirect to metadata view
+ * Default settings defined by each organization/group/catalog?? Distribution, authoring,... Defined by the administrator, they are automatically added to each metadata
+ * Drag & Drop for resources
+ * First dialogs are decision yes/no questions to determine the template to use (INSPIRE? Service?...)
+ * Admin UI to define the workflow of the wizard and what templates are used on each question-path.
+ * Detailed suggestions with concrete examples on each field that has to be filled
+ * Limit the free texts on the wizards, better use pre-defined values. 
+ * Combination of elements defining the values of other fields.
+ * Being able to view related metadata to copy elements
+ * Being able to look for related elements as suggestions (dictionary?)
+ * Add rules/XSLT transformations linked to a step of the wizard
+ * Very simple UX, not for experts
+
+## UI / Editing Completeness indicator
+
+ * Open wizard for this specific indicator
+ * Admin interface to define: XSLT rule to trigger completeness indicator, wizard, numeric percentage
+ * Have default indicators for GeoNetwork, ISO and INSPIRE schematrons
+
+## UI / Editing Fixing errors - suggestions
+
+
+
+## UI / Search Storing queries, favorites. Extended User Profile, Suggest content based on user actions
+
+
+## Social network User comments & feedback, Report errors - a Social extension
+
