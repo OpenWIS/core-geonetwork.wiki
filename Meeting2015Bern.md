@@ -55,6 +55,8 @@ No official program.
 Participants: ?, Maria, Max, Vincent, Francois
 
 People who wants to stay may use the rooms for:
-* Sprint code
+* Sprint code 
+ * v3.0.0 https://github.com/geonetwork/core-geonetwork/issues?q=is%3Aopen+is%3Aissue+milestone%3A3.0.0
+ * ...
 * Specifications of points discussed during the meeting
 * Discussions
