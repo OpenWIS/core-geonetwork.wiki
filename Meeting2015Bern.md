@@ -52,7 +52,7 @@
 
 No official program.
 
-Participants: ?, Maria, Max, Vincent, Francois, Jesse
+Participants: ?, Maria, Max, Vincent, Francois, Jesse, Chris
 
 People who wants to stay may use the rooms for:
 * Sprint code 
