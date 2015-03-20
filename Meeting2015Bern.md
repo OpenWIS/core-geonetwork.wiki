@@ -4,6 +4,8 @@
 * Where ? Swisstopo - Seftigenstrasse 264, CH-3084 Wabern http://www.swisstopo.admin.ch/internet/swisstopo/en/home/swisstopo/contact.html
 * Who ? https://docs.google.com/spreadsheets/d/1QoxyL98tPlOIRwBaaJiMaqzdY740ClEma9L8eaGj0KA/edit?pli=1#gid=0
 
+User stories relations and dependencies
+![US relations and dependencies](https://cloud.githubusercontent.com/assets/1844096/6750063/d91d634a-cef6-11e4-9045-7810d829a2ac.jpg)
 
 ## Wednesday
 
