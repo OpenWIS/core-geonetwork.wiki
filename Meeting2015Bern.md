@@ -36,6 +36,7 @@ User stories relations and dependencies
  * [Roadmap](https://docs.google.com/spreadsheets/d/1ZKr7ycv0PYHxIv2B2qKt0hZ5d6VRqb_iYQkJPg-LLjw/edit?usp=sharing)
 
 * 19:00 : Dinner in town of Berne
+![Kronhaus Keller](https://cloud.githubusercontent.com/assets/1844096/6777792/4760d884-d14d-11e4-8d20-c76a8ce8263c.JPG)
  
 ## Thursday
 
