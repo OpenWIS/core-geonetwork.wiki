@@ -71,7 +71,36 @@ New sections to be added to the doc:
 * https://github.com/geonetwork/core-geonetwork/wiki/Multinodes-mode
 * TODO
 
+* Proposition de plan pour la documentation en français:
+ 
+1. Introduction
 
+2. Configurer son catalogue >> introduction
+  * Définir les paramètres du catalogue
+  * Gérer des utilisateurs et groupes
+
+3. Gérer les nomenclatures >> introduction
+  * Thésaurus
+  * Annuaires
+  * Standards de métadonnées
+
+4. Gérer le contenu de son catalogue >> introduction
+  * Créer des modèles de fiches
+  * Créer de nouvelles fiches
+  * Importer de nouvelles fiches
+  * Moissonner des catalogues externes
+  * Les outils pour gérer son stock de métadonnées
+
+5. Rendre disponible ses métadonnées >> introduction
+  * Publier ses métadonnées
+  * Rechercher des ressources
+  * Rendre accessible ses métadonnées dans un service CSW
+
+6. Informations sur le contenu du catalogue >> introduction
+  * Statistiques et statuts
+  * Rapports
+
+7. Glossaire
 
 # Proposal Type
 * Type: Documentation
