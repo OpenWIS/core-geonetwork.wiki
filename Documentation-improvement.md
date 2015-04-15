@@ -89,7 +89,7 @@ New sections to be added to the doc:
   * Créer de nouvelles fiches
   * Importer de nouvelles fiches
   * Moissonner des catalogues externes
-  * Les outils pour gérer son stock de métadonnées
+  * Gérer son stock de métadonnées
 
 5. Rendre disponible ses métadonnées >> introduction
   * Publier ses métadonnées
