@@ -34,7 +34,7 @@ The goals of this proposal on the documentation are:
 * Start a new documentation from scratch (drop the old one)
 * Create a dedicated repository on github with a documenter team (which will be a submodule in core-geonetwork) in order to have a simple repository to make contribution easy
 * Table of content (see demo web site http://docs.titellus.net/geonetwork/en/)
-* Add link in the application to the doc
+* Add link in the application to the doc (to be done once the documentation written)
 
 ![Need help links](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWaUlJZlVZRUdOOXc)
 
@@ -45,14 +45,12 @@ The goals of this proposal on the documentation are:
 
 
 * Use rst format
-* Use readthedoc theme for sping
+* Use readthedoc theme for sphinx
 
 ![Them](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWZ050LXdQOFI4MU0)
 
-* Build the documentation using sphinx and maven (no need for make as we do now)
-* Languages: 
- * user guide at least in English and French
- * dev guide in english only on github
+* Build the documentation using sphinx and maven (no need for make as we do now - easier build)
+* Languages: at least in English and optionally in French
 * Publication:
  * online website http://geonetwork-opensource.org/
  * with the application
