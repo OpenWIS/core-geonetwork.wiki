@@ -9,7 +9,7 @@
   </tr>
   <tr>
       <td>Resources</td><td>François, Jean Pommier, Etienne Taffoureau</td>
-      <td>Sources</td><td>https://github.com/geosource-catalogue/doc</td>
+      <td>Ticket #</td><td></td>
   </tr>
   <tr>
       <td>Source code</td><td colspan="3"></td>
@@ -54,6 +54,8 @@ The goals of this proposal on the documentation are:
 * Publication:
  * online website http://geonetwork-opensource.org/
  * with the application
+
+Demo repository: https://github.com/geosource-catalogue/doc
 
 
 # Proposal Type
