@@ -9,7 +9,7 @@
   </tr>
   <tr>
       <td>Resources</td><td>François, Jean Pommier, Etienne Taffoureau</td>
-      <td>Ticket #</td><td></td>
+      <td>Sources</td><td>https://github.com/geosource-catalogue/doc</td>
   </tr>
   <tr>
       <td>Source code</td><td colspan="3"></td>
