@@ -23,9 +23,8 @@
 # Overview
 
 The goals of this proposal on the documentation are:
-* better access to the documentation from the application
-* update the doc to the new user interface
-* clean out-of-date information
+* define how to provide access to the documentation from the application
+* define the documentation table of content to be updated and populated based on the GeoNetwork 3 user interface
 
 
 
@@ -34,7 +33,8 @@ The goals of this proposal on the documentation are:
 * Start a new documentation from scratch (drop the old one)
 * Create a dedicated repository on github with a documenter team (which will be a submodule in core-geonetwork) in order to have a simple repository to make contribution easy
 * Table of content (see demo web site http://docs.titellus.net/geonetwork/en/)
-* Add link in the application to the doc (to be done once the documentation written)
+* Define rules to write documentation (http://docs.titellus.net/geonetwork/en/contributing/writing-documentation.html)
+* Add link in the application to the doc (to be done once the documentation is available)
 
 ![Need help links](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWaUlJZlVZRUdOOXc)
 
@@ -49,7 +49,7 @@ The goals of this proposal on the documentation are:
 
 ![Them](https://drive.google.com/uc?export=download&id=0BwyvNKYgG4ZWZ050LXdQOFI4MU0)
 
-* Build the documentation using sphinx and maven (no need for make as we do now - easier build)
+* Build the documentation using sphinx and maven (no need for make as we do now - for easier build)
 * Languages: at least in English and optionally in French
 * Publication:
  * online website http://geonetwork-opensource.org/
@@ -63,7 +63,7 @@ Demo repository: https://github.com/geosource-catalogue/doc
 * Module: docs
 
 # Voting History
- * Vote Proposed: TBA
+ * Vote Proposed: 2015/05/04
 
 # Participants
  * Etienne Taffoureau
