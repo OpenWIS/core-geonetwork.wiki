@@ -27,6 +27,10 @@ The goals of this proposal on the documentation are:
 * define the documentation table of content to be updated and populated based on the GeoNetwork 3 user interface
 
 
+Motivation:
+* current doc contains lot of out-of-date information (text and screenshots)
+* current doc does not contain doc on some features
+
 
 # Proposal
 
