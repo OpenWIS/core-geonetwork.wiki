@@ -1,3 +1,5 @@
+
+***
 # Bolsena 2015
 
 ## What new features are being currently developed?
@@ -76,7 +78,9 @@ Current status: Testing. Possible merge back to trunk at some point.
 
 ### WPS easily accesible from GeoNetwork
 
-//TODO
+UI module/controls to easily manage WPS service.
+
+Current status: Ongoing.
 
 ### ISO19115-3
 
