@@ -1,7 +1,7 @@
 # Bolsena 2015
 
-[[Bolsena-2015/#what-new-features-are-being-currently-developed]]
-[[Bolsena-2015/#things-we-should-focus-on]]
+* [Bolsena-2015/#what-new-features-are-being-currently-developed](What new features)
+* [Bolsena-2015/#things-we-should-focus-on](Things we should)
 
 ## What new features are being currently developed?
 
