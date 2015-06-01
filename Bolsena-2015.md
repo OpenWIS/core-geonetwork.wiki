@@ -54,7 +54,9 @@ Current status: Done in Cobweb. We have to decide if we want this on trunk.
 
 ### Event System
 
-//TODO
+To simplify development fo customizations in GeoNetwork without having to modify the source code of GeoNetwork, we created the event system. This system (right now supports only basic events) will fire some events when certain things happen in GeoNetwork (create metadata,update user, login) and then a developer can listen to that event and fire some specific code associated to it.
+
+Current status: Done and merged.
 
 ### GeoData Store
 
@@ -66,7 +68,9 @@ Current status: Done in Cobweb. We have to decide if we want this on trunk.
 
 ### Download wizard
 
-//TODO
+Taken from NGR. WFS servers can be contacted by GeoNetwork so the data gets downloaded. The user can select format (shapefile, geojson, whatever the server supports) and filter by bounding box.
+
+Current status: Need merging from 2.10.something.
 
 ### DCAT mapping
 
@@ -80,7 +84,9 @@ New services to get all the public metadata.
 
 ### ISO19115-3
 
-//TODO
+https://github.com/metadata101/iso19115-3
+
+Current status: Done.
 
 ### GeoSource 3
 
