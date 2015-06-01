@@ -20,18 +20,6 @@
 
 //TODO
 
-### List of UI examples on Documentation
-
-//TODO
-
-### Document UI features not in default
-
-//TODO
-
-### Angular documentation (GN modules)
-
-//TODO
-
 ### Wizards
 
 //TODO
@@ -110,10 +98,25 @@ New services to get all the public metadata.
 
 //TODO
 
+## Things we should focus on
+//TODO
+
 ### What to do with new translations
 
 //TODO
 
 ### Good practices on developing
+
+//TODO
+
+### List of UI examples on Documentation
+
+//TODO
+
+### Document UI features not in default
+
+//TODO
+
+### Angular documentation (GN modules)
 
 //TODO
