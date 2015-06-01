@@ -40,11 +40,15 @@ Current status: Done for Cobweb, but still needs polishing to remove very strong
 
 ### GeoXACML
 
-//TODO
+Cobweb is experimenting with GeoXACML.
+
+Current status: Are we interested on it?
 
 ### SOS display/view/download
 
-//TODO
+As with WFS, we need some way to display and download data from SOS.
+
+Current status: To be started soon.
 
 ### Show links of related metadata
 
