@@ -142,8 +142,8 @@ We should document the different angular modules of GeoNetwork, so adding new fe
 
 ### Check UI testing and restart it
 
-Protractor: https://angular.github.io/protractor/#/
-Integration Tests
-Unit Tests
+* Protractor: https://angular.github.io/protractor/#/
+* Integration Tests
+* Unit Tests
 
 We should improve them and make sure the tests pass.
