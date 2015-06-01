@@ -16,7 +16,7 @@ Current status: Deployed, but not official.
 
 ### ETL: Automatic Extraction of shp/gml/kml/...
 
-//TODO
+There are a couple of systems (EC, Tufts) that read an original GIS file and then create the metadata associated to it. We should decide which one to use, polish it and merge it back to GeoNetwork.
 
 ### Separated maven project for customizations (UI, services)
 
@@ -30,7 +30,11 @@ Current status: Documentation ongoing.
 
 ### Join/Reject Group Privileges
 
-//TODO
+Trying to make GeoNetwork more social, groups is something we can make more dynamic. Groups should have a boolean to indicate if they are public or not. And it they are public (or we can say: they accept users), then a user should have an option to request joining that group.
+
+This join can be made automatically or maybe some useradmin of the group should be able to accept or reject the request.
+
+We also need some configuration to be able to disable it.
 
 ### Suggest comments/improvements to metadata (ISO)
 
