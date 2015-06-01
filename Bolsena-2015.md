@@ -1,5 +1,8 @@
 # Bolsena 2015
 
+[[#what-new-features-are-being-currently-developed]]
+[[#things-we-should-focus-on]]
+
 ## What new features are being currently developed?
 
 //TODO
