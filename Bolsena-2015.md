@@ -166,7 +166,7 @@ Current status: Proposal.
 
 Minimap obstructing the view of results.
 Home results overview in three columns.
-Too many hidden icons of small breakpont?
+Too many hidden icons of small breakpoint?
 Labels missing on the tool bar.
 Main action buttons at the top (Add new record, import, manage)
 
