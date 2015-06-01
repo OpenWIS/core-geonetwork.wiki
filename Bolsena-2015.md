@@ -88,6 +88,14 @@ https://github.com/metadata101/iso19115-3
 
 Current status: Done.
 
+### PROV-XML schema plugin
+
+Schema plugin under development.
+
+### ISO19115-2 (official version)
+
+Schema plugin under development.
+
 ### GeoSource 3
 
 Released at the same time as GeoNetwork 3.
