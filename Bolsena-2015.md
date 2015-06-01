@@ -94,7 +94,9 @@ Current status: Done.
 
 ### Osgeo Live
 
-//TODO
+We should update the GeoNetwork version on the Osgeo Live DVD.
+
+Current status: Ongoing (Jessie?)
 
 ### GeoOrchestra
 
@@ -102,7 +104,9 @@ Current status: Done.
 
 ### Save WMC to GeoNetwork
 
-//TODO
+A user can use the GeoNetwork map to create a WMC that will get saved along with the metadata that defines it.
+
+Current status: Done on two different projects. We should try to merge it back.
 
 ### Data extractor
 
@@ -138,4 +142,8 @@ We should document the different angular modules of GeoNetwork, so adding new fe
 
 ### Check UI testing and restart it
 
-//TODO
+Protractor: https://angular.github.io/protractor/#/
+Integration Tests
+Unit Tests
+
+We should improve them and make sure the tests pass.
