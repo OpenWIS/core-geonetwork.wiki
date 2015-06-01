@@ -60,15 +60,7 @@ Current status: Done in Cobweb. We have to decide if we want this on trunk.
 
 To simplify development fo customizations in GeoNetwork without having to modify the source code of GeoNetwork, we created the event system. This system (right now supports only basic events) will fire some events when certain things happen in GeoNetwork (create metadata,update user, login) and then a developer can listen to that event and fire some specific code associated to it.
 
-Current status: Done and merged.
-
-### GeoData Store
-
-//TODO
-
-### Data preview
-
-//TODO
+Current status: Done and merged. We should implement more types of events.
 
 ### Download wizard
 
@@ -78,9 +70,9 @@ Current status: Need merging from 2.10.something.
 
 ### DCAT mapping
 
-New services to get all the public metadata.
+New services to get all the public metadata in DCAT format to export it.
 
-//TODO
+Current status: Testing. Possible merge back to trunk at some point.
 
 ### WPS easily accesible from GeoNetwork
 
@@ -94,7 +86,9 @@ Current status: Done.
 
 ### GeoSource 3
 
-//TODO
+Released at the same time as GeoNetwork 3.
+
+Current status: Released.
 
 ### Osgeo Live
 
@@ -104,17 +98,15 @@ Current status: Ongoing (Jessie?)
 
 ### GeoOrchestra
 
-//TODO
+It has a very old version of GeoNetwork. On the other hand it may have features interesting to GeoNetwork like the data extractor.
+
+Current status: Plan to use GN 3 at some point.
 
 ### Save WMC to GeoNetwork
 
 A user can use the GeoNetwork map to create a WMC that will get saved along with the metadata that defines it.
 
 Current status: Done on two different projects. We should try to merge it back.
-
-### Data extractor
-
-//TODO
 
 ## Things we should focus on
 
@@ -151,3 +143,9 @@ We should document the different angular modules of GeoNetwork, so adding new fe
 * Unit Tests
 
 We should improve them and make sure the tests pass.
+
+### Data preview / GeoData Store
+
+Paul's proposal to be able to display on the UI vector data in the format of tables, graphs or maps easily.
+
+Current status: Proposal.
