@@ -161,3 +161,13 @@ We should improve them and make sure the tests pass.
 Paul's proposal to be able to display on the UI vector data in the format of tables, graphs or maps easily.
 
 Current status: Proposal.
+
+### Improve UI responsiveness on small devices
+
+Minimap obstructing the view of results.
+Home results overview in three columns.
+Too many hidden icons of small breakpont?
+Labels missing on the tool bar.
+Main action buttons at the top (Add new record, import, manage)
+
+Current status: Proposal.
