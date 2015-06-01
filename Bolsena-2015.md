@@ -36,9 +36,7 @@ This join can be made automatically or maybe some useradmin of the group should 
 
 We also need some configuration to be able to disable it.
 
-### Suggest comments/improvements to metadata (ISO)
-
-//TODO
+Current status: Done for Cobweb, but still needs polishing to remove very strong customizations.
 
 ### GeoXACML
 
@@ -50,11 +48,9 @@ We also need some configuration to be able to disable it.
 
 ### Show links of related metadata
 
-//TODO
+Metadata A is related to Metadata B. Metadata B has some links to some OGC services (or other onlineResource). Should metadata A show also the links?
 
-### Check UI testing and restart it
-
-//TODO
+Current status: Done in Cobweb. We have to decide if we want this on trunk.
 
 ### Event System
 
@@ -129,3 +125,11 @@ Some features on the UI are not enabled by default. We need some kind of documen
 ### Angular documentation (GN modules)
 
 We should document the different angular modules of GeoNetwork, so adding new features is not very complex. At least, we should have some indication where to start.
+
+### Suggest comments/improvements to metadata (ISO)
+
+¿ISO19115-3? allows to add comments to metadata. If we want to improve the social capabilities of GeoNetwork, this is a good task to complete.
+
+### Check UI testing and restart it
+
+//TODO
