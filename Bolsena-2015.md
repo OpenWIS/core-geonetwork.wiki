@@ -26,7 +26,7 @@ Current status: Documentation ongoing.
 
 ### Wizards
 
-//TODO
+See [[Proposal%3A-introduce-a-wizard-to-create-metadata]]
 
 ### Join/Reject Group Privileges
 
