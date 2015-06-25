@@ -12,10 +12,10 @@
       <td>Ticket #</td><td></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3"> <https://github.com/juanluisrp/core-geonetwork/tree/detached-editor> </td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/juanluisrp/core-geonetwork/tree/detached-editor">https://github.com/juanluisrp/core-geonetwork/tree/detached-editor</a></td>
   </tr>
   <tr>
-      <td>Funding</td><td colspan="3">[Tufts University](http://sites.tufts.edu/gis/) and [OpenGeoportal](http://opengeoportal.org/)</td>
+      <td>Funding</td><td colspan="3"><a href="http://sites.tufts.edu/gis/">Tufts University</a> and <a href="http://opengeoportal.org/">OpenGeoportal</a></td>
   </tr>
 </table>
 
