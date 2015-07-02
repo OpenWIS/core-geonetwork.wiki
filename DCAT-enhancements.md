@@ -12,7 +12,7 @@
       <td>Ticket #</td><td></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3"></td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/1095">PR #1095</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Swedish Environmental Protection Agency</td>
