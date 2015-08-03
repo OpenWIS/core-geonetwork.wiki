@@ -47,6 +47,11 @@ The point here is when to reindex ?
 - add a CRON that index every night
 - add admin ui to manage WFS indexing
 
+#### Related work
+- [GN Solr migration plan] (https://docs.google.com/a/camptocamp.com/document/d/1wajKcNzQa-WDXa9I5S50s0ciWd75aIuXCmU1YFVSNDs/edit?usp=sharing)
+
+- [Data indexing using Tika] (https://github.com/titellus/daobs/blob/master/tasks/data-indexer/src/main/resources/META-INF/spring/daobs-task-routes.xml#L137)
+
 # Proposal Type:
 * Type: Widget
 * Module: Community
