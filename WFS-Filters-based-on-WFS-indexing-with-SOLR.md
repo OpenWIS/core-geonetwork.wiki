@@ -54,9 +54,10 @@ The rough algorithm will be as follows:
  * If a rule has a filter then the user filter will be ANDed with the rule filter
 
 ### WFS indexing
-We want to display filters in a advanced way that it can be very easy for user to use, inspired by facets :
+We want to create a UI for creating advanced filters that is also easy for the user to use.  The design is inspired by facets.
 
-For that, we need to get all datas from the layer. This process might be very long. Also, retrieving it client side and processing datas to built facets can be complex.
+In order to do this we need to get all features from the layer. This process can be very long.  Also, retrieving it client side and processing datas to built facets can be complex.
+
 So we want here to use SOLR to index WFS and use SOLR request to build facets on the fly.
 Also, the filter generation will be very fast, as data are already indexed.
 
