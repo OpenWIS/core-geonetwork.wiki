@@ -21,10 +21,12 @@
 
 # Overview
 
-We want to offer the mapviewer user a way to filter WFS datas from filters.
-All available fields and operation to filter on will be retrieved from WFS describeFeatureType. For more advanced filtering, inspired by facets, we need to get all the WFS datas from the layer to build better filters. For this part, we propose to index WFS content in SOLR, and build facets from this index.
+We want to offer the mapviewer user a way to filter WFS data.
+All available fields and operation to filter on will be retrieved using WFS describeFeatureType. For more advanced filtering, inspired by facets, we need to get all the WFS datas from the layer to build better filters. For this part, we propose to index WFS content in SOLR, and build facets from this index.
 
 After the filters are designed by the user, a server part will generate an SLD file and send it to all getMap requests to only display features we filtered.
+
+Note: One desired feature of SLD generation is to base the style on SLD style used by the WMS server. This means that the SLD needs to be downloaded from the WMS server, parsed and updated with the filters.  For example consider a SLD that styles all highways with one style and all other road types with another style.  When we generate a style we want to download the style from the WMS and modify it by adding user filter to each rule.
 
 
 ### SLD Generation
@@ -34,6 +36,22 @@ After the filters are designed by the user, a server part will generate an SLD f
 
 Some code has already been implemented for [geOrchestra](http://www.georchestra.org/) project. This code generates SLD from styling rules definition.
 https://github.com/georchestra/georchestra/tree/14.12/mapfishapp/src/main/java/org/georchestra/mapfishapp/ws/classif
+
+Accurate SLD Generation can only be done if the WMS supports the optional GetStyles request.  If the request is not supported then the first version will simply generate a simple style for the geometry type.  
+
+The rough algorithm will be as follows:
+
+* The user will submit the desired filters
+* The server will check capabilities of the various WMS versions of the WMS Server to try and find a version that supports GetStyles. (GetStyles is introduced at version 1.1.0)
+* If GetStyles is not supported:
+ * Geometry type will be retrieved from SOLR or DescribeFeatureType (TBD)
+ * A Base SLD will be chose based on the Geometry type
+* If GetStyles is supported
+ * GetStyles will be used to download the SLD from the WMS Server
+ * The downloaded SLD will be used as the Base SLD
+* Each rule in the SLD will be updated by modifying the filter of the rule:
+ * If a rule does not have a filter then the filter will be set on the rule
+ * If a rule has a filter then the user filter will be ANDed with the rule filter
 
 ### WFS indexing
 We want to display filters in a advanced way that it can be very easy for user to use, inspired by facets :
