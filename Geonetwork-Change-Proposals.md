@@ -110,7 +110,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-Edit-A-Set-Of-Record">Edit a set of records</a></td>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-Edit-A-Set-Of-Records">Edit a set of records</a></td>
 		<td>2015-08-27</td>
 		<td></td>
 		<td>Arnaud De Groof, Francois Prunayre</td>
