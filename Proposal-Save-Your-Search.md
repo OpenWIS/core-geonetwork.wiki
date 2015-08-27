@@ -86,7 +86,7 @@ In the admin, administrator user can managed all saved search. The saved search 
  * ordered by author/position/creationdate
  * delete search
  * add/delete search groups (control visibility)
- * change search ordering
+ * change search ordering (admin only - global search order)
  
 
 ## Privileges & search visibility
