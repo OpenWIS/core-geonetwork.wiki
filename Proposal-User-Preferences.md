@@ -30,14 +30,14 @@ Preferences that user can customise:
 * Search app
  * Default tab (home/search/map)
  * Search
-  * Sort order
-  * Number of results per pages
- * Facet states (list of opened/collapsed facets)
+   * Sort order
+   * Number of results per pages
+  * Facet states (list of opened/collapsed facets)
 * Editor app
  * Default tab per schema
  * Tooltip state
 
-Preferences are stored in the User table and will be available once user is identified.
+Preferences are stored as JSON in the User table and will be applied once user is identified.
 
 In the search app, a panel allows identified users to configure their owns preferences.
 The panel provides:
