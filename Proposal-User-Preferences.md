@@ -33,6 +33,7 @@ Preferences that user can customise:
   * Sort order
   * Number of results per pages
   * Facet states (list of opened/collapsed facets)
+  * Default language
 * Editor app
  * Default tab per schema
  * Tooltip state
