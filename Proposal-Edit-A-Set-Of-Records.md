@@ -5,7 +5,7 @@
   </tr>
   <tr>
       <td>Status</td><td>On going</td>
-      <td>Release</td><td>3.0.3</td>
+      <td>Release</td><td>3.1</td>
   </tr>
   <tr>
       <td>Resources</td><td>Available</td>
