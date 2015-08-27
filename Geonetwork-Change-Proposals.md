@@ -13,6 +13,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 
 * [Future releases](#future-releases)
 * [3.1.0 Development release](#a3.1.0release)
+* [3.0.3 Stable release](#a3.0.3release)
 * [3.0.0 Stable release](#a3.0.0release)
 * [2.11.x Development release](#a2.11.xrelease)
 * [2.10.0 Stable release](#a2.10.0release)
@@ -73,13 +74,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Landry Breuil</td>
 		<td>In Progress</td>
 	</tr>
-	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Documentation-Improvement">Documentation improvement</a></td>
-		<td>2014-01-10</td>
-		<td>2.12</td>
-		<td>François Prunayre</td>
-		<td>In Progress</td>
-	</tr>
 </table>
 
 <a name="a3.1.0release"/>
@@ -102,8 +96,10 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 	</tr>
 </table>
 
-<a name="a3.0.1release"/>
-## 3.0.1 release
+
+<a name="a3.0.3release"/>
+## 3.0.3 release
+
 
 <table>
 	<tr>
@@ -113,7 +109,15 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Author(s)</th>
 		<th>Status</th>
 	</tr>
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-User-Preferences">User Preferences</a></td>
+		<td>2015-08-27</td>
+		<td></td>
+		<td>Arnaud De Groof, Francois Prunayre</td>
+		<td>In Progress</td>
+	</tr>
 </table>
+
 
 
 <a name="a3.0.0release"/>
@@ -126,6 +130,14 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Target version</th>
 		<th>Author(s)</th>
 		<th>Status</th>
+	</tr>
+
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Documentation-Improvement">Documentation improvement</a></td>
+		<td>2014-01-10</td>
+		<td>2.12</td>
+		<td>François Prunayre</td>
+		<td>In Progress</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Editor-UX-Improvements">Metadata Editor UX Improvements</a></td>
