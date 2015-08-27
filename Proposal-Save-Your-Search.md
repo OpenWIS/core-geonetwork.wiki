@@ -26,7 +26,10 @@ To improve user experience, add:
 * a list of predefined search (eg. most popular records, last modified).
 * the option to save a query or a selection of records (to run it later)
 
+
 # Proposal
+
+## Model
 
 A search is described by:
 * a set of parameters as created by the search form (eg. ?inspiretheme=Bio-geographical%20regions)
@@ -52,6 +55,10 @@ Tables created:
  * searchid - int/FK search.id
  * groupid - int/FK groups.id
 
+
+## UI
+
+
 The list of default predefined public search are:
 * Latest updates
 * Most popular records
@@ -63,6 +70,12 @@ In the search application:
 
 The application URL is used to share search using the permalink.
 
+The list of searches is displayed as a dropdown near the full text search input. Searches are ordered by:
+* public searches
+* user searches (current user is the author)
+* my group searches
+
+
 In the editor board, when the search change, the page location is updated to have the same behaviour as the search app. Same interaction with the saved search is available.
 
 In the user preference page (see https://github.com/geonetwork/core-geonetwork/wiki/Proposal-User-Preferences), the list of user search is available and can be managed.
@@ -72,9 +85,19 @@ In the admin, administrator user can managed all saved search. The saved search 
  * with a filter input on top
  * ordered by author/position/creationdate
  * delete search
- * add/delete search groups
+ * add/delete search groups (control visibility)
  * change search ordering
  
+
+## Privileges & search visibility
+
+
+* a search attached to group all = public search (displayed on the home page)
+* a search attached to an author only = user specific search
+* a search attached to private group = search visible by all group members
+
+
+
 
 # Proposal Type
 * Type: UX
