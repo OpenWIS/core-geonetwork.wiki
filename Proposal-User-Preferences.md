@@ -30,8 +30,8 @@ Preferences that user can customise:
 * Search app
  * Default tab (home/search/map)
  * Search
-   * Sort order
-   * Number of results per pages
+  * Sort order
+  * Number of results per pages
   * Facet states (list of opened/collapsed facets)
 * Editor app
  * Default tab per schema
