@@ -86,14 +86,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Target version</th>
 		<th>Author(s)</th>
 		<th>Status</th>
-	</tr>
-	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/DCAT-enhancements">DCAT enhancements</a></td>
-		<td>2015-06-30</td>
-		<td>3.1</td>
-		<td>Jose García, Paul van Genuchten</td>
-		<td>In progress</td>
-	</tr>
+	</tr>	
 </table>
 
 
@@ -128,6 +121,20 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2015-08-27</td>
 		<td></td>
 		<td>Arnaud De Groof, Francois Prunayre</td>
+		<td>In Progress</td>
+	</tr>
+<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/DCAT-enhancements">DCAT enhancements</a></td>
+		<td>2015-06-30</td>
+		<td></td>
+		<td>Jose García, Paul van Genuchten</td>
+		<td>In progress</td>
+	</tr>
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-identifier-templates">Metadata Identifier Templates</a></td>
+		<td>2015-08-27</td>
+		<td></td>
+		<td>Jose García</td>
 		<td>In Progress</td>
 	</tr>
 </table>
