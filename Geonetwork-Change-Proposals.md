@@ -12,7 +12,6 @@ Proposals are developed on the [WIKI](../wiki) so others can get a better unders
 Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/wiki/PSC) approval before they can be accepted. 
 
 * [Future releases](#future-releases)
-* [3.1.0 Development release](#a3.1.0release)
 * [3.0.3 Stable release](#a3.0.3release)
 * [3.0.0 Stable release](#a3.0.0release)
 * [2.11.x Development release](#a2.11.xrelease)
@@ -76,20 +75,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 	</tr>
 </table>
 
-<a name="a3.1.0release"/>
-## 3.1.0 release
-
-<table>
-<tr>
-		<th>Proposal</th>
-		<th>Date</th>
-		<th>Target version</th>
-		<th>Author(s)</th>
-		<th>Status</th>
-	</tr>	
-</table>
-
-
 <a name="a3.0.3release"/>
 ## 3.0.3 release
 
@@ -128,7 +113,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2015-06-30</td>
 		<td></td>
 		<td>Jose García, Paul van Genuchten</td>
-		<td>In progress</td>
+		<td>Ready for Vote</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-identifier-templates">Metadata Identifier Templates</a></td>
