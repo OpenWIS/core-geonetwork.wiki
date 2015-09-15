@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Jose García</td>
   </tr>
   <tr>
-      <td>Status</td><td>Send for voting</td>
+      <td>Status</td><td>Ready for Vote</td>
       <td>Release</td><td>3.0.3</td>
   </tr>
   <tr>
