@@ -4,16 +4,16 @@
       <td>Contacts</td><td>Jose García</td>
   </tr>
   <tr>
-      <td>Status</td><td>On going</td>
+      <td>Status</td><td>Send for voting</td>
       <td>Release</td><td>3.0.3</td>
   </tr>
   <tr>
       <td>Resources</td><td></td>
       <td>Ticket #</td><td>
-<a href="https://github.com/geonetwork/core-geonetwork/issues/1189">#1189</td>
+<a href="https://github.com/geonetwork/core-geonetwork/issues/1189">#1189</a></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3"></td>
+      <td>Source code</td><td colspan="3"><a href="https://github.com/geonetwork/core-geonetwork/pull/1190">PR 1190</a></td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Met Office</td>
