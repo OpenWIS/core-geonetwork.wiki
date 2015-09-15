@@ -120,7 +120,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2015-08-27</td>
 		<td></td>
 		<td>Jose García</td>
-		<td>In Progress</td>
+		<td>Ready for Vote</td>
 	</tr>
 </table>
 
