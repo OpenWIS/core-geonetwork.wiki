@@ -84,7 +84,7 @@ A simple option can be to extend the parameter definition like this: {PARAMNAME:
 * Module: services, ui, domain
 
 # Voting History
- * Vote Proposed: TBA
+ * Vote Proposed: 15 September 2015
   *
   *
 
