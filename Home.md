@@ -11,6 +11,7 @@ Welcome to the core-geonetwork wiki!
 * [[Git merge/branching good practices]]
 * [[IRC Dev Meeting Logs]]
 * [[Add your own customized user interface]]
+* [[GN3 public implementations]]
 
 ## Events 
 
