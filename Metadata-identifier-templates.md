@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Jose García</td>
   </tr>
   <tr>
-      <td>Status</td><td>Ready for Vote</td>
+      <td>Status</td><td>Motion passed - Done</td>
       <td>Release</td><td>3.0.3</td>
   </tr>
   <tr>
@@ -85,8 +85,8 @@ A simple option can be to extend the parameter definition like this: {PARAMNAME:
 
 # Voting History
  * Vote Proposed: 15 September 2015
-  *
-  *
+  * +1 Francois Prunayre, Jose García
+  
 
 # Participants
  * Jose García
