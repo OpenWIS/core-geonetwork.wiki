@@ -62,7 +62,13 @@ The fields that can be updated are:
 
 * title
 * resource language
+* resource contact
+* parent identifier
+* keyword
+* geographic extent
+* constraint
 * metadata language
+* metadata contact
 * TODO
 
 
