@@ -39,13 +39,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR">WFS Filters based on WFS indexing with SOLR</a></td>
-		<td>2015-08-03</td>
-		<td>future</td>
-		<td>Florent Gravin</td>
-		<td>In Discussion</td>
-	</tr>
-	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/community-module">Community module</a></td>
 		<td>2014-06-23</td>
 		<td>future</td>
@@ -75,8 +68,8 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 	</tr>
 </table>
 
-<a name="a3.0.3release"/>
-## 3.0.3 release
+<a name="a3.0.4release"/>
+## 3.0.4 release
 
 
 <table>
@@ -86,6 +79,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Target version</th>
 		<th>Author(s)</th>
 		<th>Status</th>
+	</tr>
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/WFS-Filters-based-on-WFS-indexing-with-SOLR">WFS Filters based on WFS indexing with SOLR</a></td>
+		<td>2015-08-03</td>
+		<td>future</td>
+		<td>Florent Gravin</td>
+		<td>In Discussion</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Proposal-Edit-A-Set-Of-Records">Edit a set of records</a></td>
