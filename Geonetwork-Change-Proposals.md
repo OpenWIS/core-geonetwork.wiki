@@ -115,16 +115,28 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Jose García, Paul van Genuchten</td>
 		<td>Ready for Vote</td>
 	</tr>
+</table>
+
+<a name="a3.0.3release"/>
+## 3.0.3 release
+
+
+<table>
+	<tr>
+		<th>Proposal</th>
+		<th>Date</th>
+		<th>Target version</th>
+		<th>Author(s)</th>
+		<th>Status</th>
+	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-identifier-templates">Metadata Identifier Templates</a></td>
 		<td>2015-08-27</td>
-		<td></td>
+		<td>3.0.3</td>
 		<td>Jose García</td>
 		<td>Motion passed - Done</td>
 	</tr>
 </table>
-
-
 
 <a name="a3.0.0release"/>
 ## 3.0.0 release
