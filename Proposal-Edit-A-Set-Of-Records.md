@@ -85,6 +85,9 @@ TODO
 * Add a drop field feature ?
 
 
+Note:
+* ISO19139 / Multilingual records / Only main language (ie. gco:CharacterString) are updated.
+
 
 
 When changes defined, user can apply them to the selection.
