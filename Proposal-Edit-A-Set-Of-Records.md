@@ -12,7 +12,7 @@
       <td>Ticket #</td><td></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3"></td>
+      <td>Source code</td><td colspan="3">https://github.com/fxprunayre/core-geonetwork/tree/improvement/edit-a-set-of-record</td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Metawal</td>
@@ -27,6 +27,7 @@ Batch editor provides the capability to update a set of records at once.
 
 # Proposal
 
+## Editing a set of records
 
 Editor, Reviewers and Administrator can edit a set of records using the batch editing menu.
 
@@ -102,6 +103,16 @@ When changes defined, user can apply them to the selection.
 
 A report is displayed listing the number of updates, errors
 
+
+## Configuration
+
+TODO
+
+
+## Also covered in that proposal
+
+* Selection service is migrated to Spring MVC
+* Selection service provide the list of currently selected records (and not only the number). It allows to have display current selection
 
 # Proposal Type
 * Type: UX
