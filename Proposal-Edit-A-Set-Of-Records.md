@@ -29,6 +29,8 @@ Batch editor provides the capability to update a set of records at once.
 
 ## Editing a set of records
 
+### Selecting records to edit
+
 Editor, Reviewers and Administrator can edit a set of records using the batch editing menu.
 
 
@@ -53,7 +55,7 @@ The set of records could also be a predefined search (See https://github.com/geo
 
 ![Step 1](https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/batch-editing/batch-editing-step1-set.png)
 
-
+### Editing records
 
 After selection, user can define the changes to be applied to the set of records. 
 
@@ -72,6 +74,16 @@ The fields that can be updated are:
 * metadata contact
 * TODO
 
+Some fields are available in all schemas, some don't. **How to highlight what will be supported ?**
+
+2 types of fields are distinguish and supported:
+* simple text field eg. gco:CharacterString in ISO19139
+* complex XML field ie. XML fragment is inserted, eg. pointOfContact in ISO19139
+
+Complex field are only supported when a directory is available (eg. contact).
+
+ISO19139 and ISO19115-3 multilingual metadata are not supported using the form (may be using the advanced mode).
+
 
 Updates are made using the following rule:
 
@@ -84,7 +96,6 @@ The configuration is define per standard. It defines for each field:
 * Section (to group a set of field). eg. identification
 
 TODO
-* Cross schema plugin ? eg. title in DC and ISO19139
 * Where ? in config-editor.xml ?
 * Add an advanced mode where user can define manually XPath and value
 * Load and save configuration for the advanced mode ?
@@ -92,16 +103,14 @@ TODO
 * Add a drop field feature ?
 
 
-Note:
-* ISO19139 / Multilingual records / Only main language (ie. gco:CharacterString) are updated.
-
+### Applying changes
 
 
 When changes defined, user can apply them to the selection.
 
 ![Step 3](https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/batch-editing/batch-editing-step3.png)
 
-A report is displayed listing the number of updates, errors
+A report is displayed listing the number of records updated, with errors.
 
 
 ## Configuration
