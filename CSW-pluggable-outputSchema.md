@@ -23,7 +23,7 @@ This proposal:
 * improve pluggability of schema plugins and is required for better support of ISO19115-3,
 * remove the need of the "own" outputSchema hack value.
 
-See https://github.com/geonetwork/core-geonetwork/pull/1280
+See full description https://github.com/geonetwork/core-geonetwork/pull/1280
 
 
 # Proposal Type:
