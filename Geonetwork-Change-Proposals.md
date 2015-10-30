@@ -130,6 +130,13 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<th>Status</th>
 	</tr>
 	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/CSW-pluggable-outputSchema">CSW pluggable outputSchema</a></td>
+		<td>2015-10-30</td>
+		<td>3.0.3</td>
+		<td>Francois Prunayre</td>
+		<td>CFV</td>
+	</tr>
+	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-identifier-templates">Metadata Identifier Templates</a></td>
 		<td>2015-08-27</td>
 		<td>3.0.3</td>
