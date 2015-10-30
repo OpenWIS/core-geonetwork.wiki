@@ -36,4 +36,4 @@ See full description https://github.com/geonetwork/core-geonetwork/pull/1280
   
 
 # Participants
- * Francois Pranayre
+ * Francois Prunayre
