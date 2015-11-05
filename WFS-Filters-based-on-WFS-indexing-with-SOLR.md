@@ -12,7 +12,7 @@
       <td>Ticket #</td><td></td>
   </tr>
   <tr>
-      <td>Source code</td><td colspan="3">(https://github.com/geonetwork/core-geonetwork/tree/solr-wfs-indexing)[https://github.com/geonetwork/core-geonetwork/tree/solr-wfs-indexing]</td>
+      <td>Source code</td><td colspan="3">[https://github.com/geonetwork/core-geonetwork/tree/solr-wfs-indexing](https://github.com/geonetwork/core-geonetwork/tree/solr-wfs-indexing)</td>
   </tr>
   <tr>
       <td>Funding</td><td colspan="3">Ifremer</td>
