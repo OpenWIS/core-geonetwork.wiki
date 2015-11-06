@@ -4,7 +4,7 @@
       <td>Contacts</td><td>Francois Prunayre</td>
   </tr>
   <tr>
-      <td>Status</td><td>CFV</td>
+      <td>Status</td><td>Motion passed - Done</td>
       <td>Release</td><td>3.0.3</td>
   </tr>
   <tr>
@@ -32,7 +32,7 @@ See full description https://github.com/geonetwork/core-geonetwork/pull/1280
 
 # Voting History
  * Vote Proposed: 30 October 2015
-  * 
+  * +1 from Jose, Emanuele, Francois
   
 
 # Participants
