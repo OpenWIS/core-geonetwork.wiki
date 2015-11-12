@@ -135,7 +135,7 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>2015-11-12</td>
 		<td></td>
 		<td>François Prunayre</td>
-		<td>CFV</td>
+		<td>Motion passed - Done</td>
 	</tr>
 	<tr>
 		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/CSW-pluggable-outputSchema">CSW pluggable outputSchema</a></td>
