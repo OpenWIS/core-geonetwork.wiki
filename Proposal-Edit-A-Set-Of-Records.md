@@ -61,18 +61,24 @@ After selection, user can define the changes to be applied to the set of records
 
 ![Step 2](https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/batch-editing/batch-editing-step2.png)
 
-The fields that can be updated are:
+The fields that can be updated for ISO19139 records are:
 
-* title
-* resource language
-* resource contact
-* parent identifier
-* keyword
-* geographic extent
-* constraint
-* metadata language
-* metadata contact
-* TODO
+* Identification
+ * title: Update existing title.
+ * keyword: Insert a new keyword in the first descriptiveKeyword block.
+ * topic category: Insert a new topic category.
+ * geographic extent: Insert a new geographic extent.
+ * resource language: Insert a new resource language.
+ * parent identifier: Insert, or replace if existing, the parent identifier.
+* Constraints
+ * access constraints: Insert a new access constraint.
+ * lineage: Replace current lineage or insert a new one.
+* Contact
+ * resource contact: Add a new one.
+ * distributor: Add a new one. 
+ * metadata contact: Add a new one.
+* Metadata
+ * metadata language: Replace current metadata language or insert a new one.
 
 Some fields are available in all schemas, some don't. **How to highlight what will be supported ?**
 
