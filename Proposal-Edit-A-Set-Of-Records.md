@@ -13,7 +13,7 @@
   </tr>
   <tr>
       <td>Source code</td><td colspan="3">
-<a href="https://github.com/fxprunayre/core-geonetwork/tree/improvement/edit-a-set-of-record>https://github.com/fxprunayre/core-geonetwork/tree/improvement/edit-a-set-of-record</a>
+<a href="https://github.com/fxprunayre/core-geonetwork/tree/improvement/edit-a-set-of-record">https://github.com/fxprunayre/core-geonetwork/tree/improvement/edit-a-set-of-record</a>
       </td>
   </tr>
   <tr>
