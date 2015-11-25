@@ -183,13 +183,18 @@ TODO: A report is displayed listing the number of records updated, with errors.
 # Voting History
  * Vote Proposed: ...
 
-# Future improvements
+# Future improvements & TODO
 
-* Handle multiple updates if XPath match more than one node
-* Add mode to update only if a match is found
-* Delete: Only first matching node is deleted
-* Load and save configuration for the advanced mode 
+* Updates
+ * Handle multiple updates if XPath match more than one node
+ * Add mode to update only if a match is found
+ * Delete: Only first matching node is deleted
+* Edits
+ * Load and save configuration for the advanced mode 
+* Report changes
+* Add backup (& restore) feature
 * Add a search and replace feature (could replace the current batch replacer & search & replace processing)
+
 
 # Participants
  * Vincent Bombaerts
