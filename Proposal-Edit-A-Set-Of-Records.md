@@ -187,6 +187,11 @@ TODO:
 
 # Future improvements & TODO
 
+Bugs:
+* Subtemplates mix
+
+
+Features:
 * Updates
  * Handle multiple updates if XPath match more than one node
  * Add mode to update only if a match is found
