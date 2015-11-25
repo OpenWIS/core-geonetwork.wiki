@@ -168,7 +168,9 @@ When changes defined, user can apply them to the selection.
 
 ![Step 3](https://raw.githubusercontent.com/geonetwork/wiki_images/master/proposals/batch-editing/batch-editing-step3.png)
 
-TODO: A report is displayed listing the number of records updated, with errors.
+TODO: 
+* A report is displayed listing the number of records updated, with errors.
+* Changes layout to improve
 
 
 ## Also covered in that proposal
