@@ -136,6 +136,11 @@ TODO
 # Voting History
  * Vote Proposed: ...
 
+# Future improvements
+
+* Handle multiple updates if XPath match more than one node
+* Add mode to update only if a match is found
+
 # Participants
  * Vincent Bombaerts
  * Arnaud De Groof
