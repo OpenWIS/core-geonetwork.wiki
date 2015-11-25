@@ -196,7 +196,7 @@ TODO:
 * Report changes
 * Add backup (& restore) feature
 * Add a search and replace feature (could replace the current batch replacer & search & replace processing)
-
+* Doc for the XPath update API
 
 # Participants
  * Vincent Bombaerts
