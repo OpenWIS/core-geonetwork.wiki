@@ -86,6 +86,8 @@ The fields that can be updated for ISO19139 records are the following:
 * Metadata
  * metadata language: Replace current metadata language or insert a new one.
 
+
+
 For Dublin Core record, only title can be updated.
 
 When the element is a codelist (eg. resource status), the list of values is proposed (defined in codelist.xml).
@@ -192,13 +194,14 @@ Bugs:
 
 
 Features:
+* Report changes
 * Updates
  * Handle multiple updates if XPath match more than one node
  * Add mode to update only if a match is found
  * Delete: Only first matching node is deleted
+ * Check if exists before insert ?
 * Edits
  * Load and save configuration for the advanced mode 
-* Report changes
 * Add backup (& restore) feature
 * Add a search and replace feature (could replace the current batch replacer & search & replace processing)
 * Doc for the XPath update API
