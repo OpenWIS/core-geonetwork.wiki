@@ -38,13 +38,12 @@ when the editor is closed or after a timeout of inactivity.
 https://docs.google.com/document/d/1fp1qnwlNOadOynonb3Y6BsMUb-jsYoPzfpLYKHaEzjg/edit#
 
 # Proposal Type:
-* Type: 
-* Module: 
+* Type: Enhancement
+* Module: edit, index, search, view, ui
 
 # Voting History
  * Vote Proposed: TBA
   * Jose García
-  *
 
 # Participants
  * María Arias de Reyna
