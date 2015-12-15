@@ -108,7 +108,18 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>Jose García, Paul van Genuchten</td>
 		<td>Ready for Vote</td>
 	</tr>
+	<tr>
+		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Draft">Metadata draft workflow</a></td>
+		<td>2015-12-02</td>
+		<td>3.0.3</td>
+		<td>Jose García, María Arias de Reyna</td>
+		<td>Ready for vote</td>
+	</tr>
 </table>
+
+
+<a name="a3.0.4release"/>
+## 3.0.4 release
 
 <a name="a3.0.3release"/>
 ## 3.0.3 release
@@ -149,13 +160,6 @@ Proposals require [Project Steering Committee](http://trac.osgeo.org/geonetwork/
 		<td>3.0.3</td>
 		<td>Jose García</td>
 		<td>Motion passed - Done</td>
-	</tr>
-	<tr>
-		<td><a href="https://github.com/geonetwork/core-geonetwork/wiki/Metadata-Draft">Metadata draft workflow</a></td>
-		<td>2015-12-02</td>
-		<td>3.0.3</td>
-		<td>Jose García, María Arias de Reyna</td>
-		<td>Ready for vote</td>
 	</tr>
 </table>
 
